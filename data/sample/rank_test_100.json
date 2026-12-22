@@ -1,0 +1,905 @@
+{
+  "n_sample": 100,
+  "n_dual_extracted_candidates": 84,
+  "n_triaged_out_no_cue": 16,
+  "non_candidate_window_audit": "0/16 non-candidates had >=2 decimal numbers in a predict/measure proximity window across all full-text pages.",
+  "primary_summary": {
+    "n_testable": 10,
+    "n_positive": 10,
+    "sign_test_p_one_sided": 0.0009765625,
+    "median_rho": 0.888095238095238,
+    "top1_hits_tie_split": 6.25,
+    "top1_hits_first_printed": 6.0,
+    "expected_chance_sum": 1.8859649122807018
+  },
+  "primary_papers": [
+    {
+      "id": "W2977362469",
+      "status": "included",
+      "quantity": "adhesive joint strength",
+      "unit": "MPa",
+      "higher_is_better": true,
+      "k": 19,
+      "spearman_rho": 0.15507860096819132,
+      "p_perm": 0.2616147677046459,
+      "perm_method": "mc_50000",
+      "top_pred_ties": 4,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.05263157894736842,
+      "top1_hit_tie_split": 0.25,
+      "top1_hit_first_printed": 0.0,
+      "adjudication_note": "Unanimous A==B exact digits (15 AL Table 2 + 4 BO Table 3). All 4 BO rows tie at predicted 26.9 MPa; measured max 35.8 MPa is BO rank 4 -> 0.25 tie-split hit (0 if printed rank 1 only).",
+      "candidates": [
+        {
+          "name": "AL Init (ns=32) Rank 1: MWE=2900, MWC=400, r=1.00, Tcure=210C",
+          "predicted": 25.6,
+          "measured": 24.0,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Init (ns=32) Rank 2: MWE=3800, MWC=400, r=1.00, Tcure=210C",
+          "predicted": 25.5,
+          "measured": 21.2,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Init (ns=32) Rank 3: MWE=370, MWC=400, r=1.00, Tcure=210C",
+          "predicted": 25.4,
+          "measured": 29.0,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Init (ns=32) Rank 4: MWE=1650, MWC=400, r=1.00, Tcure=170C",
+          "predicted": 25.4,
+          "measured": 22.4,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Init (ns=32) Rank 5: MWE=1650, MWC=400, r=1.00, Tcure=210C",
+          "predicted": 25.4,
+          "measured": 27.3,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Cycle 1 (ns=37) Rank 1: MWE=370, MWC=400, r=1.25, Tcure=210C",
+          "predicted": 25.4,
+          "measured": 27.8,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Cycle 1 (ns=37) Rank 2: MWE=370, MWC=400, r=1.25, Tcure=170C",
+          "predicted": 25.3,
+          "measured": 28.3,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Cycle 1 (ns=37) Rank 3: MWE=370, MWC=400, r=1.50, Tcure=210C",
+          "predicted": 25.1,
+          "measured": 23.1,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Cycle 1 (ns=37) Rank 4: MWE=370, MWC=400, r=1.50, Tcure=170C",
+          "predicted": 25.0,
+          "measured": 22.4,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Cycle 1 (ns=37) Rank 5: MWE=1650, MWC=400, r=1.25, Tcure=210C",
+          "predicted": 24.9,
+          "measured": 24.6,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Cycle 2 (ns=42) Rank 1: MWE=2900, MWC=400, r=1.00, Tcure=170C",
+          "predicted": 23.9,
+          "measured": 20.5,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Cycle 2 (ns=42) Rank 2: MWE=370, MWC=230, r=1.00, Tcure=210C",
+          "predicted": 23.7,
+          "measured": 24.6,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Cycle 2 (ns=42) Rank 3: MWE=370, MWC=230, r=1.00, Tcure=170C",
+          "predicted": 23.7,
+          "measured": 27.9,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Cycle 2 (ns=42) Rank 4: MWE=1650, MWC=400, r=1.25, Tcure=170C",
+          "predicted": 23.5,
+          "measured": 23.5,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "AL Cycle 2 (ns=42) Rank 5: MWE=2900, MWC=400, r=1.25, Tcure=210C",
+          "predicted": 23.4,
+          "measured": 25.7,
+          "location": "Table 2 / Sec 3.2.2"
+        },
+        {
+          "name": "BO Rank 1: MWE=370, MWC=400, r=1.11, Tcure=199C",
+          "predicted": 26.9,
+          "measured": 28.0,
+          "location": "Table 3 / Sec 3.2.3"
+        },
+        {
+          "name": "BO Rank 2: MWE=370, MWC=400, r=1.24, Tcure=194C",
+          "predicted": 26.9,
+          "measured": 27.4,
+          "location": "Table 3 / Sec 3.2.3"
+        },
+        {
+          "name": "BO Rank 3: MWE=370, MWC=400, r=1.30, Tcure=191C",
+          "predicted": 26.9,
+          "measured": 18.8,
+          "location": "Table 3 / Sec 3.2.3"
+        },
+        {
+          "name": "BO Rank 4: MWE=370, MWC=400, r=0.89, Tcure=209C",
+          "predicted": 26.9,
+          "measured": 35.8,
+          "location": "Table 3 / Sec 3.2.3"
+        }
+      ]
+    },
+    {
+      "id": "W4412631569",
+      "status": "included",
+      "quantity": "Vickers hardness",
+      "unit": "HV",
+      "higher_is_better": true,
+      "k": 15,
+      "spearman_rho": 0.193029567695211,
+      "p_perm": 0.24527509449811002,
+      "perm_method": "mc_50000",
+      "top_pred_ties": 1,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.06666666666666667,
+      "top1_hit_tie_split": 0.0,
+      "top1_hit_first_printed": 0.0,
+      "adjudication_note": "Unanimous A==B exact digits.",
+      "candidates": [
+        {
+          "name": "Area1-XN1",
+          "predicted": 3230,
+          "measured": 3189,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area1-XN2",
+          "predicted": 3164,
+          "measured": 3160,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area1-XN3",
+          "predicted": 3244,
+          "measured": 3140,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area1-XN4",
+          "predicted": 3253,
+          "measured": 3100,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area1-XN5",
+          "predicted": 3241,
+          "measured": 3017,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area2-XN1",
+          "predicted": 3293,
+          "measured": 3356,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area2-XN2",
+          "predicted": 3348,
+          "measured": 3207,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area2-XN3",
+          "predicted": 3362,
+          "measured": 3178,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area2-XN4",
+          "predicted": 3271,
+          "measured": 3385,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area2-XN5",
+          "predicted": 3398,
+          "measured": 3115,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area3-XN1",
+          "predicted": 3241,
+          "measured": 3314,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area3-XN2",
+          "predicted": 3292,
+          "measured": 3260,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area3-XN3",
+          "predicted": 3287,
+          "measured": 3243,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area3-XN4",
+          "predicted": 3291,
+          "measured": 3220,
+          "location": "Table 4 / Sec 5.3"
+        },
+        {
+          "name": "Area3-XN5",
+          "predicted": 3282,
+          "measured": 3162,
+          "location": "Table 4 / Sec 5.3"
+        }
+      ]
+    },
+    {
+      "id": "W4414342114",
+      "status": "included",
+      "quantity": "Dq/B",
+      "unit": "dimensionless",
+      "higher_is_better": true,
+      "k": 8,
+      "spearman_rho": 0.21428571428571427,
+      "p_perm": 0.3095486111111111,
+      "perm_method": "exact",
+      "top_pred_ties": 1,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.125,
+      "top1_hit_tie_split": 0.0,
+      "top1_hit_first_printed": 0.0,
+      "adjudication_note": "Unanimous A==B exact digits.",
+      "candidates": [
+        {
+          "name": "Y2Mg2.97Cr0.03Ge3O12",
+          "predicted": 2.38,
+          "measured": 2.41,
+          "location": "Table 2 / Sec 3.3"
+        },
+        {
+          "name": "YIn0.99Cr0.01Ge2O7",
+          "predicted": 2.02,
+          "measured": 2.68,
+          "location": "Table 2 / Sec 3.3"
+        },
+        {
+          "name": "LiIn0.99Cr0.01W2O8",
+          "predicted": 1.96,
+          "measured": 2.13,
+          "location": "Table 2 / Sec 3.3"
+        },
+        {
+          "name": "Gd3Sb0.99Cr0.01O7",
+          "predicted": 2.28,
+          "measured": 2.17,
+          "location": "Table 2 / Sec 3.3"
+        },
+        {
+          "name": "Ba2Sc0.99Cr0.01TaO6",
+          "predicted": 2.16,
+          "measured": 2.18,
+          "location": "Table 2 / Sec 3.3"
+        },
+        {
+          "name": "Ba2Mg0.99Cr0.01WO6",
+          "predicted": 2.3,
+          "measured": 2.25,
+          "location": "Table 2 / Sec 3.3"
+        },
+        {
+          "name": "LiLaMg0.99Cr0.01WO6",
+          "predicted": 2.46,
+          "measured": 2.6,
+          "location": "Table 2 / Sec 3.3"
+        },
+        {
+          "name": "Ca3Mg0.99Cr0.01Si2O8",
+          "predicted": 2.32,
+          "measured": 1.74,
+          "location": "Table 2 / Sec 3.3"
+        }
+      ]
+    },
+    {
+      "id": "W7127918083",
+      "status": "included",
+      "quantity": "yield strength (σY)",
+      "unit": "MPa",
+      "higher_is_better": true,
+      "k": 8,
+      "spearman_rho": 0.9761904761904762,
+      "p_perm": 0.0001984126984126984,
+      "perm_method": "exact",
+      "top_pred_ties": 1,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.125,
+      "top1_hit_tie_split": 1.0,
+      "top1_hit_first_printed": 1.0,
+      "adjudication_note": "Unanimous A==B exact digits.",
+      "candidates": [
+        {
+          "name": "Zr65Cu15Al10Ni10",
+          "predicted": 1486.0,
+          "measured": 1493.0,
+          "location": "Table 4 / Sec 4.6"
+        },
+        {
+          "name": "Zr63Cu15Al10Ni10Fe2",
+          "predicted": 1485.0,
+          "measured": 1671.0,
+          "location": "Table 4 / Sec 4.6"
+        },
+        {
+          "name": "Zr61Cu15Al10Ni10Fe4",
+          "predicted": 1535.0,
+          "measured": 1722.0,
+          "location": "Table 4 / Sec 4.6"
+        },
+        {
+          "name": "Zr59Cu15Al10Ni10Fe6",
+          "predicted": 1647.0,
+          "measured": 1731.0,
+          "location": "Table 4 / Sec 4.6"
+        },
+        {
+          "name": "Zr57Cu15Al10Ni10Fe8",
+          "predicted": 1713.0,
+          "measured": 1760.0,
+          "location": "Table 4 / Sec 4.6"
+        },
+        {
+          "name": "Zr55Cu15Al10Ni10Fe10",
+          "predicted": 1789.0,
+          "measured": 1820.0,
+          "location": "Table 4 / Sec 4.6"
+        },
+        {
+          "name": "Zr63Cu15Al10Ni10W2",
+          "predicted": 1424.0,
+          "measured": 1488.0,
+          "location": "Table 4 / Sec 4.6"
+        },
+        {
+          "name": "Zr61Cu15Al10Ni10W4",
+          "predicted": 1442.0,
+          "measured": 1490.0,
+          "location": "Table 4 / Sec 4.6"
+        }
+      ]
+    },
+    {
+      "id": "W7140303491",
+      "status": "included",
+      "quantity": "tensile strength",
+      "unit": "MPa",
+      "higher_is_better": true,
+      "k": 3,
+      "spearman_rho": 1.0,
+      "p_perm": 0.16666666666666666,
+      "perm_method": "exact",
+      "top_pred_ties": 1,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.3333333333333333,
+      "top1_hit_tie_split": 1.0,
+      "top1_hit_first_printed": 1.0,
+      "adjudication_note": "Unanimous A==B exact digits.",
+      "candidates": [
+        {
+          "name": "balanced design (lambda = 0.35, 0.35, 0.30)",
+          "predicted": 60.1,
+          "measured": 63.5,
+          "location": "Sec 2.4 / Sec 2.5"
+        },
+        {
+          "name": "strength-toughness favored / mechanically biased design (lambda = 0.45, 0.45, 0.10)",
+          "predicted": 60.0,
+          "measured": 61.3,
+          "location": "Sec 2.4 / Sec 2.5"
+        },
+        {
+          "name": "levitation favored / levitation-oriented design (lambda = 0.25, 0.25, 0.50)",
+          "predicted": 59.9,
+          "measured": 58.0,
+          "location": "Sec 2.4 / Sec 2.5"
+        }
+      ]
+    },
+    {
+      "id": "W7160956818",
+      "status": "included",
+      "quantity": "Vickers hardness (0.5 N design load)",
+      "unit": "HV",
+      "higher_is_better": true,
+      "k": 5,
+      "spearman_rho": 1.0,
+      "p_perm": 0.008333333333333333,
+      "perm_method": "exact",
+      "top_pred_ties": 1,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.2,
+      "top1_hit_tie_split": 1.0,
+      "top1_hit_first_printed": 1.0,
+      "adjudication_note": "Unanimous A==B exact digits.",
+      "candidates": [
+        {
+          "name": "A1 (B68Nb24Fe4W4)",
+          "predicted": 2342.1,
+          "measured": 2446.4,
+          "location": "Table 1 / Results"
+        },
+        {
+          "name": "A2 (B62Nb12Fe4Hf8Ru6W8)",
+          "predicted": 2246.8,
+          "measured": 2348.7,
+          "location": "Table 1 / Results"
+        },
+        {
+          "name": "A3 (B64Nb23Fe5Co8)",
+          "predicted": 2185.2,
+          "measured": 2279.3,
+          "location": "Table 1 / Results"
+        },
+        {
+          "name": "A4 (B66Nb21Fe4Hf4Ru5)",
+          "predicted": 2070.8,
+          "measured": 2160.8,
+          "location": "Table 1 / Results"
+        },
+        {
+          "name": "A5 (B61Nb18Fe3Co5W8Zr5)",
+          "predicted": 1964.9,
+          "measured": 2036.2,
+          "location": "Table 1 / Results"
+        }
+      ]
+    },
+    {
+      "id": "W7167275192",
+      "status": "included",
+      "quantity": "Compressive strength",
+      "unit": "MPa",
+      "higher_is_better": true,
+      "k": 5,
+      "spearman_rho": 1.0,
+      "p_perm": 0.008333333333333333,
+      "perm_method": "exact",
+      "top_pred_ties": 1,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.2,
+      "top1_hit_tie_split": 1.0,
+      "top1_hit_first_printed": 1.0,
+      "adjudication_note": "Unanimous A==B exact digits.",
+      "candidates": [
+        {
+          "name": "Pareto Sample 1",
+          "predicted": 38.81,
+          "measured": 38.05,
+          "location": "Table 5 / Sec 3.4"
+        },
+        {
+          "name": "Pareto Sample 2",
+          "predicted": 37.64,
+          "measured": 37.11,
+          "location": "Table 5 / Sec 3.4"
+        },
+        {
+          "name": "Pareto Sample 3",
+          "predicted": 35.27,
+          "measured": 34.97,
+          "location": "Table 5 / Sec 3.4"
+        },
+        {
+          "name": "Pareto Sample 4",
+          "predicted": 33.15,
+          "measured": 33.11,
+          "location": "Table 5 / Sec 3.4"
+        },
+        {
+          "name": "Pareto Sample 5",
+          "predicted": 30.87,
+          "measured": 31.11,
+          "location": "Table 5 / Sec 3.4"
+        }
+      ]
+    },
+    {
+      "id": "W7204775304",
+      "status": "included",
+      "quantity": "tensile strength (pure PI film, Stage I)",
+      "unit": "MPa",
+      "higher_is_better": true,
+      "k": 4,
+      "spearman_rho": 0.8,
+      "p_perm": 0.16666666666666666,
+      "perm_method": "exact",
+      "top_pred_ties": 1,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.25,
+      "top1_hit_tie_split": 0.0,
+      "top1_hit_first_printed": 0.0,
+      "adjudication_note": "Both A and B mark testable=true. Unanimous intersection is Stage I pure PI inverse-design Table 1 (a-d, n=4). Stage II composite Table 2 (e, g) is a separate formulation/model and recorded under sensitivity.",
+      "candidates": [
+        {
+          "name": "a",
+          "predicted": 80.16,
+          "measured": 86.53,
+          "location": "Table 1 / Sec 3.2"
+        },
+        {
+          "name": "b",
+          "predicted": 90.05,
+          "measured": 91.34,
+          "location": "Table 1 / Sec 3.2"
+        },
+        {
+          "name": "c",
+          "predicted": 101.26,
+          "measured": 104.72,
+          "location": "Table 1 / Sec 3.2"
+        },
+        {
+          "name": "d",
+          "predicted": 104.78,
+          "measured": 102.25,
+          "location": "Table 1 / Sec 3.2"
+        }
+      ]
+    },
+    {
+      "id": "W7212693866",
+      "status": "included",
+      "quantity": "compressive yield strength",
+      "unit": "MPa",
+      "higher_is_better": true,
+      "k": 3,
+      "spearman_rho": 1.0,
+      "p_perm": 0.16666666666666666,
+      "perm_method": "exact",
+      "top_pred_ties": 1,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.3333333333333333,
+      "top1_hit_tie_split": 1.0,
+      "top1_hit_first_printed": 1.0,
+      "adjudication_note": "Unanimous A==B exact digits.",
+      "candidates": [
+        {
+          "name": "Ti28V24Nb18Mo15Zr15",
+          "predicted": 1685.0,
+          "measured": 1628.0,
+          "location": "Table 12 / Sec 5.9"
+        },
+        {
+          "name": "Ti24V25Nb25Cr18Al8",
+          "predicted": 1546.0,
+          "measured": 1492.0,
+          "location": "Table 12 / Sec 5.9"
+        },
+        {
+          "name": "Ti24V18Nb24Mo18Hf16",
+          "predicted": 1748.0,
+          "measured": 1689.0,
+          "location": "Table 12 / Sec 5.9"
+        }
+      ]
+    },
+    {
+      "id": "W7223296422",
+      "status": "included",
+      "quantity": "center-to-center distance (CCD)",
+      "unit": "nm",
+      "higher_is_better": true,
+      "k": 5,
+      "spearman_rho": 0.1,
+      "p_perm": 0.475,
+      "perm_method": "exact",
+      "top_pred_ties": 1,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.2,
+      "top1_hit_tie_split": 1.0,
+      "top1_hit_first_printed": 1.0,
+      "adjudication_note": "Unanimous A==B exact digits.",
+      "candidates": [
+        {
+          "name": "CCD = 52 nm Case 1 (sim CDX=53, CDY=127)",
+          "predicted": 51.82,
+          "measured": 53.7,
+          "location": "Table 1 / Sec 3.2"
+        },
+        {
+          "name": "CCD = 52 nm Case 2 (sim CDX=66, CDY=124)",
+          "predicted": 52.24,
+          "measured": 50.6,
+          "location": "Table 1 / Sec 3.2"
+        },
+        {
+          "name": "CCD = 52 nm Case 3 (sim CDX=71, CDY=124)",
+          "predicted": 52.11,
+          "measured": 51.3,
+          "location": "Table 1 / Sec 3.2"
+        },
+        {
+          "name": "CCD = 52 nm Case 4 (sim CDX=79, CDY=120)",
+          "predicted": 51.73,
+          "measured": 51.4,
+          "location": "Table 1 / Sec 3.2"
+        },
+        {
+          "name": "CCD = 54 nm Case 1 (sim CDX=62, CDY=129)",
+          "predicted": 54.45,
+          "measured": 55.5,
+          "location": "Table 1 / Sec 3.2"
+        }
+      ]
+    }
+  ],
+  "sensitivity_summaries": {
+    "w7204_stage_i_and_ii_n6": {
+      "n_testable": 10,
+      "n_positive": 10,
+      "sign_test_p_one_sided": 0.0009765625,
+      "median_rho": 0.9595238095238094,
+      "top1_hits_tie_split": 6.25,
+      "top1_hits_first_printed": 6.0,
+      "expected_chance_sum": 1.8026315789473684
+    },
+    "plus_w4281_gapfill": {
+      "n_testable": 11,
+      "n_positive": 11,
+      "sign_test_p_one_sided": 0.00048828124999999995,
+      "median_rho": 0.8,
+      "top1_hits_tie_split": 7.25,
+      "top1_hits_first_printed": 7.0,
+      "expected_chance_sum": 2.219298245614035
+    },
+    "plus_w4367_knn_prob_binary": {
+      "n_testable": 11,
+      "n_positive": 11,
+      "sign_test_p_one_sided": 0.00048828124999999995,
+      "median_rho": 0.932346474796904,
+      "top1_hits_tie_split": 7.25,
+      "top1_hits_first_printed": 7.0,
+      "expected_chance_sum": 2.3859649122807016
+    },
+    "plus_both_w4281_and_w4367": {
+      "n_testable": 12,
+      "n_positive": 12,
+      "sign_test_p_one_sided": 0.00024414062500000016,
+      "median_rho": 0.8661732373984521,
+      "top1_hits_tie_split": 8.25,
+      "top1_hits_first_printed": 8.0,
+      "expected_chance_sum": 2.719298245614035
+    }
+  },
+  "sensitivity_papers": [
+    {
+      "id": "W7204775304",
+      "status": "sensitivity",
+      "quantity": "tensile strength (Stage I pure PI + Stage II composite)",
+      "unit": "MPa",
+      "higher_is_better": true,
+      "k": 6,
+      "spearman_rho": 0.9428571428571428,
+      "p_perm": 0.008333333333333333,
+      "perm_method": "exact",
+      "top_pred_ties": 1,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.16666666666666666,
+      "top1_hit_tie_split": 0.0,
+      "top1_hit_first_printed": 0.0,
+      "adjudication_note": "Includes both Table 1 (a-d, pure PI) and Table 2 (e, g, CF/GP/PI/SA composite) extracted by A.",
+      "candidates": [
+        {
+          "name": "a (Stage I pure PI: 11.9 MPa, 40.3 min, 411.4 C)",
+          "predicted": 80.16,
+          "measured": 86.53,
+          "location": "Table 1 / Sec 3.2"
+        },
+        {
+          "name": "b (Stage I pure PI: 18.4 MPa, 38.2 min, 422.6 C)",
+          "predicted": 90.05,
+          "measured": 91.34,
+          "location": "Table 1 / Sec 3.2"
+        },
+        {
+          "name": "c (Stage I pure PI: 20.0 MPa, 38.6 min, 419.0 C)",
+          "predicted": 101.26,
+          "measured": 104.72,
+          "location": "Table 1 / Sec 3.2"
+        },
+        {
+          "name": "d (Stage I pure PI: 19.9 MPa, 39.7 min, 419.4 C)",
+          "predicted": 104.78,
+          "measured": 102.25,
+          "location": "Table 1 / Sec 3.2"
+        },
+        {
+          "name": "e (Stage II CF/GP/PI/SA composite: CF 13%, GP 11%, PI 76%, SA 5%)",
+          "predicted": 67.02,
+          "measured": 66.79,
+          "location": "Table 2 / Sec 3.4"
+        },
+        {
+          "name": "g (Stage II CF/GP/PI/SA composite: CF 13%, GP 9%, PI 78%, SA 5%)",
+          "predicted": 67.68,
+          "measured": 67.82,
+          "location": "Table 2 / Sec 3.4"
+        }
+      ]
+    },
+    {
+      "id": "W4281631239",
+      "status": "excluded_sensitivity",
+      "quantity": "bandgap (MASnxGe1-xI3)",
+      "unit": "eV",
+      "higher_is_better": false,
+      "k": 3,
+      "spearman_rho": 0.5,
+      "p_perm": 0.5,
+      "perm_method": "exact",
+      "top_pred_ties": 1,
+      "best_meas_ties": 1,
+      "chance_b_over_k": 0.3333333333333333,
+      "top1_hit_tie_split": 1.0,
+      "top1_hit_first_printed": 1.0,
+      "adjudication_note": "A/B split: excluded from primary because text explicitly states MASnxGe1-xI3 (x=0.85, 0.74, 0.66) were synthesized to fill a dataset gap rather than selected by model ranking (endpoints x=1, 0 excluded).",
+      "candidates": [
+        {
+          "name": "MASn0.85Ge0.15I3",
+          "predicted": 1.41,
+          "measured": 1.53,
+          "location": "Experimental Validation"
+        },
+        {
+          "name": "MASn0.74Ge0.26I3",
+          "predicted": 1.51,
+          "measured": 1.55,
+          "location": "Experimental Validation"
+        },
+        {
+          "name": "MASn0.66Ge0.34I3",
+          "predicted": 1.59,
+          "measured": 1.54,
+          "location": "Experimental Validation"
+        }
+      ]
+    },
+    {
+      "id": "W4367550728",
+      "status": "sensitivity",
+      "quantity": "single-phase (SP) probability (KNN) vs binary phase",
+      "unit": "prob vs 0/1",
+      "higher_is_better": true,
+      "k": 16,
+      "spearman_rho": 0.932346474796904,
+      "p_perm": 7.999840003199936e-05,
+      "perm_method": "mc_50000",
+      "top_pred_ties": 6,
+      "best_meas_ties": 8,
+      "chance_b_over_k": 0.5,
+      "top1_hit_tie_split": 1.0,
+      "top1_hit_first_printed": 1.0,
+      "adjudication_note": "Both A and B marked testable=false under strict same-unit numeric rule. Recorded here as sensitivity matching the binary-outcome case: KNN is the paper's headline model (15/16 = 93.75% experimental accuracy) in Table 3.",
+      "candidates": [
+        {
+          "name": "Hf1Cr1Zr1Ti0.75B7.5",
+          "predicted": 0,
+          "measured": 0,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf1Cr1Zr1Nb0.25Ti0.75B8",
+          "predicted": 0,
+          "measured": 0,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf1Cr1Zr0.75Ti1B7.5",
+          "predicted": 0,
+          "measured": 0,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf1Cr1Zr0.75Nb0.25Ti1B8",
+          "predicted": 0,
+          "measured": 0,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf0.5Cr1Zr0.5Ti1B6",
+          "predicted": 0,
+          "measured": 0,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf0.5Cr1Zr0.5Nb0.25Ti1B6.5",
+          "predicted": 0.04,
+          "measured": 0,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf0.5Cr1Zr1Nb0.5Ti0B6",
+          "predicted": 0,
+          "measured": 0,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf0.5Cr1Zr1Nb0.5Ti0.25B6.5",
+          "predicted": 0,
+          "measured": 0,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf1Cr0Zr0.5Nb1Ti1B7",
+          "predicted": 1,
+          "measured": 1,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf1Cr0.25Zr0.5Nb1Ti1B7.5",
+          "predicted": 1,
+          "measured": 1,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf0.75Cr0.25Zr1Nb1Ti1B8",
+          "predicted": 1,
+          "measured": 1,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf1Cr0.75Zr0.5Nb1Ti1B8.5",
+          "predicted": 1,
+          "measured": 1,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf1Cr0.5Zr1Ti1B7",
+          "predicted": 0.34,
+          "measured": 1,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf0.75Cr1Zr0.25Nb1Ti1B8",
+          "predicted": 1,
+          "measured": 1,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf1Cr0.5Zr1Nb0.25Ti1B7.5",
+          "predicted": 0.95,
+          "measured": 1,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        },
+        {
+          "name": "Hf1Cr0.5Zr1Nb0.75Ti1B8.5",
+          "predicted": 1,
+          "measured": 1,
+          "location": "Table 3 (KNN SP prob vs MP=0/SP=1)"
+        }
+      ]
+    }
+  ],
+  "rule": "Exact Rule 7 (Appendix G): testable iff both blind extractors list >=3 model-selected candidates with printed (predicted, measured) values on one shared quantity & unit agreeing within 1%, or adjudicated from quotes; Spearman rho with average ranks oriented higher=better; permutation p exact for k<=8 and 50,000 shuffles (seed=0) for k>8; top-1 tie-split credit vs sum(b/k)."
+}

@@ -1,0 +1,102 @@
+{
+  "seed": 20261115,
+  "n_papers": 20,
+  "n_grades": 180,
+  "drawn_ids": [
+    "W7167468437",
+    "W4412631569",
+    "W4414997758",
+    "W4414512361",
+    "W4415967446",
+    "W7167371170",
+    "W4417081400",
+    "W4415936044",
+    "W4409760620",
+    "W7160144676",
+    "W4417302532",
+    "W4384405860",
+    "W4405562692",
+    "W7204775304",
+    "W3197435957",
+    "W7128423963",
+    "W4379768025",
+    "W7127395830",
+    "W4412442194",
+    "W7225747851"
+  ],
+  "n_errors_corrected": 1,
+  "n_debatable": 7,
+  "n_confirmed": 172,
+  "error_rate": 0.005555555555555556,
+  "error_rate_ci95_clopper_pearson": [
+    0.0001406445974227719,
+    0.030563341008136236
+  ],
+  "note": "CI treats grades as independent (ignores within-paper clustering), matching the paper's Table 10 convention.",
+  "findings": [
+    {
+      "id": "W7167468437",
+      "element": "P0",
+      "pre_mark": "met",
+      "final_mark": "not_met",
+      "status": "error, corrected",
+      "reason": "No enumerated candidate-space size stated in full text (only 'top 10-20 recipes' shortlisted); both raw quotes pointed to Data Availability Statement."
+    },
+    {
+      "id": "W4415967446",
+      "element": "T1",
+      "pre_mark": "partly_met",
+      "final_mark": "partly_met",
+      "status": "debatable",
+      "reason": "Screening targets specify Tg > 400 K, Eg > 4 eV, epsilon > 3 before synthesis and measured Tg = 472 K is reported, though dielectric constant is unmeasured."
+    },
+    {
+      "id": "W4414997758",
+      "element": "T1",
+      "pre_mark": "partly_met",
+      "final_mark": "partly_met",
+      "status": "debatable",
+      "reason": "Abstract and Table 1 highlight 'zT > 2' and report AL56=2.1, AL71=2.3, ALV=2.1; borderline between prior target and post-hoc benchmark summary."
+    },
+    {
+      "id": "W4409760620",
+      "element": "P4",
+      "pre_mark": "met",
+      "final_mark": "met",
+      "status": "debatable",
+      "reason": "Table 2 explicitly covers synthesized molecules (Candidate-1, 325 nm); Candidates 2-3 appear as '–' in the Exp. column without stating whether synthesis was attempted."
+    },
+    {
+      "id": "W7127395830",
+      "element": "T1",
+      "pre_mark": "met",
+      "final_mark": "met",
+      "status": "debatable",
+      "reason": "Background + 3 SD is an explicit pre-stated operational positivity rule applied to all 5 tested compounds, though it is an analytical LOD rather than a performance goal."
+    },
+    {
+      "id": "W7225747851",
+      "element": "P0",
+      "pre_mark": "met",
+      "final_mark": "met",
+      "status": "debatable",
+      "reason": "States 'a library of FM candidates (17 monomers)', which enumerates the functional-monomer library but not the combinatorial polymer formulation space."
+    },
+    {
+      "id": "W4384405860",
+      "element": "P4",
+      "pre_mark": "partly_met",
+      "final_mark": "partly_met",
+      "status": "debatable",
+      "reason": "All 3 ML-selected polymers reported collectively (with individual values for CTX-A/BAPP and Fig. S7 referenced for the other two); borderline between met and partly_met."
+    },
+    {
+      "id": "W4412631569",
+      "element": "P0",
+      "pre_mark": "not_met",
+      "final_mark": "not_met",
+      "status": "debatable",
+      "reason": "Reports '100 predictions' from the GA-SVR-A model; debatable whether 100 is the scored candidate count or a test batch inside an unenumerated compositional space."
+    }
+  ]
+}

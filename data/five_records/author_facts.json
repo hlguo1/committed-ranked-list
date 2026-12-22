@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Vepa (2026)",
+    "source": "arXiv:2606.23725v2 (full text)",
+    "facts": {
+      "record_completeness": "full",
+      "record_type": "validation",
+      "T1": {"applicable": true, "has_prior_threshold": true, "measured_in_text_or_table": true, "reported_against_threshold": true},
+      "T4": {"applicable": true, "has_prior_threshold": true, "measured_in_text_or_table": true, "reported_against_threshold": true},
+      "P3": {"falsifier_named_before": true},
+      "P4": {"reporting": "declared_exclusions_with_results"},
+      "R": {"public_before": false, "committed_before_public_after": true}
+    },
+    "basis": "Six A/B-grade sodium cathodes (+1 excluded row reported, n=7); prior decision ladder 0.30/0.50 V vs conservative 1.092 V (raw MAE 0.668 V); F1 bias spread >0.15 V fired at 0.4419 V (r = -0.939); failure modes F1-F4 and stop condition F5 committed; repo created 17 June 2026, two days before arXiv v1 (19 June 2026)."
+  },
+  {
+    "name": "Yuan et al. (2024)",
+    "source": "DOI:10.1021/acs.est.4c03686 (abstract & publicly available metadata; main text closed-access)",
+    "facts": {
+      "record_completeness": "partial",
+      "record_type": "discovery",
+      "P0": {"space_size_stated": true},
+      "P1": {"selection": "not_described"},
+      "T1": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": true},
+      "T2": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": false, "measured_in_figure_only": true},
+      "T3": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": false, "measured_in_figure_only": true},
+      "T4": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": false, "measured_in_figure_only": true},
+      "P3": {"falsifier_named_before": false},
+      "P4": {"reporting": "open"},
+      "R": {"public_before": false, "committed_before_public_after": false}
+    },
+    "basis": "2450 virtual pyridine polymers (abstract); capacities 940.13 and 732.74 mg/g (abstract); T2/T3/T4 in SI figures without prior thresholds (per paper Appendix B, Table 6); main text unavailable so P1, P3, P4, R remain open. Note: ACS SI PDF returned HTTP 403 in this VM."
+  },
+  {
+    "name": "Bai et al. (2019)",
+    "source": "PMC7007211 / DOI:10.1021/jacs.9b03591 (Europe PMC full text XML)",
+    "facts": {
+      "record_completeness": "full",
+      "record_type": "discovery",
+      "P0": {"space_size_stated": true},
+      "P1": {"selection": "non_ranking"},
+      "T1": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": true},
+      "T2": {"applicable": false, "has_prior_threshold": false, "measured_in_text_or_table": false},
+      "T3": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": true},
+      "T4": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": true},
+      "P3": {"falsifier_named_before": false},
+      "P4": {"reporting": "declared_exclusions"},
+      "R": {"public_before": false, "committed_before_public_after": false}
+    },
+    "basis": "706 x 9 = 6354 copolymers; 127 dibromides chosen 'so that the range of properties predicted by computation was properly sampled' (diversity, not ranking); rates >6 mmol g-1 h-1, 35h run, leave-one-out R2=0.68 built post-hoc; T2 not applicable (sacrificial H2); 28 unisolated/low-yield excluded in caption."
+  },
+  {
+    "name": "Li et al. (2026)",
+    "source": "arXiv:2611.13536 (full text, homogeneous screen only)",
+    "facts": {
+      "record_completeness": "full",
+      "record_type": "discovery",
+      "P0": {"space_size_stated": true},
+      "P1": {"selection": "uncommitted_ranking"},
+      "T1": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": true},
+      "T2": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": true},
+      "T3": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": false},
+      "T4": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": false, "measured_in_figure_only": true},
+      "P3": {"falsifier_named_before": false},
+      "P4": {"reporting": "all"},
+      "R": {"public_before": false, "committed_before_public_after": false}
+    },
+    "basis": "7,097 generated metallocene candidates; 'we selected three top-ranked catalysts' without committing/publishing the ranking; 187.6 vs 19.2 x10^4 kg mol-1 h-1; 1-octene 41.7% vs 29.4%; no durability quantity; steric descriptors in Extended Data figure."
+  },
+  {
+    "name": "Mancilla et al. (2026)",
+    "source": "arXiv:2608.20596 (full text)",
+    "facts": {
+      "record_completeness": "full",
+      "record_type": "discovery",
+      "P0": {"space_size_stated": true},
+      "P1": {"selection": "non_ranking"},
+      "T1": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": true},
+      "T2": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": true, "measured_in_figure_only": false},
+      "T3": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": false},
+      "T4": {"applicable": true, "has_prior_threshold": false, "measured_in_text_or_table": false},
+      "P3": {"falsifier_named_before": false},
+      "P4": {"reporting": "all"},
+      "R": {"public_before": false, "committed_before_public_after": false}
+    },
+    "basis": "C(10,4)+C(10,5)=462 compositions, 924 relaxed structures; 16 selected by cutoff on rho plus 1 outside cutoff, Table I alphabetical; 3/16 phase-pure corundum; cation phase fractions in Fig. 3; no durability/T3 or quantitative T4; all 16 outcomes reported."
+  }
+]

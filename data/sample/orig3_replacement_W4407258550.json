@@ -1,0 +1,46 @@
+{
+  "id": "W4407258550",
+  "shuffle_rank": 1233,
+  "year": 2025,
+  "route": "epmc_xml",
+  "orig3": true,
+  "replaces_id": "W4387025417",
+  "replaces_reason": "W4387025417 was fetched via added route unpaywall_pdf; W4407258550 is eligible #101 (first eligible paper beyond rank 1217 via original 3 routes).",
+  "domain": "colloidal Cu nanocrystal shape synthesis",
+  "raw_A": {
+    "P0": "met",
+    "P1": "not_met",
+    "T1": "partly_met",
+    "T2": "partly_met",
+    "T3": "not_met",
+    "T4": "partly_met",
+    "P3": "not_met",
+    "P4": "open",
+    "R": "not_met"
+  },
+  "raw_B": {
+    "P0": "met",
+    "P1": "not_met",
+    "T1": "partly_met",
+    "T2": "partly_met",
+    "T3": "not_met",
+    "T4": "partly_met",
+    "P3": "not_met",
+    "P4": "not_met",
+    "R": "not_met"
+  },
+  "marks": {
+    "P0": "met",
+    "P1": "not_met",
+    "T1": "partly_met",
+    "T2": "partly_met",
+    "T3": "not_met",
+    "T4": "partly_met",
+    "P3": "not_met",
+    "P4": "not_met",
+    "R": "not_met"
+  },
+  "adjudication_notes": {
+    "P4": "Full main text read; 9 BO iterations referenced as 'Details about all of the other syntheses can be found in the Supporting Information' -> not_met under full-text Appendix A rule."
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "records": [
+    {
+      "name": "Vepa (2026)",
+      "id": "vepa2026",
+      "author": {
+        "P0": "not_applicable",
+        "P1": "not_applicable",
+        "T1": "met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "met",
+        "P3": "met",
+        "P4": "met",
+        "R": "partly_met"
+      },
+      "extractor_a": {
+        "P0": "not_applicable",
+        "P1": "not_applicable",
+        "T1": "met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "met",
+        "P3": "met",
+        "P4": "met",
+        "R": "partly_met"
+      },
+      "extractor_b": {
+        "P0": "not_applicable",
+        "P1": "not_applicable",
+        "T1": "met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "met",
+        "P3": "met",
+        "P4": "met",
+        "R": "partly_met"
+      },
+      "a_eq_author": 9,
+      "b_eq_author": 9,
+      "a_eq_b": 9
+    },
+    {
+      "name": "Yuan et al. (2024)",
+      "id": "yuan2024",
+      "author": {
+        "P0": "met",
+        "P1": "open",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "partly_met",
+        "T4": "partly_met",
+        "P3": "open",
+        "P4": "open",
+        "R": "open"
+      },
+      "extractor_a": {
+        "P0": "met",
+        "P1": "open",
+        "T1": "partly_met",
+        "T2": "open",
+        "T3": "open",
+        "T4": "open",
+        "P3": "open",
+        "P4": "open",
+        "R": "open"
+      },
+      "extractor_b": {
+        "P0": "met",
+        "P1": "open",
+        "T1": "partly_met",
+        "T2": "open",
+        "T3": "open",
+        "T4": "open",
+        "P3": "open",
+        "P4": "open",
+        "R": "open"
+      },
+      "a_eq_author": 6,
+      "b_eq_author": 6,
+      "a_eq_b": 9
+    },
+    {
+      "name": "Bai et al. (2019)",
+      "id": "bai2019",
+      "author": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met"
+      },
+      "extractor_a": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met"
+      },
+      "extractor_b": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met"
+      },
+      "a_eq_author": 9,
+      "b_eq_author": 9,
+      "a_eq_b": 9
+    },
+    {
+      "name": "Li et al. (2026)",
+      "id": "li2026",
+      "author": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "partly_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met"
+      },
+      "extractor_a": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "partly_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met"
+      },
+      "extractor_b": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "partly_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met"
+      },
+      "a_eq_author": 8,
+      "b_eq_author": 8,
+      "a_eq_b": 9
+    },
+    {
+      "name": "Mancilla et al. (2026)",
+      "id": "mancilla2026",
+      "author": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met"
+      },
+      "extractor_a": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "partly_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met"
+      },
+      "extractor_b": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "partly_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met"
+      },
+      "a_eq_author": 8,
+      "b_eq_author": 8,
+      "a_eq_b": 9
+    }
+  ],
+  "total_marks": 45,
+  "a_eq_author_total": 40,
+  "b_eq_author_total": 40,
+  "a_eq_b_total": 45
+}

@@ -1,0 +1,125 @@
+{
+  "vepa2026": {
+    "id": "vepa2026",
+    "eligible": true,
+    "domain": "Na-ion battery cathode voltage screening",
+    "record_type": "validation",
+    "record_completeness": "full",
+    "has_public_presynthesis_record": false,
+    "committed_before_public_after": true,
+    "space_size_stated": false,
+    "selection": "not_described",
+    "tiers": {
+      "T1": {"applicable": true, "measured_in_text_or_table": true, "measured_in_figure_only": false, "prior_threshold": true, "reported_against_threshold": true},
+      "T2": {"applicable": false, "measured_in_text_or_table": false, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T3": {"applicable": false, "measured_in_text_or_table": false, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T4": {"applicable": true, "measured_in_text_or_table": true, "measured_in_figure_only": false, "prior_threshold": true, "reported_against_threshold": true}
+    },
+    "falsifier_named": true,
+    "reporting": "declared_exclusions_with_results",
+    "quotes": {
+      "T1": {"quote": "the conservative primary metric of 1.092 V sits far above the 0.50 V threshold", "location": "Sec. IV B, Table II"},
+      "T4": {"quote": "The spread between family biases (families with n >= 5) is 0.4419 V, which fires pre-registered failure mode F1", "location": "Table I caption; Sec. IV A"},
+      "P3": {"quote": "F1 fires when per-family bias estimates spread by more than 0.15 V", "location": "Sec. III; App. C"},
+      "P4": {"quote": "n = 6 after one documented exclusion; verdict unchanged at n = 7", "location": "Abstract; Table II"},
+      "R": {"quote": "committed at bd254c2 before any bias-corrected metric was computed", "location": "App. C"}
+    }
+  },
+  "yuan2024": {
+    "id": "yuan2024",
+    "eligible": true,
+    "domain": "Pyridine-based polymer adsorbents for ReO4- removal",
+    "record_type": "discovery",
+    "record_completeness": "partial",
+    "has_public_presynthesis_record": false,
+    "committed_before_public_after": false,
+    "space_size_stated": true,
+    "selection": "not_described",
+    "tiers": {
+      "T1": {"applicable": true, "measured_in_text_or_table": true, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T2": {"applicable": true, "measured_in_text_or_table": false, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T3": {"applicable": true, "measured_in_text_or_table": false, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T4": {"applicable": true, "measured_in_text_or_table": false, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false}
+    },
+    "falsifier_named": false,
+    "reporting": "open",
+    "quotes": {
+      "P0": {"quote": "predicting and screening the 2450 virtual pyridine polymers obtained by MGA", "location": "Abstract"},
+      "T1": {"quote": "The adsorption capacity reached 940.13 (F-C-CTF) and 732.74 mg g-1 (Cl-C-CTF)", "location": "Abstract"}
+    }
+  },
+  "bai2019": {
+    "id": "bai2019",
+    "eligible": false,
+    "domain": "Organic polymer photocatalysts for hydrogen evolution",
+    "record_type": "discovery",
+    "record_completeness": "full",
+    "has_public_presynthesis_record": false,
+    "committed_before_public_after": false,
+    "space_size_stated": true,
+    "selection": "non_ranking",
+    "tiers": {
+      "T1": {"applicable": true, "measured_in_text_or_table": true, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T2": {"applicable": false, "measured_in_text_or_table": false, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T3": {"applicable": true, "measured_in_text_or_table": true, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T4": {"applicable": true, "measured_in_text_or_table": true, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false}
+    },
+    "falsifier_named": false,
+    "reporting": "declared_exclusions",
+    "quotes": {
+      "P0": {"quote": "6354 candidate co-polymers in total", "location": "Introduction"},
+      "P1": {"quote": "so that the range of properties predicted by computation was properly sampled", "location": "Results and Discussion"},
+      "P4": {"quote": "28 materials were not isolated or were isolated in low yields and were therefore not included in the study", "location": "Figure 1 caption"}
+    }
+  },
+  "li2026": {
+    "id": "li2026",
+    "eligible": true,
+    "domain": "homogeneous polymerization and heterogeneous photocatalysis catalysts",
+    "record_type": "discovery",
+    "record_completeness": "full",
+    "has_public_presynthesis_record": false,
+    "committed_before_public_after": false,
+    "space_size_stated": true,
+    "selection": "uncommitted_ranking",
+    "tiers": {
+      "T1": {"applicable": true, "measured_in_text_or_table": true, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T2": {"applicable": true, "measured_in_text_or_table": true, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T3": {"applicable": true, "measured_in_text_or_table": false, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T4": {"applicable": true, "measured_in_text_or_table": false, "measured_in_figure_only": true, "prior_threshold": false, "reported_against_threshold": false}
+    },
+    "falsifier_named": false,
+    "reporting": "missing",
+    "quotes": {
+      "P0": {"quote": "the adapted model ranked 7,097 automatically generated structures by predicted activity.", "location": "Main"},
+      "P1": {"quote": "we selected three top-ranked catalysts for synthesis and experimental comparison", "location": "Main"},
+      "T1": {"quote": "CPP-Zr delivers record activity (187.6 × 104 kg/(mol·h)", "location": "Fig. 3e caption"},
+      "T2": {"quote": "Its 1-octene incorporation reached 41.7% ... compared with 29.4% for CG-Ti.", "location": "Main"}
+    }
+  },
+  "mancilla2026": {
+    "id": "mancilla2026",
+    "eligible": true,
+    "domain": "trivalent A2O3 high entropy oxides",
+    "record_type": "discovery",
+    "record_completeness": "full",
+    "has_public_presynthesis_record": false,
+    "committed_before_public_after": false,
+    "space_size_stated": true,
+    "selection": "non_ranking",
+    "tiers": {
+      "T1": {"applicable": true, "measured_in_text_or_table": true, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T2": {"applicable": true, "measured_in_text_or_table": true, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T3": {"applicable": true, "measured_in_text_or_table": false, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false},
+      "T4": {"applicable": true, "measured_in_text_or_table": true, "measured_in_figure_only": false, "prior_threshold": false, "reported_against_threshold": false}
+    },
+    "falsifier_named": false,
+    "reporting": "all",
+    "quotes": {
+      "P0": {"quote": "462 possible four- and five-component high entropy oxide compounds", "location": "Section III"},
+      "T1": {"quote": "identify three compositions (4c-1, 5c-4, and 5c-7) that formed into a phase pure HEO", "location": "Section IV.A"},
+      "T2": {"quote": "the bixbyite phase, which accounts for approximately 30% of the cation phase fraction", "location": "Section IV.C.1"},
+      "T4": {"quote": "majority phase in just one case (5c-5) and appeared as a secondary phase in only 2 other compositions", "location": "Section IV.C.1"}
+    }
+  }
+}

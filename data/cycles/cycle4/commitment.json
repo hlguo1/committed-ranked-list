@@ -1,0 +1,10 @@
+{
+  "cycle": 4,
+  "committed_utc": "2026-12-22T02:39:19.182346+00:00",
+  "hashes": {
+    "DESIGN.md": "4337391b80c0671032601165958fffbc10dc2d5aaea3e85472641033aa95c890",
+    "ranked_list.json": "2cbc7ef77fd971c22ed1d82fedf36bd9fcd95d79e26a996de2a5989ce223f751",
+    "run_ternary_cycle.py": "8d9f353796dd3353806e8effda51927e02b9687ccc41307c42456c5f54a6982a"
+  },
+  "note": "Committed strictly before starting any GPAW DFT calculation for this cycle."
+}

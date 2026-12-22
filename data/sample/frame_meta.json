@@ -1,0 +1,14 @@
+{
+  "filter": "title_and_abstract.search:(\"machine learning\" OR \"deep learning\" OR \"active learning\" OR \"neural network\" OR \"Bayesian optimization\") AND (discovery OR screening) AND (synthesized OR \"experimental validation\" OR experimentally),publication_year:2019-2026,type:article|preprint,open_access.is_oa:true,primary_topic.field.id:25|16",
+  "accessed_date": "2026-12-21",
+  "raw_rows": 2441,
+  "unique_works": 2441,
+  "frame_ids_sha256": "134752da7003ced7597a0a9bacdbe54ce09b7c3f4623d729322261550eb9b0e9",
+  "shuffle_seed": 20261114,
+  "by_era": {
+    "2019-2023": 548,
+    "2024-2026": 1893,
+    "other": 0
+  },
+  "table9_first10_overlap": "9/10"
+}

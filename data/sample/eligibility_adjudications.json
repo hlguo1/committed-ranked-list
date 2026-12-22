@@ -1,0 +1,50 @@
+{
+  "W3194957302": {
+    "eligible": false,
+    "reason": "Automated single-film PFM microscopy active-learning loop (sequential pixel selection over a 237x237 grid), not multi-candidate material synthesis or experimental testing of model-selected materials."
+  },
+  "W4281631239": {
+    "eligible": true,
+    "reason": "ML/PSP framework screens >8.20e18 Pb-free hybrid perovskite compositions and synthesizes/measures 3 new mixed MASnxGe1-xI3 compositions (plus 2 endpoints) in the same paper; P1=non_ranking (literature-gap choice)."
+  },
+  "W4417307433": {
+    "eligible": false,
+    "reason": "3D-printed photoreactor hardware geometry optimization (chemical-engineering equipment, not candidate materials/formulations) using sequential 1-geometry-per-iteration BO."
+  },
+  "W3162744268": {
+    "eligible": false,
+    "reason": "No physical synthesis or experimental testing in this paper; web-scrapes 24 GBC-predicted perovskites from existing literature (17 corroborated) and runs DFT on 6."
+  },
+  "W2998146750": {
+    "eligible": false,
+    "reason": "All 22 diboride compositions were synthesized first under thermodynamic/size criteria; the ML logistic classifier was fitted post-hoc in Section 3.5 with no model-selected candidate subsequently synthesized."
+  },
+  "W7164942031": {
+    "eligible": false,
+    "reason": "No new synthesis: trains ML on 52 literature NiTiZr alloys and benchmarks on 1 alloy from the author's previous work [34]."
+  },
+  "W2945288028": {
+    "eligible": false,
+    "reason": "Purely computational MOF mechanical-stability study (MD simulations + ANN); no physical synthesis or lab measurement."
+  },
+  "W7211986618": {
+    "eligible": true,
+    "reason": "ML screens 282,242 FeCo-based alloy compositions to 22; laser-cladded rare-earth FeCo alloys are fabricated and experimentally measured for EMI shielding effectiveness (Table 10)."
+  },
+  "W4364381813": {
+    "eligible": false,
+    "reason": "Sequential 1-at-a-time Bayesian optimization (A1 in iter 4, fed back, A2 in iter 5); iter 3 batch of 3 used CALPHAD CT rule, not ML."
+  },
+  "W4403104059": {
+    "eligible": false,
+    "reason": "1-at-a-time sequential Bayesian optimization (4 iterations per strategy, 1 composition synthesized and fed back per iteration)."
+  },
+  "W4401364952": {
+    "eligible": false,
+    "reason": "1-at-a-time sequential Bayesian optimization (20 active-learning iterations selecting and measuring 1 PEDOT film per round before updating the GPR, followed by validation replicates of the single optimum/maximum)."
+  },
+  "W4401339781": {
+    "eligible": false,
+    "reason": "3D-printed coiled-tube flow-reactor hardware geometry optimization via CFD and multi-fidelity BO (chemical-engineering equipment, not candidate materials/compositions/formulations), consistent with W4417307433."
+  }
+}

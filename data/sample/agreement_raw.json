@@ -1,0 +1,1027 @@
+{
+  "n_papers": 100,
+  "n_grades": 900,
+  "overall": {
+    "n": 900,
+    "raw": 0.9133333333333333,
+    "raw_count": 822,
+    "kappa": 0.872507355344884,
+    "ac1": 0.8955948500151979,
+    "Q": 5
+  },
+  "per_element": {
+    "P0": {
+      "n": 100,
+      "raw": 0.94,
+      "raw_count": 94,
+      "kappa": 0.851190476190476,
+      "ac1": 0.8994638069705093,
+      "Q": 2
+    },
+    "P1": {
+      "n": 100,
+      "raw": 0.98,
+      "raw_count": 98,
+      "kappa": 0.4923857868020313,
+      "ac1": 0.9791840133222315,
+      "Q": 2
+    },
+    "T1": {
+      "n": 100,
+      "raw": 0.96,
+      "raw_count": 96,
+      "kappa": 0.7144896502498216,
+      "ac1": 0.9570019617854935,
+      "Q": 3
+    },
+    "T2": {
+      "n": 100,
+      "raw": 0.86,
+      "raw_count": 86,
+      "kappa": 0.5612660607959886,
+      "ac1": 0.8334671543700003,
+      "Q": 3
+    },
+    "T3": {
+      "n": 100,
+      "raw": 0.88,
+      "raw_count": 88,
+      "kappa": 0.8160919540229885,
+      "ac1": 0.8219782665133701,
+      "Q": 3
+    },
+    "T4": {
+      "n": 100,
+      "raw": 0.76,
+      "raw_count": 76,
+      "kappa": 0.36440677966101687,
+      "ac1": 0.725823956131833,
+      "Q": 4
+    },
+    "P3": {
+      "n": 100,
+      "raw": 1.0,
+      "raw_count": 100,
+      "kappa": 1.0,
+      "ac1": 1.0,
+      "Q": 2
+    },
+    "P4": {
+      "n": 100,
+      "raw": 0.84,
+      "raw_count": 84,
+      "kappa": 0.7234226447709593,
+      "ac1": 0.8020496113161638,
+      "Q": 4
+    },
+    "R": {
+      "n": 100,
+      "raw": 1.0,
+      "raw_count": 100,
+      "kappa": null,
+      "ac1": 1.0,
+      "Q": 1
+    }
+  },
+  "n_disagreements": 78,
+  "disagreements": [
+    {
+      "rank": 0,
+      "id": "W4281631239",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 5,
+      "id": "W4411072244",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 5,
+      "id": "W4411072244",
+      "elem": "P4",
+      "A": "open",
+      "B": "not_met"
+    },
+    {
+      "rank": 33,
+      "id": "W7127918083",
+      "elem": "T2",
+      "A": "not_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 36,
+      "id": "W4412631569",
+      "elem": "P0",
+      "A": "not_met",
+      "B": "met"
+    },
+    {
+      "rank": 48,
+      "id": "W7127395830",
+      "elem": "T1",
+      "A": "met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 48,
+      "id": "W7127395830",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 78,
+      "id": "W7170075196",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 82,
+      "id": "W7128095061",
+      "elem": "T4",
+      "A": "not_met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 106,
+      "id": "W4360941985",
+      "elem": "T2",
+      "A": "not_applicable",
+      "B": "not_met"
+    },
+    {
+      "rank": 106,
+      "id": "W4360941985",
+      "elem": "P4",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 137,
+      "id": "W4407064821",
+      "elem": "P0",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 138,
+      "id": "W4415445396",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 147,
+      "id": "W4379768025",
+      "elem": "T3",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 147,
+      "id": "W4379768025",
+      "elem": "T4",
+      "A": "not_met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 152,
+      "id": "W2941054058",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 157,
+      "id": "W4387025417",
+      "elem": "T2",
+      "A": "not_met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 157,
+      "id": "W4387025417",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 163,
+      "id": "W7167230300",
+      "elem": "P0",
+      "A": "not_met",
+      "B": "met"
+    },
+    {
+      "rank": 173,
+      "id": "W7203691679",
+      "elem": "T2",
+      "A": "not_met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 173,
+      "id": "W7203691679",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 187,
+      "id": "W7130518154",
+      "elem": "T2",
+      "A": "not_applicable",
+      "B": "not_met"
+    },
+    {
+      "rank": 217,
+      "id": "W4413874996",
+      "elem": "T2",
+      "A": "not_applicable",
+      "B": "partly_met"
+    },
+    {
+      "rank": 241,
+      "id": "W4409760620",
+      "elem": "P0",
+      "A": "not_met",
+      "B": "met"
+    },
+    {
+      "rank": 241,
+      "id": "W4409760620",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 241,
+      "id": "W4409760620",
+      "elem": "P4",
+      "A": "not_met",
+      "B": "met"
+    },
+    {
+      "rank": 243,
+      "id": "W7140139543",
+      "elem": "T4",
+      "A": "not_met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 244,
+      "id": "W4417302532",
+      "elem": "P0",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 244,
+      "id": "W4417302532",
+      "elem": "P4",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 250,
+      "id": "W4412943124",
+      "elem": "P0",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 308,
+      "id": "W4409832131",
+      "elem": "P4",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 332,
+      "id": "W4401245451",
+      "elem": "P4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 334,
+      "id": "W7211986618",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 347,
+      "id": "W4403245491",
+      "elem": "T2",
+      "A": "partly_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 362,
+      "id": "W4415699849",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 382,
+      "id": "W4412442194",
+      "elem": "T2",
+      "A": "partly_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 382,
+      "id": "W4412442194",
+      "elem": "T3",
+      "A": "not_met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 382,
+      "id": "W4412442194",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 399,
+      "id": "W4409649139",
+      "elem": "P1",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 399,
+      "id": "W4409649139",
+      "elem": "T2",
+      "A": "partly_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 399,
+      "id": "W4409649139",
+      "elem": "T3",
+      "A": "not_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 405,
+      "id": "W7140303491",
+      "elem": "T2",
+      "A": "partly_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 423,
+      "id": "W4387771514",
+      "elem": "T2",
+      "A": "partly_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 423,
+      "id": "W4387771514",
+      "elem": "T4",
+      "A": "not_met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 473,
+      "id": "W7168166430",
+      "elem": "T2",
+      "A": "not_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 473,
+      "id": "W7168166430",
+      "elem": "T3",
+      "A": "not_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 578,
+      "id": "W4404959167",
+      "elem": "T2",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 578,
+      "id": "W4404959167",
+      "elem": "P4",
+      "A": "not_met",
+      "B": "met"
+    },
+    {
+      "rank": 581,
+      "id": "W4389132715",
+      "elem": "P1",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 586,
+      "id": "W7221132440",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 598,
+      "id": "W4416347440",
+      "elem": "T1",
+      "A": "met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 601,
+      "id": "W7160144676",
+      "elem": "T3",
+      "A": "not_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 601,
+      "id": "W7160144676",
+      "elem": "P4",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 605,
+      "id": "W7214542267",
+      "elem": "T1",
+      "A": "met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 616,
+      "id": "W4414342114",
+      "elem": "T3",
+      "A": "not_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 617,
+      "id": "W4312203472",
+      "elem": "T3",
+      "A": "not_met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 617,
+      "id": "W4312203472",
+      "elem": "T4",
+      "A": "not_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 617,
+      "id": "W4312203472",
+      "elem": "P4",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 661,
+      "id": "W7163912297",
+      "elem": "T4",
+      "A": "not_applicable",
+      "B": "partly_met"
+    },
+    {
+      "rank": 683,
+      "id": "W4407856963",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 690,
+      "id": "W2971440179",
+      "elem": "T3",
+      "A": "not_met",
+      "B": "not_applicable"
+    },
+    {
+      "rank": 742,
+      "id": "W4414997758",
+      "elem": "T3",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 757,
+      "id": "W7223296422",
+      "elem": "T3",
+      "A": "not_applicable",
+      "B": "not_met"
+    },
+    {
+      "rank": 773,
+      "id": "W7171396611",
+      "elem": "T3",
+      "A": "not_applicable",
+      "B": "not_met"
+    },
+    {
+      "rank": 783,
+      "id": "W7225747851",
+      "elem": "P4",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 786,
+      "id": "W7203687622",
+      "elem": "T4",
+      "A": "not_applicable",
+      "B": "not_met"
+    },
+    {
+      "rank": 829,
+      "id": "W4400451665",
+      "elem": "P4",
+      "A": "met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 879,
+      "id": "W4367550728",
+      "elem": "T3",
+      "A": "not_met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 879,
+      "id": "W4367550728",
+      "elem": "P4",
+      "A": "met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 899,
+      "id": "W4417438247",
+      "elem": "P4",
+      "A": "met",
+      "B": "open"
+    },
+    {
+      "rank": 1012,
+      "id": "W2977362469",
+      "elem": "T4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 1022,
+      "id": "W4417081400",
+      "elem": "T4",
+      "A": "not_met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 1029,
+      "id": "W3203436218",
+      "elem": "P4",
+      "A": "partly_met",
+      "B": "not_met"
+    },
+    {
+      "rank": 1040,
+      "id": "W7208782443",
+      "elem": "P4",
+      "A": "met",
+      "B": "open"
+    },
+    {
+      "rank": 1134,
+      "id": "W4416054406",
+      "elem": "T4",
+      "A": "met",
+      "B": "partly_met"
+    },
+    {
+      "rank": 1178,
+      "id": "W2988203096",
+      "elem": "T1",
+      "A": "met",
+      "B": "not_met"
+    },
+    {
+      "rank": 1178,
+      "id": "W2988203096",
+      "elem": "P4",
+      "A": "met",
+      "B": "open"
+    },
+    {
+      "rank": 1191,
+      "id": "W4310602585",
+      "elem": "T2",
+      "A": "not_applicable",
+      "B": "not_met"
+    }
+  ],
+  "rare_positives_raw": [
+    {
+      "rank": 48,
+      "id": "W7127395830",
+      "coder": "A",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 244,
+      "id": "W4417302532",
+      "coder": "A",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 244,
+      "id": "W4417302532",
+      "coder": "B",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 399,
+      "id": "W4409649139",
+      "coder": "A",
+      "flags": [
+        "P1=committed"
+      ]
+    },
+    {
+      "rank": 581,
+      "id": "W4389132715",
+      "coder": "A",
+      "flags": [
+        "P1=committed"
+      ]
+    },
+    {
+      "rank": 581,
+      "id": "W4389132715",
+      "coder": "B",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 586,
+      "id": "W7221132440",
+      "coder": "A",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 586,
+      "id": "W7221132440",
+      "coder": "B",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 598,
+      "id": "W4416347440",
+      "coder": "A",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 601,
+      "id": "W7160144676",
+      "coder": "A",
+      "flags": [
+        "P1=committed"
+      ]
+    },
+    {
+      "rank": 601,
+      "id": "W7160144676",
+      "coder": "B",
+      "flags": [
+        "P1=committed"
+      ]
+    },
+    {
+      "rank": 605,
+      "id": "W7214542267",
+      "coder": "A",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 616,
+      "id": "W4414342114",
+      "coder": "A",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 616,
+      "id": "W4414342114",
+      "coder": "B",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 771,
+      "id": "W7213744749",
+      "coder": "A",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 771,
+      "id": "W7213744749",
+      "coder": "B",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 909,
+      "id": "W7137995981",
+      "coder": "A",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 909,
+      "id": "W7137995981",
+      "coder": "B",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 1134,
+      "id": "W4416054406",
+      "coder": "A",
+      "flags": [
+        "T4.prior_thresh"
+      ]
+    },
+    {
+      "rank": 1178,
+      "id": "W2988203096",
+      "coder": "A",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 1178,
+      "id": "W2988203096",
+      "coder": "B",
+      "flags": [
+        "T1.prior_thresh"
+      ]
+    },
+    {
+      "rank": 1191,
+      "id": "W4310602585",
+      "coder": "A",
+      "flags": [
+        "P3=true"
+      ]
+    },
+    {
+      "rank": 1191,
+      "id": "W4310602585",
+      "coder": "B",
+      "flags": [
+        "P3=true"
+      ]
+    }
+  ],
+  "p4_missing_raw": [
+    {
+      "rank": 5,
+      "id": "W4411072244",
+      "A": "open",
+      "B": "missing"
+    },
+    {
+      "rank": 33,
+      "id": "W7127918083",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 106,
+      "id": "W4360941985",
+      "A": "all",
+      "B": "missing"
+    },
+    {
+      "rank": 138,
+      "id": "W4415445396",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 147,
+      "id": "W4379768025",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 157,
+      "id": "W4387025417",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 241,
+      "id": "W4409760620",
+      "A": "missing",
+      "B": "all"
+    },
+    {
+      "rank": 244,
+      "id": "W4417302532",
+      "A": "all",
+      "B": "missing"
+    },
+    {
+      "rank": 308,
+      "id": "W4409832131",
+      "A": "all",
+      "B": "missing"
+    },
+    {
+      "rank": 332,
+      "id": "W4401245451",
+      "A": "declared_exclusions",
+      "B": "missing"
+    },
+    {
+      "rank": 334,
+      "id": "W7211986618",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 385,
+      "id": "W4413087717",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 405,
+      "id": "W7140303491",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 423,
+      "id": "W4387771514",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 473,
+      "id": "W7168166430",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 480,
+      "id": "W3200430486",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 491,
+      "id": "W4412073179",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 529,
+      "id": "W7167468437",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 578,
+      "id": "W4404959167",
+      "A": "missing",
+      "B": "all"
+    },
+    {
+      "rank": 586,
+      "id": "W7221132440",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 598,
+      "id": "W4416347440",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 601,
+      "id": "W7160144676",
+      "A": "all",
+      "B": "missing"
+    },
+    {
+      "rank": 617,
+      "id": "W4312203472",
+      "A": "all",
+      "B": "missing"
+    },
+    {
+      "rank": 644,
+      "id": "W7167275192",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 661,
+      "id": "W7163912297",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 681,
+      "id": "W7164843593",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 683,
+      "id": "W4407856963",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 699,
+      "id": "W4400519175",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 701,
+      "id": "W4389101205",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 708,
+      "id": "W4405562692",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 742,
+      "id": "W4414997758",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 783,
+      "id": "W7225747851",
+      "A": "all",
+      "B": "missing"
+    },
+    {
+      "rank": 811,
+      "id": "W3184630870",
+      "A": "missing",
+      "B": "missing"
+    },
+    {
+      "rank": 1029,
+      "id": "W3203436218",
+      "A": "declared_exclusions",
+      "B": "missing"
+    }
+  ]
+}

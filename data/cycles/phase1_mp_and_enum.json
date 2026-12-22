@@ -1,0 +1,49 @@
+{
+  "hull_check": {
+    "checked": 2000,
+    "matched_1meV": 1927,
+    "match_pct": 96.35,
+    "max_err_eV": 0.13474286421052373,
+    "median_err_eV": 1.7000002100475697e-09
+  },
+  "c3": {
+    "prototypes": 356,
+    "generated_formulas": 3666,
+    "novel_formulas": 1687,
+    "eligible_formulas": 396,
+    "eligible_chem_systems": 197,
+    "sample_eligible": [
+      "AlSiSe2",
+      "Ba(CaSn)2",
+      "Ba(InSn)2",
+      "Ba(SrSn)2",
+      "Ba2BeIn",
+      "Ba2BeSn2",
+      "Ba2CaSn2",
+      "Ba2InSn",
+      "Ba2SrSn2",
+      "Ba4BeSn3"
+    ]
+  },
+  "c4": {
+    "prototypes": 852,
+    "generated_formulas": 5921,
+    "novel_formulas": 3325,
+    "eligible_formulas": 978,
+    "eligible_chem_systems": 448,
+    "sample_eligible": [
+      "Ag2PbSe3",
+      "Ag6AsPb",
+      "Ag6BiPb",
+      "Ag6GeBi",
+      "Ag6GeSb",
+      "Ag6SbPb",
+      "Ag6SnAs",
+      "Ag6SnBi",
+      "AgAsPb",
+      "AgBiPb"
+    ]
+  },
+  "mp_rows": 142666,
+  "wbm_rows": 256963
+}

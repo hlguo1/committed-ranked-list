@@ -1,0 +1,18 @@
+{
+  "ecut": 400,
+  "kdens": 2.0,
+  "relax_steps": 0,
+  "fmax_relax": 0.05,
+  "convergence": {
+    "density": 0.001,
+    "eigenstates": 1e-06
+  },
+  "niggli_reduce": true,
+  "symmetry": "auto (blowup<=1.5 -> {}, else {'point_group': False})",
+  "n_jobs": 234,
+  "n_arm_refs": 164,
+  "n_arm_cands": 70,
+  "ref_start": "Materials Project structure (refs.jsonl)",
+  "cand_start": "Winning MACE-relaxed structure",
+  "ref_cache": "data/cache/gpaw_refs_shared.jsonl"
+}

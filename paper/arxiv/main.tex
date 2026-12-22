@@ -1,0 +1,637 @@
+\pdfoutput=1
+\documentclass[10pt]{article}
+\usepackage[letterpaper,textwidth=5.75in,textheight=9in,centering]{geometry}
+\usepackage{times}
+\usepackage[round]{natbib}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{microtype}
+\emergencystretch=3em
+
+% NeurIPS-style paragraph spacing and crisp section headings
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{\z@}%
+  {-2.0ex \@plus -0.5ex \@minus -0.2ex}%
+  {1.0ex \@plus 0.2ex}%
+  {\large\bfseries}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+  {-1.6ex \@plus -0.5ex \@minus -0.2ex}%
+  {0.6ex \@plus 0.2ex}%
+  {\normalsize\bfseries}}
+\renewcommand{\subsubsection}{\@startsection{subsubsection}{3}{\z@}%
+  {-1.4ex \@plus -0.4ex \@minus -0.2ex}%
+  {0.5ex \@plus 0.2ex}%
+  {\normalsize\bfseries}}
+\makeatother
+
+\renewenvironment{abstract}{%
+  \begin{center}%
+    {\large\bfseries Abstract\vspace{-0.25em}}%
+  \end{center}%
+  \begin{list}{}{%
+    \setlength{\leftmargin}{0.35in}%
+    \setlength{\rightmargin}{0.35in}%
+    \setlength{\listparindent}{0pt}%
+    \setlength{\itemindent}{0pt}%
+    \setlength{\parsep}{5.5pt}%
+    \setlength{\topsep}{4pt}%
+  }\item\relax
+}{\end{list}\vspace{0.5em}}
+
+\hypersetup{
+    colorlinks=true,
+    citecolor=blue!55!black,
+    linkcolor=red!50!black,
+    urlcolor=blue!55!black,
+    pdftitle={Committing the Ranked List: A Protocol and an Audit for Model-Guided Materials Discovery},
+    pdfauthor={Haolin Guo, Zhiruo Zhao, and Shuyan Chen}
+}
+
+\begin{document}
+
+\vbox{%
+  \hsize\textwidth
+  \linewidth\hsize
+  \noindent\rule{\linewidth}{4pt}\par
+  \vspace{0.18in}
+  \centering
+  {\LARGE\bfseries Committing the Ranked List: A Protocol and an Audit\\[0.2em]
+  for Model-Guided Materials Discovery\par}
+  \vspace{0.14in}
+  \noindent\rule{\linewidth}{1pt}\par
+  \vspace{1.5em}
+  {\normalsize
+    \textbf{Haolin Guo}$^{1,\dagger}$\hspace{2.5em}%
+    \textbf{Zhiruo Zhao}$^{2}$\hspace{2.5em}%
+    \textbf{Shuyan Chen}$^{2}$\par}
+  \vspace{0.55em}
+  {\normalsize
+    $^{1}$Columbia University\hspace{2.0em}$^{2}$Barnard College\par}
+  \vspace{0.4em}
+  {\small $^{\dagger}$Correspondence: \texttt{hg2691@columbia.edu}\par}
+  \vspace{1.4em}
+}
+
+\begin{abstract}
+Papers on model-guided materials discovery usually report the candidates that worked. The ranking that picked them, the success thresholds, and the observations that would have counted against the model are rarely on record before synthesis. We propose a protocol for one discovery cycle with five elements, all on a timestamped record: an enumerated candidate space, a ranked list committed before synthesis, numeric validation thresholds, at least one named falsifier, and complete reporting. A deterministic checker grades a published record against it from extracted facts. In a random sample of 100 open-access machine-learning-guided discovery papers (2019--2026) drawn from a live OpenAlex frame of 2,441 works, with facts extracted independently by two blind extraction passes (distinct instruction protocols, same underlying model family; raw agreement 822/900 = 91.3\%, $\kappa=0.87$, AC1=0.90), none documents a ranked list committed before synthesis (0/100, 95\% upper bound 3.6\%). One paper names an operational countertest against random sampling (P3: 1/100), and none points to a public pre-synthesis record (R: 0/100). Eight report a numeric threshold prior to measurement (T1: 8/100), and 73/100 report the outcome of every attempted candidate. Only 10 of the 100 papers report enough printed predicted and measured values to check the ranking afterwards; all 10 of 10 show positive rank correlation (one-sided sign test $p=0.0010$, median $\rho=0.89$). We run four committed cycles on computational testbeds with SHA-256 receipts verified before labels are opened or computed. On disjoint 1,000-crystal draws from WBM, ranking by predicted formation energy (cycle~1) achieves top-50 MAE 0.045\,eV/atom yet puts only 13/50 on the hull versus 13/50 at random (F1 and F2 fire), while ranking by predicted hull distance (cycle~2) puts 40/50 versus 4/50 (no falsifier fires; T2 misses narrowly at 0.101\,eV/atom). On 396 and 978 newly enumerated hypothetical ternaries labeled with GPAW PBE single-point calculations on winning MACE-relaxed structures (cycles~3 and~4), top-arm stability is 10/30 versus 1/30 (random) and 30--34/80 versus 2--3/80 (random), with Spearman $\rho=0.88$ and $0.89$. An audit of four published discovery records and a pre-registered validation study exhibits the same structural gaps. The checker, all five-record and 100-paper audit files, the spot-check and rank-test tables, all four committed cycle records with SHA-256 receipts, and the example record are available at \url{https://github.com/hlguo1/committed-ranked-list}.
+\end{abstract}
+
+\section{Introduction}
+
+A typical model-guided discovery cycle enumerates candidates, ranks them with a model, then synthesizes and measures the top few. The resulting paper usually reports the winners, but rarely the ranking, the threshold a candidate had to reach, or the observation that would have shown the ranking wrong. Without these, the claim that the model found the winners cannot fail.
+
+Pre-registration, a public record of hypotheses and analysis rules made before the data are seen, is the standard answer to this problem in other sciences \citep{nosek2018preregistration,chambers2022past}. In materials machine learning we found it in validation but not in discovery. \citet{vepa2026computational} committed decision thresholds, a conservative primary metric, four failure modes, and a stop condition to a repository before validating a machine-learned sodium-cathode voltage screen against experiment-anchored literature values. The screen failed: on six known cathodes the raw held-out mean absolute error was 0.668\,V, the conservative metric reached 1.092\,V against a 0.50\,V ``not screening-grade'' bar, and the residual was strongly voltage-dependent ($r=-0.939$), which rules out an additive correction. The screen was retired, and the failure was legible because the terms were set beforehand.
+
+Our contributions are:
+\begin{itemize}
+  \item A protocol for one discovery cycle (\S\ref{sec:protocol}).
+  \item A deterministic checker with explicit rules that grades a published record from extracted facts (\S\ref{sec:checker}).
+  \item Measured rates from a random sample of 100 open-access papers (\S\ref{sec:sample}), with facts extracted independently by two isolated blind extraction passes (distinct instruction protocols, same underlying model family) and agreement reported per element, plus a full-text audit of 69 flagged papers, a 20-paper spot check, and a rank-order test.
+  \item Four committed cycles run under the protocol (\S\ref{sec:cycles}), each hashed and verified before its labels were opened or computed: two on public WBM crystals and two on newly enumerated ternary compounds labeled with GPAW PBE DFT.
+  \item A closer audit of five published records (\S\ref{sec:five}), including an exact after-the-fact placement test on the one record that reports every outcome with its score.
+\end{itemize}
+
+\section{Related Work}
+
+\textbf{Pre-registration and structured reporting.} Pre-registration separates prediction from postdiction by fixing hypotheses and analyses before outcomes are observed \citep{nosek2018preregistration}. Registered Reports go further and review the study design before results exist \citep{chambers2022past}. Within machine-learning-based science, \citet{kapoor2023leakage} documented leakage across 17 fields and proposed model info sheets, a structured record that makes the most common errors checkable. Our record schema plays the same role for the selection step of a discovery cycle; it does not judge model quality.
+
+\textbf{Pre-registered validation in materials.} \citet{vepa2026computational} is the closest related work. Vepa governs the validation of an existing screen, where there are no candidates to synthesize and no risk that a winner is relabeled as the model's pick. We govern a cycle not yet run, from candidate space to synthesis order to falsifier, and we offer a reusable template rather than an assessment of one screen.
+
+\textbf{Discovery at scale and its critics.} GNoME \citep{merchant2023scaling} runs rounds of active learning in which graph networks filter generated candidates against an energy threshold and rank polymorphs for DFT evaluation. The A-Lab \citep{szymanski2023autonomous} proposes up to five initial recipes per target from a literature-similarity model and iterates with active learning until the target is the majority phase or recipes are exhausted. Both rank candidates, and the A-Lab reports every target, including the 17 it did not obtain (36 of 57 confirmed in the audited sample). Neither commits a ranked list before synthesis or states a condition under which its ranking would be judged wrong. Critiques found little evidence that examined GNoME compounds were simultaneously novel, credible, and useful \citep{cheetham2024artificial}, and argued that many originally claimed A-Lab successes are likely known compositionally disordered phases \citep{leeman2024challenges}. Self-driving laboratories \citep{tom2024self} accelerate cycles, and benchmarks such as Matbench Discovery \citep{riebesell2025framework} score models on held-out stability labels across a whole test set. Our protocol instead scores one committed selection against tiers and falsifiers named in advance.
+
+\textbf{Blind tests and pre-registered prediction.} Committing predictions before outcomes are revealed is established in community blind tests such as CASP \citep{moult1995large} and organic crystal structure prediction \citep{reilly2016report}, where organizers hold the answers. \citet{hofman2023preregistration} carry pre-registration to predictive modeling, and checklists govern modeling and reporting \citep{artrith2021best,wang2020machine} or self-driving lab efficiency \citep{volk2024performance}. In a discovery paper, one team chooses, ranks, makes, and reports its own candidates, and our protocol applies pre-registration to that selection.
+
+\begin{table}[t]
+\centering
+\caption{The discovery-cycle protocol. Every element is put on public record before synthesis.}
+\label{tab:protocol}
+\small
+\begin{tabular}{lll}
+\toprule
+Element & Stated before synthesis & Checked after measurement \\
+\midrule
+P0 Space & Enumeration, model, data snapshot & Space as recorded \\
+P1 Ranking & Quantity, rule, committed list & Synthesis followed the list \\
+P2 Tiers & T1--T4 numeric thresholds & Measured value vs.\ threshold \\
+P3 Falsifiers & $\ge 1$ observation that withdraws the ranking & Fired or not \\
+P4 Reporting & What will be reported & All outcomes; deviations declared \\
+R Public record & Timestamped P0--P4 & Timestamp precedes synthesis \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{The Protocol}
+\label{sec:protocol}
+
+The unit of account is one discovery cycle: one candidate space, one ranking, one round of synthesis and measurement (Table~\ref{tab:protocol}). Adaptive campaigns that re-rank after each measurement are a sequence of cycles, and each round can carry its own record.
+
+\textbf{P0, candidate space.} Enumerate the space before ranking: how candidates were generated, how many there are, and what the model sees for each. Record the model's identity and training-data snapshot, so the ranking can be audited. Exact replay needs the checkpoint or frozen scores.
+
+\textbf{P1, ranking.} State the predicted quantity, the ranking rule (including ties), how many candidates advance, and in what order. Commit the ranked list.
+
+\textbf{P2, validation tiers.} State numeric thresholds before synthesis. T1 is the primary quantity (for an adsorbent, capacity). T2 is selectivity against named competing species, where the target function has them. T3 is a stability or durability bar. T4 is a mechanism check: the observation that would support the claimed interaction.
+
+\textbf{P3, falsifiers.} Name at least one observation that would show the ranking wrong. Examples: the top-ranked synthesized candidate misses T1 while a lower-ranked one meets it, the rank order among synthesized candidates inverts beyond a stated tolerance, or the mechanism check contradicts the claimed interaction. If a falsifier fires, the ranking is withdrawn, not reinterpreted.
+
+\textbf{P4, reporting.} Publish the committed list, the thresholds, and every synthesized outcome, failures included. Substitutions after the list is committed are declared as deviations, with reasons.
+
+\textbf{R, public record.} Put P0--P4 on public record with a timestamp before synthesis begins: a repository commit, a registry entry, or a dated workshop appendix.
+
+\section{Grading a Published Record}
+\label{sec:checker}
+
+The checker (\texttt{code/checker.py}) grades each element of a record from a small set of facts: how many candidates were scored, how the synthesized candidates were chosen, whether a measured number exists for each tier and where it appears, whether a numeric threshold was stated before measurement, and whether every attempted candidate's outcome is reported. Each element gets one of five marks: met (\checkmark), not met ($\times$), partly met ($\sim$, a measured number with no prior threshold, or reporting with declared exclusions), open (?, the record was not available in full and the available part does not settle it), or not applicable (--). The rules are deterministic, short, and listed in Appendix~\ref{app:rules}. A ranking that was used to choose candidates but not committed beforehand does not meet P1. A threshold counts as prior only if the record says it was set before measurement; a comparison with a benchmark made afterwards does not count. Absence is asserted only from a record read in full.
+
+\begin{table}[t]
+\centering
+\caption{Marks for the 100 sampled papers after adjudication and 20-paper spot check (all papers read in full; open~? is 0/100 for every element), the \checkmark{} count for the first 40 papers, and raw pre-adjudication agreement between the two isolated blind extraction passes (same underlying model family, distinct instruction protocols). $\kappa$: Cohen's kappa \citep{cohen1960coefficient}, undefined when both passes give one mark to every paper. AC1: Gwet's coefficient \citep{gwet2008computing}, which stays stable when one mark dominates.}
+\label{tab:sample100}
+\small
+\begin{tabular}{lrrrrrrcc}
+\toprule
+& \multicolumn{4}{c}{100 papers} & First 40 & \multicolumn{3}{c}{Agreement (100, raw)} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-6}\cmidrule(lr){7-9}
+Element & \checkmark & $\sim$ & $\times$ & -- & \checkmark & Raw & $\kappa$ & AC1 \\
+\midrule
+P0 & 71/100 & 0/100 & 29/100 & 0/100 & 31/40 & 94/100 & 0.85 & 0.90 \\
+P1 & 0/100 & 0/100 & 100/100 & 0/100 & 0/40 & 98/100 & 0.49 & 0.98 \\
+T1 & 8/100 & 92/100 & 0/100 & 0/100 & 2/40 & 96/100 & 0.71 & 0.96 \\
+T2 & 0/100 & 12/100 & 5/100 & 83/100 & 0/40 & 86/100 & 0.56 & 0.83 \\
+T3 & 0/100 & 32/100 & 40/100 & 28/100 & 0/40 & 88/100 & 0.82 & 0.82 \\
+T4 & 0/100 & 84/100 & 12/100 & 4/100 & 0/40 & 76/100 & 0.36 & 0.73 \\
+P3 & 1/100 & 0/100 & 99/100 & 0/100 & 0/40 & 100/100 & 1.00 & 1.00 \\
+P4 & 73/100 & 12/100 & 15/100 & 0/100 & 26/40 & 84/100 & 0.72 & 0.80 \\
+R & 0/100 & 0/100 & 100/100 & 0/100 & 0/40 & 100/100 & -- & 1.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{How Common Is a Committed Ranking? A Random Sample}
+\label{sec:sample}
+
+\textbf{Frame and sampling.} We queried OpenAlex for open-access articles and preprints from 2019--2026 whose primary field is materials science or chemistry, and whose title or abstract mentions a learning method (machine learning, deep learning, active learning, neural network, or Bayesian optimization), discovery or screening, and synthesis or experimental validation (exact filter in Appendix~\ref{app:sample}). The live query returned 2,441 distinct works (vs.\ 2,486 in an earlier snapshot), which we shuffled with a fixed seed (\texttt{20261114}) and screened in that order. Two isolated blind extraction passes (Extractor~A and Extractor~B; distinct instruction protocols, same underlying model family) screened abstracts, and a paper went forward if either judged it possibly eligible. For each such paper with retrievable unclipped full text, both passes read the full text independently and extracted the facts the checker needs, with a verbatim quote and a location for every fact. Eligibility requires that a machine-learning model scores, ranks, filters, or generates candidate materials, at least one model-selected candidate is synthesized or tested in the same paper, and the work is primary research. Sequential one-at-a-time loops, drug/biomolecule discovery, and purely computational papers are excluded.
+
+The sample is the first 100 eligible papers in shuffled order (cutoff \texttt{W4384405860}, 0-based shuffle rank 1,217, with 1,218 works examined, 353 screened in, 865 screened out, 152 unclipped full texts retrieved, 201 missing, and 52 excluded at full text; zero normalized-title duplicates among eligible papers). Of the 100 sampled papers, 57 came from Europe PMC XML, 25 from arXiv PDFs, 17 from OpenAlex open-access PDFs, and 1 from the added Unpaywall route. Table~\ref{tab:sample100} reports the final marks alongside the first-40 subset and unaltered raw agreement.
+
+\begin{table}[t]
+\centering
+\caption{Met rates by publication year bin, with exact two-sided 95\% Clopper--Pearson intervals.}
+\label{tab:years}
+\small
+\begin{tabular}{lcc}
+\toprule
+Element & 2019--2023 ($n=22$) & 2024--2026 ($n=78$) \\
+\midrule
+P1 & 0/22 (0--15\%) & 0/78 (0--5\%) \\
+P3 & 1/22 (0--23\%) & 0/78 (0--5\%) \\
+R & 0/22 (0--15\%) & 0/78 (0--5\%) \\
+T1 & 1/22 (0--23\%) & 7/78 (4--18\%) \\
+P4 & 15/22 (45--86\%) & 58/78 (63--84\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{The ranking is never committed.} Within this frame, no sampled paper commits a ranked list before synthesis: 0 of 100 (exact two-sided 95\% upper bound 3.6\%, \citealp{clopper1934use}), and 0 of the first 40 (upper bound 8.8\%). In raw selections, Extractor~A classified 31 papers as uncommitted ranking (vs.\ 60 non-ranking, 6 not described, 3 committed) and Extractor~B classified 29 as uncommitted ranking (62 non-ranking, 8 not described, 1 committed), agreeing on ranking versus other for 90/100 papers. All three raw \texttt{committed} flags (\texttt{W4389132715}, \texttt{W4409649139}, \texttt{W7160144676}) were adjudicated as uncommitted upon reading the full text (Appendix~\ref{app:sample}). There is no sign of improvement over time: 0/22 in 2019--2023 and 0/78 in 2024--2026 (Table~\ref{tab:years}).
+
+\textbf{Thresholds are stated in some papers, but not on record.} 8 of 100 papers state a numeric target for the primary quantity before measurement and report the result against it (T1 met, 95\% CI 3.5--15.2\%). Examples include prior crystal-field classification cutoffs (\texttt{W4414342114}), a minimum ionic-liquid make-up threshold of 0.03\,kg\,IL/kg\,CL (\texttt{W4417302532}), a 3\%/10\% PCE classification bar (\texttt{W2988203096}), and barrier/optical design targets (\texttt{W7137995981}, \texttt{W7213744749}, \texttt{W7214542267}, \texttt{W7221132440}). A cutoff applied only to predicted values or an active-learning early-stopping tolerance (e.g., 0.2\,eV in \texttt{W4416054406}, 5\,nm heatmap tolerance in \texttt{W4416347440}) is not a validation threshold. The remaining 92 papers report the primary quantity with no prior threshold. Stability (T3), selectivity (T2), and mechanism (T4) thresholds are never set beforehand (0/100 each). No sampled paper points to a public timestamped record made before synthesis (R: 0/100, 95\% upper bound 3.6\%).
+
+\textbf{Falsifiers are almost absent, and reporting is mostly complete.} One paper (\texttt{W4310602585}, 2022) names an explicit operational countertest against random sampling (P3: 1/100, 95\% CI 0.0--5.4\%): ``If the machine-learning workflow fails to discover new reactions in this area of chemical space (or discovers new reactions at the same rate as randomly sampling), the workflow clearly does not work.'' Even there, no ranked list is committed beforehand and no public pre-synthesis record exists. For reporting (P4), 73/100 papers report the outcome of every attempted candidate (95\% CI 63.2--81.4\%), 12/100 report with declared exclusions, and 15/100 omit outcomes of attempted experiments (primarily high-throughput campaigns with 64--400 syntheses whose per-experiment tables reside in unavailable supplements).
+
+\textbf{Can the falsifier be run afterwards?} In a separate blind dual-extraction pass across all 84 candidate papers with numeric-cue hits (plus a window-level audit of the remaining 16 papers, finding 0/16 with $\ge 2$ decimal values in a predict/measure proximity window), both passes listed every model-selected candidate with its printed predicted and measured primary quantity (not read from figures). All extracted digits were verified verbatim against the clean full text (0 missing digits). Exactly 10 of the 100 papers unanimously meet our rank-test rule (Table~\ref{tab:ranktest}). Across those 10 papers, the rank correlation between prediction and measurement is positive in 10/10 (one-sided binomial sign test $p=0.0010$, median $\rho=0.89$), and the top-ranked candidate achieved 6.25 tie-split hits (6 first-printed hits) against 1.89 expected by chance. Sensitivity checks remain identical in sign: including Stage~II composites in \texttt{W7204775304} ($n=6$) raises median $\rho$ to 0.96; adding the split gap-fill series \texttt{W4281631239} gives 11/11 ($p=0.00049$); adding \texttt{W4367550728} Table~3 (KNN single-phase probability vs.\ binary phase outcome) gives 11/11 ($p=0.00049$); adding both gives 12/12 ($p=0.00024$).
+
+\textbf{Agreement and full-text audit.} Raw pre-adjudication agreement across all 900 element grades is 822/900 (91.3\%, $\kappa=0.87$, AC1=0.90), with 100\% agreement on P3 and R and 98\% on P1. Raw agreement is lowest on T4 (76/100) and P4 (84/100), where distinguishing quantitative mechanism checks from qualitative prose and virtual pools from attempted syntheses requires reading carefully. We uniformly audited all 69 papers in the union of disagreements (57 papers, 78 element diffs), raw rare positives (14 papers), and raw \texttt{P4=missing} flags (34 papers) directly against clean full text, logging 91 adjudicated entries across 62 papers in \texttt{adjudications\_100.json}. Finally, in a random full-text spot check of 20 papers (180 grades, seed \texttt{20261115}; Table~\ref{tab:spotcheck}), we found 1/180 error (0.56\%, nominal 95\% CI 0.01--3.06\%) and 7 debatable grades.
+
+\begin{table}[t]
+\centering
+\caption{The four committed cycles on computational testbeds. Stable counts are in the unsealed arms (cycle~3: top 30, random 30, bottom 10; cycle~4: top 80, random 80, bottom 30). T1: stable fraction of top arm $\ge 0.40$ (cycles~1--2) or $\ge 0.30$ (cycles~3--4). T2: MAE over top arm $\le 0.10$\,eV/atom. F1: one-sided Fisher exact test of top vs.\ random. F2: Spearman $\rho < 0.20$ within top-50 (cycles~1--2) or $< 0.30$ over all resolved unsealed candidates (cycles~3--4). F3: bottom-arm stability $\ge$ random (cycles~1--3) or one-sided Mann--Whitney $U$ $p < 0.05$ on hull distances (cycle~4). SHA-256 receipts verified \texttt{all\_ok=true} for all four cycles.}
+\label{tab:cycles}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{cllllllll}
+\toprule
+Cycle & Top & Random & Bottom & T1 & T2 & F1 & F2 & F3 \\
+\midrule
+1 & 13/50 & 13/50 & 0/20 & missed (0.26) & met (0.045) & fired ($p = 0.590$) & fired (0.18) & held \\
+2 & 40/50 & 4/50 & 0/20 & met (0.80) & missed (0.101) & held ($p = 4.9 \times 10^{-14}$) & held (0.29) & held \\
+3 & 10/30 & 1/30 & 0/10 & met (0.33) & met (0.045) & held ($p = 0.0028$) & held (0.88) & held \\
+4 & 30--34/80 & 2--3/80 & 0/30 & met (0.38) & met (0.053) & held ($p \le 4.3 \times 10^{-8}$) & held (0.89) & held ($p = 2.9 \times 10^{-15}$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Four Cycles Run Under the Protocol}
+\label{sec:cycles}
+
+We ran four committed cycles on computational testbeds (Table~\ref{tab:cycles}). Cycles~1 and~2 rank disjoint draws of public crystals from the WBM set \citep{wang2021predicting}, the test set of Matbench Discovery \citep{riebesell2025framework}, by predicted formation energy and by predicted hull distance, respectively. Cycles~3 and~4 rank newly enumerated hypothetical ternary compounds, in two disjoint formula sets, by predicted hull distance evaluated with our own GPAW PBE DFT calculations \citep{mortensen2024gpaw}. For every cycle, the design record, ranked list, and ranking/evaluation script were SHA-256 hashed and verified before labels were opened (cycles~1--2) or computed (cycles~3--4). Under the grading rules, R is partly met because hashes reside in a local commit record prior to release rather than an external public registry.
+
+\textbf{Shared design of cycles~1 and~2.} Each cycle draws 1,000 WBM structures with at most 40 sites using a fixed seed (disjoint draws). Each structure is relaxed with MACE-MP-0 medium \citep{batatia2025foundation} in ASE \citep{larsen2017atomic}, energy-corrected with the Materials Project 2020 scheme \citep{wang2021framework} in pymatgen \citep{ong2013python}. The top 50, a random 50 drawn from ranks 51--980, and the bottom 20 are unsealed.
+
+\textbf{Cycle 1: ranking by predicted formation energy.} 999/1,000 relaxations converged; the single non-converged structure (\texttt{wbm-5-5146}, rank 1000, Pu$_2$CrFe$_2$) is unstable. 13/50 top-arm structures are stable, equal to the random arm (13/50; Fisher $p=0.590$), and 0/20 in the bottom arm. T1 is missed (0.26 vs.\ 0.40), and both F1 and F2 fire (within-top-50 $\rho=0.18$); F3 holds. T2 is met: top-50 formation-energy MAE is 0.045\,eV/atom. On the unsealed 120, converged-only predictions (119/120) track true formation energies tightly (MAE 0.061\,eV/atom, $\rho=0.994$), while raw all-120 MAE is dominated by the diverged non-converged rank-1000 outlier (\texttt{e\_form\_pred} $= -434997$\,eV/atom). True formation energy correlates only moderately with hull distance ($\rho=0.43$ all-120; 0.42 converged): an accurate model of the wrong quantity cannot rank for stability.
+
+\textbf{Cycle 2: ranking by predicted hull distance.} Using the Materials Project 2023-02-07 hull reference (1,927/2,000 = 96.35\% of sampled MP entries match stored hull distances within 1\,meV/atom), 999/1,000 relaxations converged. 40/50 top-arm structures are stable versus 4/50 at random (Fisher $p = 4.9 \times 10^{-14}$) and 0/20 in the bottom arm. T1 is met (0.80), and no falsifier fires (within-top-50 $\rho=0.29$). T2 misses narrowly at 0.101\,eV/atom (bar 0.10), with PuNiSbO (21.8\% of summed error, true hull 0.475\,eV/atom) and FeBiSO (12.0\%, true hull 0.371\,eV/atom) accounting for 33.8\% of total error.
+
+\textbf{Cycle 3: labels computed after ranking.} Same-group substitutions into 356 Materials Project ternary prototypes yield 3,666 formulas, 1,687 absent from both MP and WBM, and 396 eligible formulas across 197 chemical systems (Appendix~\ref{app:cycles}). All 396 are ranked by MACE-MP-0 hull distance, committed, and verified before any DFT runs. Unlike the input-selection script defect reported in the earlier study, our script starts DFT directly from each formula's \emph{winning} MACE-relaxed substitution structure. We evaluate GPAW PBE single-point energies (\texttt{PW(400)}, $k$-density $2.0$, spin-paired, \texttt{convergence=\{density:1e-3, eigenstates:1e-6\}}, Niggli-reduced cells, grid-safe symmetry) validated on 27 MP structures (14/14 compounds/polymorphs resolved, MAE 0.028\,eV/atom, max 0.061\,eV/atom, sign match 14/14, polymorph ordering 6/6). Top-arm stability is 10/30 versus 1/30 random and 0/10 bottom; within 0.05\,eV/atom the counts are 25/30, 2/30, and 0/10. T2 MAE is 0.045\,eV/atom, and Spearman $\rho$ over resolved unsealed candidates is 0.88.
+
+\textbf{Cycle 4: expanded element set and larger arms.} Adding La, Nb, Ta, Cu, Ag, Au, Tl, and Pb yields 852 prototypes, 5,921 formulas, 3,325 novel, and 978 eligible formulas across 448 chemical systems (disjoint from cycle~3). Using the identical locked GPAW settings and shared elemental reference cache, all 190/190 candidates and 303/304 reference phases converged (one 16-atom reference, La$_5$Tl$_3$, \texttt{mp-1189767}, hit the 510\,s wall-clock cap; Appendix~\ref{app:cycles}), leaving 4 top and 1 random candidates \texttt{unresolved\_ref}. Top-80 stability is 30--34/80 versus 2--3/80 random-80 and 0/30 bottom-30; within 0.05\,eV/atom the counts are 55/76, 7/79, and 0/30. T1 passes even at the worst-case bound (30/80 = 0.375), T2 MAE is 0.053\,eV/atom, Spearman $\rho$ is 0.89 ($n=185$ resolved), F1 does not fire ($p_{\max}=4.3 \times 10^{-8}$), and Mann--Whitney $U$ F3 yields $p = 2.9 \times 10^{-15}$ (all verdicts invariant across worst-case bounds). Expanding validation across the eight new cycle~4 elements plus ZrAl$_3$ (\texttt{mp-395}) covers 52 structures (29 compounds/polymorphs resolved, combined MAE 0.033\,eV/atom, max 0.087\,eV/atom, sign match 28/29; extra-set polymorph ordering 4/6).
+
+\begin{table}[t]
+\centering
+\caption{Five published records graded against the protocol (\checkmark~met, $\times$~not met, $\sim$~partly met, ?~open, --~not applicable). Last column: matches (of 9) with our marks when Extractor~A and Extractor~B independently extract facts fed to the same deterministic checker (Appendix~\ref{app:five_ext}). $^a$Partial record (publisher main text returned HTTP~403; graded from publicly accessible abstract and metadata).}
+\label{tab:five}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{llcccccccccc}
+\toprule
+Record & Domain & P0 & P1 & T1 & T2 & T3 & T4 & P3 & P4 & R & A,B \\
+\midrule
+Vepa (2026) & Na-ion cathode (validation) & -- & -- & \checkmark & -- & -- & \checkmark & \checkmark & \checkmark & $\sim$ & 9,9 \\
+Yuan et al. (2024)$^a$ & ReO$_4^-$ adsorbent & \checkmark & ? & $\sim$ & $\sim$ & $\sim$ & $\sim$ & ? & ? & ? & 6,6 \\
+Bai et al. (2019) & H$_2$ photocatalyst & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ & 9,9 \\
+Li et al. (2026) & Polymerization catalyst & \checkmark & $\times$ & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ & 8,8 \\
+Mancilla et al. (2026) & High-entropy oxide & \checkmark & $\times$ & $\sim$ & $\sim$ & $\times$ & $\times$ & $\times$ & \checkmark & $\times$ & 8,8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Five Records in Detail}
+\label{sec:five}
+
+Table~\ref{tab:five} grades four discovery records and the pre-registered validation study \citep{vepa2026computational}. Every mark rests on a cited passage (Appendix~\ref{app:five_basis}). Note that the publisher main text of \citet{yuan2024machine} returned HTTP~403 and was graded as a partial record from publicly accessible abstract and metadata, leaving P1, P3, P4, and R open. \citet{bai2019accelerated} sampled 6,354 co-polymers for diversity rather than ranking and built its model after measurements; \citet{li2026adaptive} synthesized the top three of 7,097 metallocene catalysts without committing the list; and \citet{mancilla2026machine} selected 16 of 462 high-entropy oxide compositions by a descriptor cutoff plus one outside the cutoff, reporting all 16 outcomes.
+
+\textbf{What a committed falsifier would have asked.} Ordering the 16 \citet{mancilla2026machine} compositions by $\rho$ (lower predicted more stable) places the three phase-pure products at ranks 1, 7, and 15. The exact placement test over all $\binom{16}{3}=560$ placements yields $p=0.40$ (concordance 0.564; 2 of 3 in the top half vs.\ 1 in the bottom half). Read as a filter, the screen delivered three pure phases from 16 attempts; within the selected set, the record gives no evidence that the ranking order mattered.
+
+\textbf{Pattern.} None of the four discovery records commits a ranked list, names a falsifier, or points to a public pre-synthesis record (open where the main text was unavailable). Across all 45 marks, both blind extractors match our marks on 40/45 and 40/45 and agree with each other on 45/45 (Table~\ref{tab:table7}).
+
+\section{Limitations}
+
+\textbf{Computational, not synthesized.} Cycles~1 and~2 use existing WBM DFT labels; cycles~3 and~4 compute new GPAW single-point PBE labels on MACE-relaxed structures rather than synthesizing compounds. DFT itself approximates experiment, and our CPU GPAW settings (\texttt{PW(400)}, $k$-density $2.0$, spin-paired, single-point) trade absolute accuracy against runtime while remaining validated against Materials Project on both element sets. \textbf{Local timestamps.} All four cycle records are verified by local SHA-256 commits rather than an independent third-party public registry. \textbf{Record-limited and extraction-based.} \citet{yuan2024machine} could not be read in full (HTTP~403). Both blind extraction passes for the 100-paper sample used isolated subagent sessions with distinct instruction protocols running the same underlying model family rather than two different vendors' frontier models; raw inter-pass agreement and the 20-paper full-text spot check bound but cannot eliminate shared-model blind spots. \textbf{Form, not quality.} A weak threshold is still weak, and P4 depends on authors reporting failures. \textbf{Live OpenAlex snapshot.} Our live query returned 2,441 works rather than the earlier 2,486 snapshot.
+
+\section{Conclusion}
+
+A ranked list committed before synthesis makes ``the model found it'' a claim that can fail. Across 100 sampled open-access discovery papers, none commits its ranking before synthesis (0/100, 95\% upper bound 3.6\%) and only one names an operational countertest. In our four committed computational cycles, a committed ranking failed in plain view (cycle~1), held on public crystals (cycle~2), and was tested prospectively against freshly computed DFT labels on two disjoint ternary sets (cycles~3 and~4). The next step is a committed cycle ending in physical synthesis.
+
+\section*{AI Use Statement}
+
+All research ideas, hypotheses, protocol design, adjudication decisions, and scientific interpretations in this work are solely those of the authors. Under the authors' direction, large language models were used to assist in writing and debugging the experimental and analysis code, executing the isolated blind extraction passes described in Sections~\ref{sec:sample} and~\ref{sec:five} (transparently disclosing that both passes used distinct instruction protocols on the same underlying model family), and copy-editing and LaTeX formatting. Every extracted quote, adjudicated grade, rank-test pair, statistical result, SHA-256 commitment receipt, and citation was verified against its primary source or deterministic script output.
+
+\section*{Reproducibility Statement}
+
+The checker, the five graded records with their basis, the sample frame identifiers, the per-paper extracted facts and marks, the 20-paper full-text spot check, the rank-test extractions, all four cycles (records, ranked lists, scripts, DFT result files, commitment hashes, and outcomes), and the example record are released in the supplementary material and at \url{https://github.com/hlguo1/committed-ranked-list}. The release identifies the public inputs, and third-party full texts are not redistributed. Appendix~G and the release's \texttt{REPRODUCTION.md} give the steps to rerun every offline table and test with pure Python~3 standard library code.
+
+\bibliography{main}
+\bibliographystyle{plainnat}
+
+\appendix
+
+\section{Decision Rules}
+\label{app:rules}
+
+A record is a set of facts per element, each with a source location. A record is \emph{full} if its main text (and any supplement included with it) was read, and \emph{partial} otherwise. Marks follow mechanically (\texttt{code/checker.py}):
+\begin{itemize}
+  \item \textbf{P0.} \checkmark{} if the number of candidates the model scored is stated. Otherwise $\times$ (full) or ? (partial).
+  \item \textbf{P1.} For a validation record, --. Otherwise \checkmark{} only with evidence that the ranked list was committed before synthesis; for a full record, $\times$ otherwise (uncommitted ranking, non-ranking, or not described). For a partial record, ?.
+  \item \textbf{T1--T4.} If the quantity does not exist for the target function (T2 with no competing species), --. \checkmark{} if a numeric threshold stated before measurement exists and the result is reported against it. $\sim$ if a measured outcome is reported in text, a table, or a labeled figure with no prior threshold. Otherwise $\times$ (full) or ? (partial). A post-hoc benchmark or prediction-only filter is not a prior threshold.
+  \item \textbf{P3.} \checkmark{} if an observation that would count against the ranking is named before results. Otherwise $\times$ (full) or ? (partial).
+  \item \textbf{P4.} For a full record, \checkmark{} if every attempted candidate's outcome is reported (or declared exclusions have their outcomes reported anyway), $\sim$ if exclusions are declared and omitted, and $\times$ if attempted outcomes are missing with no declared exclusion. For a partial record, ?.
+  \item \textbf{R.} \checkmark{} if the record points to a public, timestamped record of P0--P4 made before synthesis; $\sim$ if committed before results and made public afterwards; otherwise $\times$ (full) or ? (partial).
+\end{itemize}
+
+For validation studies, P0, P1, T2, and T3 are not applicable; T1 is the primary metric against its committed threshold, T4 is the committed bias/mechanism check, and P3 is the committed failure modes.
+
+\begin{table}[t]
+\centering
+\caption{Marks that differ between the stricter-text variant and the main rules (five records, P0--P4; R is not graded in the variant).}
+\label{tab:strict}
+\scriptsize
+\begin{tabular}{llccp{5.4cm}}
+\toprule
+Record & Element & Variant & Main text & Reason \\
+\midrule
+Vepa (2026) & P4 & $\sim$ & \checkmark & excluded row's result is also reported ($n=7$) \\
+Yuan et al. (2024) & T2 & ? & $\sim$ & partial record: SI figures not read in full \\
+Yuan et al. (2024) & T3 & ? & $\sim$ & partial record: SI figures not read in full \\
+Yuan et al. (2024) & T4 & ? & $\sim$ & partial record: SI figures not read in full \\
+Bai et al. (2019) & T2 & $\sim$ & -- & no competing species in sacrificial H$_2$ evolution \\
+Li et al. (2026) & P1 & ? & $\times$ & ranking used to choose candidates but not committed \\
+Li et al. (2026) & T4 & $\times$ & $\sim$ & steric descriptors read from Extended Data figures \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Basis for Every Mark in Table~\ref{tab:five}}
+\label{app:five_basis}
+
+Table~\ref{tab:strict} reports the seven of 40 element marks that change under the stricter-text variant (figures excluded, uncommitted ranking $\to$ ?, missing full-text elements $\to$ ?, declared exclusions $\to \sim$, R ungraded). No discovery record meets P1, P3, or R under either rule set. Brief bases: \textbf{\citet{vepa2026computational}} (full text, validation): six A/B-grade sodium cathodes (seven with grade-C row); 0.30/0.50\,V decision ladder committed prior; raw MAE 0.668\,V, conservative 1.092\,V; residual $r=-0.939$; F1--F4 committed; repo timestamped 17 June 2026, two days before arXiv v1 ($\sim$ on R). \textbf{\citet{yuan2024machine}} (partial, HTTP~403 on main text): 2,450 virtual pyridine polymers (P0 \checkmark), two synthesized capacities 940.13 and 732.74\,mg\,g$^{-1}$ (T1 $\sim$), T2--T4 $\sim$ from abstract/metadata description, P1/P3/P4/R open (?). \textbf{\citet{bai2019accelerated}} (full text): 6,354 co-polymers (P0 \checkmark); diversity selection (P1 $\times$); no prior thresholds; 28 excluded polymers declared in caption (P4 $\sim$). \textbf{\citet{li2026adaptive}} (full text): 7,097 metallocene candidates (P0 \checkmark); top three synthesized without commitment (P1 $\times$); all outcomes reported (P4 \checkmark). \textbf{\citet{mancilla2026machine}} (full text): $\binom{10}{4}+\binom{10}{5}=462$ compositions (P0 \checkmark); cutoff plus one outside (P1 $\times$); all 16 outcomes reported (P4 \checkmark).
+
+\begin{table}[t]
+\centering
+\caption{Marks from our facts and from each blind extraction pass on the five records, graded by the same deterministic checker.}
+\label{tab:table7}
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{llccccccccc}
+\toprule
+Record & Facts & P0 & P1 & T1 & T2 & T3 & T4 & P3 & P4 & R \\
+\midrule
+Vepa (2026) & Authors & -- & -- & \checkmark & -- & -- & \checkmark & \checkmark & \checkmark & $\sim$ \\
+ & Ext.~A & -- & -- & \checkmark & -- & -- & \checkmark & \checkmark & \checkmark & $\sim$ \\
+ & Ext.~B & -- & -- & \checkmark & -- & -- & \checkmark & \checkmark & \checkmark & $\sim$ \\
+\addlinespace[2pt]
+Yuan et al. (2024) & Authors & \checkmark & ? & $\sim$ & $\sim$ & $\sim$ & $\sim$ & ? & ? & ? \\
+ & Ext.~A & \checkmark & ? & $\sim$ & ? & ? & ? & ? & ? & ? \\
+ & Ext.~B & \checkmark & ? & $\sim$ & ? & ? & ? & ? & ? & ? \\
+\addlinespace[2pt]
+Bai et al. (2019) & Authors & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+ & Ext.~A & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+ & Ext.~B & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+\addlinespace[2pt]
+Li et al. (2026) & Authors & \checkmark & $\times$ & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+ & Ext.~A & \checkmark & $\times$ & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ & $\times$ & $\times$ \\
+ & Ext.~B & \checkmark & $\times$ & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ & $\times$ & $\times$ \\
+\addlinespace[2pt]
+Mancilla et al. (2026) & Authors & \checkmark & $\times$ & $\sim$ & $\sim$ & $\times$ & $\times$ & $\times$ & \checkmark & $\times$ \\
+ & Ext.~A & \checkmark & $\times$ & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+ & Ext.~B & \checkmark & $\times$ & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Independent Extraction of the Five Records}
+\label{app:five_ext}
+
+Table~\ref{tab:table7} compares marks derived from our verified facts against those produced by Extractor~A and Extractor~B running the same checker. Across 45 marks, Extractor~A matches our marks on 40/45, Extractor~B on 40/45, and A and B agree with each other on 45/45.
+
+\begin{table}[t]
+\centering
+\caption{Sensitivity of the 100-paper sample to full-text routes added after sampling began. Top: \checkmark/$\sim$/$\times$/-- counts for all routes vs.\ the original three routes (99 shared + \texttt{W4407258550} replacing \texttt{W4387025417}; open~? is 0/100 for every element). Bottom: \checkmark{} counts by retrieval route.}
+\label{tab:routes}
+\small
+\begin{tabular}{lcc}
+\toprule
+Element & Main sample (all routes, $n=100$) & Original three routes ($n=100$) \\
+\midrule
+P0 & 71/0/29/0 & 71/0/29/0 \\
+P1 & 0/0/100/0 & 0/0/100/0 \\
+T1 & 8/92/0/0 & 8/92/0/0 \\
+T2 & 0/12/5/83 & 0/12/5/83 \\
+T3 & 0/32/40/28 & 0/32/40/28 \\
+T4 & 0/84/12/4 & 0/84/12/4 \\
+P3 & 1/0/99/0 & 1/0/99/0 \\
+P4 & 73/12/15/0 & 73/12/15/0 \\
+R & 0/0/100/0 & 0/0/100/0 \\
+\bottomrule
+\end{tabular}
+\vspace{0.7em}
+
+\begin{tabular}{lrrrrrrr}
+\toprule
+Route & $n$ & P0 & P1 & T1 & P3 & P4 & R \\
+\midrule
+\texttt{arxiv\_pdf} & 25 & 20 & 0 & 1 & 0 & 20 & 0 \\
+\texttt{epmc\_xml} & 57 & 39 & 0 & 5 & 1 & 43 & 0 \\
+\texttt{openalex\_pdf} & 17 & 11 & 0 & 2 & 0 & 10 & 0 \\
+\texttt{unpaywall\_pdf} & 1 & 1 & 0 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Sample: Frame, Flow, Extraction, and Per-Paper Marks}
+\label{app:sample}
+
+\textbf{Query and funnel.} OpenAlex \texttt{/works}, {\small\texttt{title\_and\_\allowbreak abstract.\allowbreak search}} requiring a learning method term, discovery/screening, and synthesis/experimental validation, {\small\texttt{publication\_year:\allowbreak 2019-2026}}, {\small\texttt{type:article|\allowbreak preprint}}, {\small\texttt{open\_access.\allowbreak is\_oa:true}}, {\small\texttt{primary\_topic.\allowbreak field.id:25|16}}. The live snapshot yielded 2,441 distinct works (sorted by ID, shuffled with \texttt{random.\allowbreak Random(20261114)}). Screening through 0-based shuffle rank 1,217 (\texttt{W4384405860}) examined 1,218 works: 353 screened in, 865 out; 152 unclipped full texts retrieved (71 Europe PMC XML, 47 arXiv PDF, 33 OpenAlex PDF, 1 Unpaywall PDF) and 201 missing; 52 excluded at full text, leaving 100 eligible papers.
+
+\textbf{Route sensitivity.} Only one sampled paper (\texttt{W4387025417}, \texttt{unpaywall\_pdf}) entered via an added route; replacing it with eligible \#101 (\texttt{W4407258550}, \texttt{epmc\_xml}) yields identical headline \checkmark{} counts on every element (Table~\ref{tab:routes}).
+
+\textbf{Full-text spot check and rank test.} Table~\ref{tab:table9a} and Table~\ref{tab:table9b} list all 100 sampled papers and final marks. Table~\ref{tab:spotcheck} lists every error corrected and debatable grade from the 20-paper spot check (180 grades, seed \texttt{20261115}). Table~\ref{tab:ranktest} lists all 10 unanimously testable rank-test papers.
+
+{\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\begin{table}[p]
+\centering
+\caption{Final marks for sampled papers 1--50 in sample order.}
+\label{tab:table9a}
+\begin{tabular}{rllccccccccc}
+\toprule
+\# & OpenAlex ID & Domain & P0 & P1 & T1 & T2 & T3 & T4 & P3 & P4 & R \\
+\midrule
+1 & \texttt{W4281631239} & Pb-free hybrid perovskite bandgap... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+2 & \texttt{W4411072244} & HEA binders for WC-based cemented... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+3 & \texttt{W7127918083} & Zr-based bulk metallic glass allo... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\times$ & $\times$ & \checkmark & $\times$ \\
+4 & \texttt{W4412631569} & multi-metal nitride hard coatings & $\times$ & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+5 & \texttt{W4403135447} & eutectic high entropy alloy design & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+6 & \texttt{W7127395830} & analytical chemistry membrane per... & \checkmark & $\times$ & \checkmark & $\times$ & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+7 & \texttt{W7170075196} & MOF negative thermal expansion de... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+8 & \texttt{W7128095061} & organic energy transfer photocata... & \checkmark & $\times$ & $\sim$ & $\times$ & $\times$ & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+9 & \texttt{W4396913352} & compositionally complex refractor... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+10 & \texttt{W4360941985} & AIEgen luminogens for biomedical ... & $\times$ & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+11 & \texttt{W4407064821} & high-entropy relaxor energy-stora... & $\times$ & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+12 & \texttt{W4415445396} & multifunctional polymer nanocompo... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ \\
+13 & \texttt{W4379768025} & photodegradable hydrogels & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & $\times$ & $\times$ \\
+14 & \texttt{W2941054058} & Polymer-based nanocomposite diele... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+15 & \texttt{W4387025417} & Ternary aluminum alloy quasicrystals & \checkmark & $\times$ & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ & $\times$ & $\times$ \\
+16 & \texttt{W7167230300} & 3D printing photopolymers & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+17 & \texttt{W7203691679} & Rb3BiI6 perovskite-inspired thin-... & $\times$ & $\times$ & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+18 & \texttt{W7130518154} & plant protein surfactants for O/W... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+19 & \texttt{W4413874996} & heterogeneous catalysis direct N2... & $\times$ & $\times$ & $\sim$ & $\sim$ & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+20 & \texttt{W4404659609} & ionic thermoelectric materials & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+21 & \texttt{W4409760620} & organoborazine organic light emit... & $\times$ & $\times$ & $\sim$ & -- & $\times$ & $\times$ & $\times$ & \checkmark & $\times$ \\
+22 & \texttt{W7140139543} & PET-replacement copolymer design & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+23 & \texttt{W4417302532} & solvent screening for nylon 6 rec... & \checkmark & $\times$ & \checkmark & $\sim$ & $\times$ & $\times$ & $\times$ & \checkmark & $\times$ \\
+24 & \texttt{W4412943124} & asymmetric secondary amine organo... & \checkmark & $\times$ & $\sim$ & $\sim$ & $\times$ & $\times$ & $\times$ & $\sim$ & $\times$ \\
+25 & \texttt{W3197435957} & narrow bandgap oxide photocatalys... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+26 & \texttt{W4409832131} & infrared functional selenoborate ... & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+27 & \texttt{W4401245451} & perovskite solid solutions automa... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & $\times$ & $\times$ \\
+28 & \texttt{W7211986618} & laser-cladded FeCo-based EMI shie... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & $\times$ & $\times$ \\
+29 & \texttt{W4403245491} & Dielectric materials (band gap an... & \checkmark & $\times$ & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+30 & \texttt{W4415699849} & polyimide polymers for flexible d... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+31 & \texttt{W4412442194} & FCC high entropy alloys & \checkmark & $\times$ & $\sim$ & $\sim$ & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+32 & \texttt{W4413087717} & Polyurethane foams for EV battery... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\times$ & $\times$ & $\times$ & $\times$ \\
+33 & \texttt{W4409649139} & stochastic spinodal mechanical me... & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\times$ & $\times$ & \checkmark & $\times$ \\
+34 & \texttt{W7140303491} & mycelium-graphene multifunctional... & $\times$ & $\times$ & $\sim$ & $\sim$ & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+35 & \texttt{W4387771514} & biobased polymer discovery (PET a... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\times$ & $\times$ & \checkmark & $\times$ \\
+36 & \texttt{W7168166430} & ionic liquids for CO2 capture & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & $\times$ & $\times$ \\
+37 & \texttt{W3200430486} & solid-state lithium-ion electroly... & \checkmark & $\times$ & $\sim$ & $\sim$ & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+38 & \texttt{W4412073179} & extreme ultraviolet detector mate... & $\times$ & $\times$ & $\sim$ & $\times$ & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+39 & \texttt{W7167468437} & multicomponent AIGS quantum dot s... & $\times$ & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & $\times$ & $\times$ \\
+40 & \texttt{W3205964505} & Energetic and organic cocrystal m... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+41 & \texttt{W7168026068} & Materials discovery (HEA, medium-... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\times$ & $\times$ & \checkmark & $\times$ \\
+42 & \texttt{W4404959167} & electrochemical C-H oxidation rea... & \checkmark & $\times$ & $\sim$ & $\sim$ & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+43 & \texttt{W4389132715} & solid-state synthesis of inorgani... & \checkmark & $\times$ & $\sim$ & $\times$ & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+44 & \texttt{W7221132440} & Thermoset acrylate photopolymers ... & $\times$ & $\times$ & \checkmark & -- & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+45 & \texttt{W4416347440} & supramolecular polymer blends & $\times$ & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+46 & \texttt{W7160144676} & Halide double perovskite nanoplat... & $\times$ & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & $\times$ & $\times$ \\
+47 & \texttt{W7214542267} & multilayer epsilon-near-zero broa... & \checkmark & $\times$ & \checkmark & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+48 & \texttt{W7212693866} & high-entropy alloy mechanical-pro... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+49 & \texttt{W4414342114} & Cr3+-substituted near-infrared in... & \checkmark & $\times$ & \checkmark & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+50 & \texttt{W4312203472} & ternary La-Co-Pb compounds & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\times$ & $\times$ & \checkmark & $\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[p]
+\centering
+\caption{Final marks for sampled papers 51--100 in sample order.}
+\label{tab:table9b}
+\begin{tabular}{rllccccccccc}
+\toprule
+\# & OpenAlex ID & Domain & P0 & P1 & T1 & T2 & T3 & T4 & P3 & P4 & R \\
+\midrule
+51 & \texttt{W7167275192} & 3D-printable calcium sulphoalumin... & $\times$ & $\times$ & $\sim$ & -- & -- & -- & $\times$ & \checkmark & $\times$ \\
+52 & \texttt{W7163912297} & colloidal nanocrystal inverse syn... & $\times$ & $\times$ & $\sim$ & $\sim$ & -- & $\sim$ & $\times$ & $\times$ & $\times$ \\
+53 & \texttt{W7164843593} & zwitterionic fused-ring energetic... & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+54 & \texttt{W4407856963} & ternary inorganic compound discovery & \checkmark & $\times$ & $\sim$ & -- & -- & $\times$ & $\times$ & \checkmark & $\times$ \\
+55 & \texttt{W2971440179} & BaTiO3-based dielectric ceramics ... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+56 & \texttt{W4400519175} & Y-type hexaferrite magnetoelectri... & $\times$ & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & $\times$ & $\times$ \\
+57 & \texttt{W4389101205} & Cr-Fe-Mn-Ni multi-principal eleme... & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & $\times$ & $\times$ \\
+58 & \texttt{W4405562692} & superconducting sigma-phase terna... & $\times$ & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+59 & \texttt{W4393223371} & acrylate photopolymers for additi... & $\times$ & $\times$ & $\sim$ & -- & -- & -- & $\times$ & $\sim$ & $\times$ \\
+60 & \texttt{W7132823509} & high-temperature BSPT-based piezo... & $\times$ & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+61 & \texttt{W4414997758} & High-entropy chalcogenide thermoe... & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & $\times$ & $\times$ \\
+62 & \texttt{W7223296422} & block copolymer directed self-ass... & $\times$ & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+63 & \texttt{W7235696608} & flat-band bipolar anomalous Nerns... & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+64 & \texttt{W7166091879} & high-strength high-conductivity c... & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+65 & \texttt{W7213744749} & white circularly polarized lumine... & \checkmark & $\times$ & \checkmark & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+66 & \texttt{W7171396611} & high-entropy rare earth aluminate... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+67 & \texttt{W7225747851} & Molecularly imprinted polymer nan... & \checkmark & $\times$ & $\sim$ & $\sim$ & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+68 & \texttt{W7240047635} & CCTO core-shell dielectric ceramics & $\times$ & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+69 & \texttt{W7203687622} & organic synthesis amidation proce... & \checkmark & $\times$ & $\sim$ & -- & -- & -- & $\times$ & \checkmark & $\times$ \\
+70 & \texttt{W4408772149} & Ga2O3-Cu2O heterojunction ultraso... & $\times$ & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+71 & \texttt{W7160956818} & hard bulk multicomponent metallic... & $\times$ & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+72 & \texttt{W3184630870} & antimicrobial ZnO nanoparticle sy... & $\times$ & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & $\times$ & $\times$ \\
+73 & \texttt{W4400451665} & Solid-state battery electrolytes & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+74 & \texttt{W4321765359} & ionic liquids for CO2 absorption & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+75 & \texttt{W4414153552} & bimetallic nanoclusters and 2D ma... & $\times$ & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+76 & \texttt{W4367550728} & high-entropy metal diboride ceramics & $\times$ & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+77 & \texttt{W7225308560} & deep eutectic solvents for lignoc... & $\times$ & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+78 & \texttt{W4415936044} & perovskite solar cell molecular m... & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+79 & \texttt{W4417438247} & 3D shell mechanical metamaterials & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+80 & \texttt{W7137995981} & chemically recyclable food packag... & \checkmark & $\times$ & \checkmark & -- & $\sim$ & -- & $\times$ & \checkmark & $\times$ \\
+81 & \texttt{W7204775304} & carbon-filled polyimide composites & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+82 & \texttt{W7160068437} & ML-guided Ag3Pz3 co-crystal disco... & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+83 & \texttt{W7236164813} & spinel oxide Li-S polysulfide con... & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+84 & \texttt{W2977362469} & epoxy adhesive formulation & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+85 & \texttt{W4417081400} & high-entropy alloy catalysts for ... & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+86 & \texttt{W3203436218} & Perovskite solar cell process opt... & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+87 & \texttt{W7208782443} & BaTiO3-based electrocaloric ferro... & $\times$ & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & $\times$ & $\times$ \\
+88 & \texttt{W4399436227} & High-entropy alloy hydrides for h... & $\times$ & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+89 & \texttt{W7165538165} & printable mesoscopic perovskite s... & $\times$ & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+90 & \texttt{W4414512361} & anode-free lithium metal battery ... & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+91 & \texttt{W7204448289} & 19F SABRE hyperpolarization fluor... & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & $\times$ & \checkmark & $\times$ \\
+92 & \texttt{W7167371170} & octahedral optoelectronic semicon... & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+93 & \texttt{W7141098054} & lithium metal battery electrolytes & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+94 & \texttt{W4365452029} & multi-functional polyimides therm... & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+95 & \texttt{W7128423963} & ESIPT chromophores and fluorescen... & \checkmark & $\times$ & $\sim$ & -- & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+96 & \texttt{W4416054406} & dual-atom catalysts on nitrogen-d... & \checkmark & $\times$ & $\sim$ & $\times$ & $\times$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+97 & \texttt{W2988203096} & organic photovoltaic donor materials & \checkmark & $\times$ & \checkmark & -- & $\times$ & $\times$ & $\times$ & \checkmark & $\times$ \\
+98 & \texttt{W4310602585} & electrochemical organic reaction ... & \checkmark & $\times$ & $\sim$ & -- & -- & $\sim$ & \checkmark & \checkmark & $\times$ \\
+99 & \texttt{W4415967446} & dielectric polymer design & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & \checkmark & $\times$ \\
+100 & \texttt{W4384405860} & amorphous fluorinated polymer ele... & \checkmark & $\times$ & $\sim$ & -- & $\sim$ & $\sim$ & $\times$ & $\sim$ & $\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+}
+
+\begin{table}[t]
+\centering
+\caption{Grades from the 20-paper full-text spot check (180 grades, seed \texttt{20261115}) that were corrected (error, $n=1$) or judged defensible either way (debatable, $n=7$).}
+\label{tab:spotcheck}
+\scriptsize
+\begin{tabular}{llccp{5.5cm}}
+\toprule
+Paper (OpenAlex) & Element & Mark & Check & Reason \\
+\midrule
+\texttt{W7167468437} & P0 & $\times$ & error, corrected & No enumerated candidate-space size stated in full text (only 'top 10-20 recipes' shortlisted); both raw quotes pointed to Data Availability Statement. \\
+\texttt{W4415967446} & T1 & $\sim$ & debatable & Screening targets specify Tg $>$ 400 K, Eg $>$ 4 eV, epsilon $>$ 3 before synthesis and measured Tg = 472 K is reported, though dielectric constant is unmeasured. \\
+\texttt{W4414997758} & T1 & $\sim$ & debatable & Abstract and Table 1 highlight 'zT $>$ 2' and report AL56=2.1, AL71=2.3, ALV=2.1; borderline between prior target and post-hoc benchmark summary. \\
+\texttt{W4409760620} & P4 & \checkmark & debatable & Table 2 explicitly covers synthesized molecules (Candidate-1, 325 nm); Candidates 2-3 appear as '--' in the Exp. column without stating whether synthesis was attempted. \\
+\texttt{W7127395830} & T1 & \checkmark & debatable & Background + 3 SD is an explicit pre-stated operational positivity rule applied to all 5 tested compounds, though it is an analytical LOD rather than a performance goal. \\
+\texttt{W7225747851} & P0 & \checkmark & debatable & States 'a library of FM candidates (17 monomers)', which enumerates the functional-monomer library but not the combinatorial polymer formulation space. \\
+\texttt{W4384405860} & P4 & $\sim$ & debatable & All 3 ML-selected polymers reported collectively (with individual values for CTX-A/BAPP and Fig. S7 referenced for the other two); borderline between met and partly\_met. \\
+\texttt{W4412631569} & P0 & $\times$ & debatable & Reports '100 predictions' from the GA-SVR-A model; debatable whether 100 is the scored candidate count or a test batch inside an unenumerated compositional space. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Rank-order test on the 10 unanimously testable papers with $\ge 3$ printed out-of-sample (predicted, measured) pairs on one shared quantity and unit. Positive $\rho$ favors higher-is-better orientation; permutation $p$ is exact for $k \le 8$ and 50,000 shuffles (seed 0) otherwise. Top-1 hit splits credit equally across tied predicted top picks.}
+\label{tab:ranktest}
+\scriptsize
+\begin{tabular}{llrrrrr}
+\toprule
+Paper (OpenAlex) & Quantity & $k$ & $\rho$ & $p_{\mathrm{perm}}$ & Top-1 & Chance \\
+\midrule
+\texttt{W2977362469} & adhesive joint strength & 19 & +0.155 & 0.262 (MC) & 0.25 & 0.053 \\
+\texttt{W4412631569} & Vickers hardness & 15 & +0.193 & 0.245 (MC) & 0 & 0.067 \\
+\texttt{W4414342114} & Dq/B & 8 & +0.214 & 0.310 (ex.) & 0 & 0.125 \\
+\texttt{W7127918083} & yield strength ($\sigma$Y) & 8 & +0.976 & 0.0002 (ex.) & 1 & 0.125 \\
+\texttt{W7140303491} & tensile strength & 3 & +1.000 & 0.167 (ex.) & 1 & 0.333 \\
+\texttt{W7160956818} & Vickers hardness (0.5 N design ... & 5 & +1.000 & 0.0083 (ex.) & 1 & 0.200 \\
+\texttt{W7167275192} & Compressive strength & 5 & +1.000 & 0.0083 (ex.) & 1 & 0.200 \\
+\texttt{W7204775304} & tensile strength (pure PI film,... & 4 & +0.800 & 0.167 (ex.) & 0 & 0.250 \\
+\texttt{W7212693866} & compressive yield strength & 3 & +1.000 & 0.167 (ex.) & 1 & 0.333 \\
+\texttt{W7223296422} & center-to-center distance (CCD) & 5 & +0.100 & 0.475 (ex.) & 1 & 0.200 \\
+\midrule
+\multicolumn{2}{l}{Summary: 10/10 positive (sign $p=0.0010$)} & & 0.888 & (med.) & 6.25 & 1.89 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\section{Held-Out Cycles: Procedure Details}
+\label{app:cycles}
+
+\textbf{Cycles 1--2 (WBM).} Unrelaxed WBM structures (\texttt{wbm-init-structs.jsonl.gz}) and labels (\texttt{wbm-summary.csv.gz}) with MP2020 corrections and Materials Project 2023-02-07 hull reference (\texttt{mp.jsonl}, 142,666 entries; 2,000-entry hull check matches within 1\,meV/atom for 96.35\%, median error 1.7e-09\,eV/atom). Cycle~1 uses seed \texttt{7351} (pool) and \texttt{7352} (random arm); cycle~2 uses seed \texttt{7353} (disjoint pool). \texttt{code/run\_wbm\_cycle.py} was frozen after cycle~1's commitment.
+
+\textbf{Cycles 3--4 (Enumerated ternaries).} Same-group substitutions into Materials Project ternary prototypes ($\le 8$ sites, \texttt{e\_above\_\allowbreak hull}$\le 10^{-9}$, GGA) produce 396 eligible formulas in cycle~3 and 978 in cycle~4 (adding La, Nb, Ta, Cu, Ag, Au, Tl, Pb). MACE-MP-0 relaxes up to six substitution prototypes per formula; each formula keeps its lowest-energy polymorph and is ranked by predicted hull distance. \texttt{code/run\_\allowbreak ternary\_\allowbreak cycle.py} was frozen after cycle~3's commitment and starts DFT directly from the \emph{winning} MACE-relaxed structure (\texttt{winning\_\allowbreak sub\_id}), eliminating the earlier input-selection mismatch. GPAW 24.1.0 PBE runs single-point calculations (\texttt{PW(400)}, $k$-density $2.0$ with $\Gamma$-centering, Fermi--Dirac 0.05\,eV, spin-paired, \texttt{convergence=\{\allowbreak density:1e-3, eigenstates:1e-6\}}, Niggli reduction, grid-safe symmetry, OpenBLAS serial BLAS) on both candidates and MP elemental/phase references using a shared reference cache. Because Ubuntu's \texttt{gpaw-data 24.1.0-1} omits lanthanides (added in \texttt{gpaw-setups-\allowbreak 24.11.0}), cycle~4 appends a secondary setup directory containing \texttt{La.PBE} generated with the official recipe (\texttt{gpaw dataset La -sw -r2.2 -P5s,6s,\allowbreak 5p,6p,\allowbreak 5d,d,\allowbreak 4f,f,G -fPBE}), keeping all 68 existing elements on the identical \texttt{24.1.0-1} setups (validated on LaSb/LaAs/LaIn vs.\ MP: formation-energy MAE 0.041\,eV/atom). In cycle~4, all 190/190 candidates converged within 300\,s; seven 15--16 atom reference phases hit the 300\,s wall-clock cap and received one bounded pass at 510\,s under identical physics settings, resolving six (\texttt{mp-12612}, \texttt{mp-10961}, \texttt{mp-1106000}, \texttt{mp-1536}, \texttt{mp-30412}, \texttt{mp-681992}) while \texttt{mp-1189767} (La$_5$Tl$_3$, 16 atoms) remained unresolved (493/494 unique DFT jobs resolved; 5/190 candidates \texttt{unresolved\_\allowbreak ref}). Cycle~3's MP validation (27 structures, 13 elements) achieves MAE 0.028\,eV/atom (max 0.061), 14/14 sign match, and 6/6 polymorph ordering. Expanding validation across the eight new cycle~4 elements plus ZrAl$_3$ (\texttt{mp-395}) covers 52 structures (29 compounds/polymorphs resolved, combined MAE 0.033\,eV/atom, max 0.087\,eV/atom, sign match 28/29; extra-set polymorph ordering 4/6).
+
+\textbf{SHA-256 commitment verification.} Recomputed file hashes match \texttt{commitment.json} and \texttt{reviewer\_\allowbreak receipt.json} (\texttt{all\_ok=true}) for all four cycles (first 12 hex characters of \texttt{ranked\_list.json}):
+cycle~1 ({\small\texttt{25554ed6156b...}}),
+cycle~2 ({\small\texttt{0171530b21c1...}}),
+cycle~3 ({\small\texttt{f522947f84ef...}}), and
+cycle~4 ({\small\texttt{2cbc7ef77fd9...}}).
+
+\section{Example Record}
+\label{app:example}
+
+\textbf{Status.} Proposed. No synthesis performed, no outcomes.
+
+\textbf{P0.} All four- and five-cation equimolar A$_2$O$_3$ compositions over Al, Bi, Cr, Fe, Ga, In, Rh, Sb, Sc, Y, minus the 16 attempted by \citet{mancilla2026machine}: 446 candidates (of 462). Representation: cation set. Radii: \citet{shannon1976revised}, six-coordinate M$^{3+}$ (Fe high spin).
+
+\textbf{P1.} Filter: mean radius $\le 0.70$\,\AA{} and no Sb or Bi (61 remain). Quantity: relative radius spread $\delta = \sigma(r)/\bar{r}$, with $\bar{r}$ and $\delta$ rounded to four decimals before filtering and sorting. Rule: ascending $\delta$, ties broken by smaller $\bar{r}$ then alphabetically. Top eight advance in rank order:
+
+\begin{center}
+\small
+\begin{tabular}{clcc}
+\toprule
+Rank & Composition & $\bar{r}$ (\AA) & $\delta$ \\
+\midrule
+\#1 & (Fe,Ga,Rh,Sc)$_2$O$_3$ & 0.6687 & 0.0700 \\
+\#2 & (Al,Cr,Ga,Rh)$_2$O$_3$ & 0.6088 & 0.0769 \\
+\#3 & (Cr,Ga,Rh,Sc)$_2$O$_3$ & 0.6613 & 0.0788 \\
+\#4 & (Al,Fe,Ga,Rh)$_2$O$_3$ & 0.6162 & 0.0804 \\
+\#5 & (Al,Cr,Fe,Rh)$_2$O$_3$ & 0.6150 & 0.0805 \\
+\#6 & (Fe,Ga,In,Rh,Sc)$_2$O$_3$ & 0.6950 & 0.0966 \\
+\#7 & (Cr,Fe,In,Rh,Sc)$_2$O$_3$ & 0.6940 & 0.0984 \\
+\#8 & (Fe,Ga,In,Rh)$_2$O$_3$ & 0.6825 & 0.1021 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{P2.} T1: phase-pure corundum ($R\bar{3}c$) by pXRD with Rietveld refinement; any secondary phase above 3\,wt\% fails T1. T2: SEM--EDS cation fractions within 5\,at.\% of nominal at 10 random spots. T3: corundum retained after a second 24\,h anneal at synthesis temperature and air quench. T4: phase separation after 24\,h at 900\,$^\circ$C and single phase restored on re-heating (entropy-stabilization check).
+
+\textbf{P3.} F1: rank-1 misses T1 while any lower-ranked composition meets it. F2: fewer T1 successes among ranks 1--4 than among ranks 5--8. If either fires, the radius rule is withdrawn.
+
+\textbf{P4.} One solid-state attempt per composition (1300\,$^\circ$C, 12\,h, air quench); all eight outcomes reported, any substitution declared with its reason. \textbf{R.} To be placed on public record with a timestamp before synthesis.
+
+\section{Reproducibility}
+\label{app:repro}
+
+All offline tables, agreement statistics, Clopper--Pearson intervals, Fisher exact tests, Mann--Whitney $U$ tests, Spearman correlations, permutation $p$-values, the Mancilla exact placement test, the A$_2$O$_3$ example record, and SHA-256 hash checks are reproduced with pure Python~3 standard library code via \texttt{python3 code/analyze.py} and \texttt{python3 -W error -m unittest discover -s code/tests -v}. Exact random draws: \texttt{random.Random(20261114)} (literature frame shuffle), \texttt{random.Random(20261115)} (20-paper spot check), \texttt{7351/7352/7353} (WBM cycles~1--2), \texttt{7354/7355} (cycle~3), \texttt{7454/7455} (cycle~4), and \texttt{seed=0} (50,000 Monte Carlo rank permutations for $k > 8$). Verbatim prompts are archived under \texttt{prompts/}.
+
+\end{document}

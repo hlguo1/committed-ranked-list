@@ -1,0 +1,10 @@
+{
+  "cycle": 2,
+  "committed_utc": "2026-12-21T23:46:47.212417+00:00",
+  "hashes": {
+    "DESIGN.md": "3529f3a5ea702377c0d3d622a461c4917cfe6a9905d82f0827a750f3a00b4285",
+    "ranked_list.json": "0171530b21c12c4fed82f62183c1e849311acc8fbfdb5821eb9caabc786344c0",
+    "run_wbm_cycle.py": "5cbdc81bac02a121745a38fa2c8fa1b3e963ddb37a2384797abf4ba846068463"
+  },
+  "note": "Committed strictly before reading WBM label columns (e_above_hull_mp2020_corrected_ppd_mp, e_form_per_atom_mp2020_corrected)."
+}

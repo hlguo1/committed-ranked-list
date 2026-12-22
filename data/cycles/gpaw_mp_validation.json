@@ -1,0 +1,312 @@
+{
+  "settings": {
+    "ecut": 400,
+    "kdens": 2.0,
+    "relax_steps": 0,
+    "fmax_relax": 0.05,
+    "convergence": {
+      "density": 0.001,
+      "eigenstates": 1e-06
+    },
+    "symmetry": "auto (blowup<=1.5 -> {}, else {\"point_group\": False})",
+    "niggli_reduce": true
+  },
+  "n_total": 27,
+  "n_elements": 13,
+  "n_compounds_resolved": 14,
+  "n_compounds_total": 14,
+  "formation_energy_mae_eV_per_atom": 0.02844,
+  "formation_energy_max_abs_err_eV_per_atom": 0.06096,
+  "element_formation_sign_match": "14/14",
+  "polymorph_above_ground_match": "6/6",
+  "records": [
+    {
+      "id": "mp-9919",
+      "kind": "on_hull",
+      "formula": "LiZnSb",
+      "nsites": 6,
+      "resolved": true,
+      "ef_mp_uncorr": -0.36564,
+      "ef_gpaw": -0.32588,
+      "delta_eV_per_atom": 0.03976,
+      "mp_e_above_hull": 0.0,
+      "sign_match": true,
+      "elapsed_s": 44.16
+    },
+    {
+      "id": "mp-9556",
+      "kind": "on_hull",
+      "formula": "SrZnSi",
+      "nsites": 6,
+      "resolved": true,
+      "ef_mp_uncorr": -0.43636,
+      "ef_gpaw": -0.43836,
+      "delta_eV_per_atom": -0.002,
+      "mp_e_above_hull": 0.0,
+      "sign_match": true,
+      "elapsed_s": 31.89
+    },
+    {
+      "id": "mp-16266",
+      "kind": "on_hull",
+      "formula": "CaZnSi",
+      "nsites": 6,
+      "resolved": true,
+      "ef_mp_uncorr": -0.45142,
+      "ef_gpaw": -0.47961,
+      "delta_eV_per_atom": -0.02818,
+      "mp_e_above_hull": 0.0,
+      "sign_match": true,
+      "elapsed_s": 33.14
+    },
+    {
+      "id": "mp-1222600",
+      "kind": "on_hull",
+      "formula": "Li2ZnSn",
+      "nsites": 4,
+      "resolved": true,
+      "ef_mp_uncorr": -0.3176,
+      "ef_gpaw": -0.27233,
+      "delta_eV_per_atom": 0.04526,
+      "mp_e_above_hull": 0.0,
+      "sign_match": true,
+      "elapsed_s": 16.13
+    },
+    {
+      "id": "mp-1222671",
+      "kind": "on_hull",
+      "formula": "Li2CdIn",
+      "nsites": 4,
+      "resolved": true,
+      "ef_mp_uncorr": -0.28998,
+      "ef_gpaw": -0.31754,
+      "delta_eV_per_atom": -0.02756,
+      "mp_e_above_hull": 0.0,
+      "sign_match": true,
+      "elapsed_s": 9.54
+    },
+    {
+      "id": "mp-4008",
+      "kind": "on_hull",
+      "formula": "ZnGeAs2",
+      "nsites": 8,
+      "resolved": true,
+      "ef_mp_uncorr": -0.16512,
+      "ef_gpaw": -0.16937,
+      "delta_eV_per_atom": -0.00425,
+      "mp_e_above_hull": 0.0,
+      "sign_match": true,
+      "elapsed_s": 59.44
+    },
+    {
+      "id": "mp-1227940",
+      "kind": "on_hull",
+      "formula": "BaGaSi",
+      "nsites": 3,
+      "resolved": true,
+      "ef_mp_uncorr": -0.45218,
+      "ef_gpaw": -0.49636,
+      "delta_eV_per_atom": -0.04419,
+      "mp_e_above_hull": 0.0,
+      "sign_match": true,
+      "elapsed_s": 6.55
+    },
+    {
+      "id": "mp-10616",
+      "kind": "on_hull",
+      "formula": "BaLiAs",
+      "nsites": 3,
+      "resolved": true,
+      "ef_mp_uncorr": -0.94336,
+      "ef_gpaw": -0.97781,
+      "delta_eV_per_atom": -0.03444,
+      "mp_e_above_hull": 0.0,
+      "sign_match": true,
+      "elapsed_s": 10.89
+    },
+    {
+      "id": "mp-1100430",
+      "kind": "polymorph",
+      "formula": "LiZnSb",
+      "nsites": 3,
+      "resolved": true,
+      "ef_mp_uncorr": -0.35952,
+      "ef_gpaw": -0.30166,
+      "delta_eV_per_atom": 0.05786,
+      "mp_e_above_hull": 0.00612,
+      "sign_match": true,
+      "elapsed_s": 11.11
+    },
+    {
+      "id": "mp-1217755",
+      "kind": "polymorph",
+      "formula": "SrZnSi",
+      "nsites": 3,
+      "resolved": true,
+      "ef_mp_uncorr": -0.41528,
+      "ef_gpaw": -0.41166,
+      "delta_eV_per_atom": 0.00361,
+      "mp_e_above_hull": 0.02108,
+      "sign_match": true,
+      "elapsed_s": 11.6
+    },
+    {
+      "id": "mp-1227003",
+      "kind": "polymorph",
+      "formula": "CaZnSi",
+      "nsites": 3,
+      "resolved": true,
+      "ef_mp_uncorr": -0.41568,
+      "ef_gpaw": -0.42717,
+      "delta_eV_per_atom": -0.01149,
+      "mp_e_above_hull": 0.03575,
+      "sign_match": true,
+      "elapsed_s": 19.03
+    },
+    {
+      "id": "mp-11490",
+      "kind": "polymorph",
+      "formula": "Li2ZnSn",
+      "nsites": 4,
+      "resolved": true,
+      "ef_mp_uncorr": -0.27049,
+      "ef_gpaw": -0.20953,
+      "delta_eV_per_atom": 0.06096,
+      "mp_e_above_hull": 0.04711,
+      "sign_match": true,
+      "elapsed_s": 13.95
+    },
+    {
+      "id": "mp-1185034",
+      "kind": "polymorph",
+      "formula": "Li2CdIn",
+      "nsites": 4,
+      "resolved": true,
+      "ef_mp_uncorr": -0.27483,
+      "ef_gpaw": -0.30695,
+      "delta_eV_per_atom": -0.03212,
+      "mp_e_above_hull": 0.01514,
+      "sign_match": true,
+      "elapsed_s": 9.76
+    },
+    {
+      "id": "mp-1215440",
+      "kind": "polymorph",
+      "formula": "ZnGeAs2",
+      "nsites": 4,
+      "resolved": true,
+      "ef_mp_uncorr": -0.14007,
+      "ef_gpaw": -0.13366,
+      "delta_eV_per_atom": 0.00641,
+      "mp_e_above_hull": 0.02505,
+      "sign_match": true,
+      "elapsed_s": 11.05
+    }
+  ],
+  "elements": [
+    {
+      "id": "mp-11",
+      "formula": "As",
+      "nsites": 2,
+      "resolved": true,
+      "elapsed_s": 3.53,
+      "error": null
+    },
+    {
+      "id": "mp-122",
+      "formula": "Ba",
+      "nsites": 1,
+      "resolved": true,
+      "elapsed_s": 7.17,
+      "error": null
+    },
+    {
+      "id": "mp-45",
+      "formula": "Ca",
+      "nsites": 1,
+      "resolved": true,
+      "elapsed_s": 8.07,
+      "error": null
+    },
+    {
+      "id": "mp-1096861",
+      "formula": "Cd",
+      "nsites": 1,
+      "resolved": true,
+      "elapsed_s": 2.01,
+      "error": null
+    },
+    {
+      "id": "mp-142",
+      "formula": "Ga",
+      "nsites": 4,
+      "resolved": true,
+      "elapsed_s": 6.46,
+      "error": null
+    },
+    {
+      "id": "mp-32",
+      "formula": "Ge",
+      "nsites": 2,
+      "resolved": true,
+      "elapsed_s": 2.83,
+      "error": null
+    },
+    {
+      "id": "mp-1184502",
+      "formula": "In",
+      "nsites": 3,
+      "resolved": true,
+      "elapsed_s": 12.25,
+      "error": null
+    },
+    {
+      "id": "mp-1018134",
+      "formula": "Li",
+      "nsites": 3,
+      "resolved": true,
+      "elapsed_s": 4.18,
+      "error": null
+    },
+    {
+      "id": "mp-104",
+      "formula": "Sb",
+      "nsites": 2,
+      "resolved": true,
+      "elapsed_s": 13.07,
+      "error": null
+    },
+    {
+      "id": "mp-149",
+      "formula": "Si",
+      "nsites": 2,
+      "resolved": true,
+      "elapsed_s": 3.01,
+      "error": null
+    },
+    {
+      "id": "mp-117",
+      "formula": "Sn",
+      "nsites": 2,
+      "resolved": true,
+      "elapsed_s": 6.78,
+      "error": null
+    },
+    {
+      "id": "mp-1187073",
+      "formula": "Sr",
+      "nsites": 3,
+      "resolved": true,
+      "elapsed_s": 36.27,
+      "error": null
+    },
+    {
+      "id": "mp-79",
+      "formula": "Zn",
+      "nsites": 2,
+      "resolved": true,
+      "elapsed_s": 9.26,
+      "error": null
+    }
+  ]
+}

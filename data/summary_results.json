@@ -1,0 +1,3989 @@
+{
+  "adjudications_summary": {
+    "n_entries": 91,
+    "n_papers_touched": 62,
+    "n_third_value": 19
+  },
+  "agreement_raw_matches_saved": true,
+  "agreement_raw_overall": {
+    "Q": 5,
+    "ac1": 0.8955948500151979,
+    "kappa": 0.872507355344884,
+    "n": 900,
+    "raw": 0.9133333333333333,
+    "raw_count": 822
+  },
+  "example_record_a2o3": {
+    "appendix_f_exact_matches": 8,
+    "excluded_count": 16,
+    "filtered_size": 61,
+    "space_size": 446,
+    "top8": [
+      {
+        "cations": [
+          "Fe",
+          "Ga",
+          "Rh",
+          "Sc"
+        ],
+        "composition": "(Fe,Ga,Rh,Sc)2O3",
+        "delta": 0.07,
+        "delta_raw": 0.07001241420683381,
+        "has_sb_or_bi": false,
+        "passes_filter": true,
+        "r_bar": 0.6687,
+        "r_bar_raw": 0.66875,
+        "rank": 1
+      },
+      {
+        "cations": [
+          "Al",
+          "Cr",
+          "Ga",
+          "Rh"
+        ],
+        "composition": "(Al,Cr,Ga,Rh)2O3",
+        "delta": 0.0769,
+        "delta_raw": 0.07691302176726095,
+        "has_sb_or_bi": false,
+        "passes_filter": true,
+        "r_bar": 0.6088,
+        "r_bar_raw": 0.60875,
+        "rank": 2
+      },
+      {
+        "cations": [
+          "Cr",
+          "Ga",
+          "Rh",
+          "Sc"
+        ],
+        "composition": "(Cr,Ga,Rh,Sc)2O3",
+        "delta": 0.0788,
+        "delta_raw": 0.07883047055573929,
+        "has_sb_or_bi": false,
+        "passes_filter": true,
+        "r_bar": 0.6613,
+        "r_bar_raw": 0.66125,
+        "rank": 3
+      },
+      {
+        "cations": [
+          "Al",
+          "Fe",
+          "Ga",
+          "Rh"
+        ],
+        "composition": "(Al,Fe,Ga,Rh)2O3",
+        "delta": 0.0804,
+        "delta_raw": 0.08039724617690229,
+        "has_sb_or_bi": false,
+        "passes_filter": true,
+        "r_bar": 0.6162,
+        "r_bar_raw": 0.61625,
+        "rank": 4
+      },
+      {
+        "cations": [
+          "Al",
+          "Cr",
+          "Fe",
+          "Rh"
+        ],
+        "composition": "(Al,Cr,Fe,Rh)2O3",
+        "delta": 0.0805,
+        "delta_raw": 0.08048369867163956,
+        "has_sb_or_bi": false,
+        "passes_filter": true,
+        "r_bar": 0.615,
+        "r_bar_raw": 0.615,
+        "rank": 5
+      },
+      {
+        "cations": [
+          "Fe",
+          "Ga",
+          "In",
+          "Rh",
+          "Sc"
+        ],
+        "composition": "(Fe,Ga,In,Rh,Sc)2O3",
+        "delta": 0.0966,
+        "delta_raw": 0.09662810584391837,
+        "has_sb_or_bi": false,
+        "passes_filter": true,
+        "r_bar": 0.695,
+        "r_bar_raw": 0.6950000000000001,
+        "rank": 6
+      },
+      {
+        "cations": [
+          "Cr",
+          "Fe",
+          "In",
+          "Rh",
+          "Sc"
+        ],
+        "composition": "(Cr,Fe,In,Rh,Sc)2O3",
+        "delta": 0.0984,
+        "delta_raw": 0.09840559699690993,
+        "has_sb_or_bi": false,
+        "passes_filter": true,
+        "r_bar": 0.694,
+        "r_bar_raw": 0.6940000000000001,
+        "rank": 7
+      },
+      {
+        "cations": [
+          "Fe",
+          "Ga",
+          "In",
+          "Rh"
+        ],
+        "composition": "(Fe,Ga,In,Rh)2O3",
+        "delta": 0.1021,
+        "delta_raw": 0.10210520047447881,
+        "has_sb_or_bi": false,
+        "passes_filter": true,
+        "r_bar": 0.6825,
+        "r_bar_raw": 0.6825,
+        "rank": 8
+      }
+    ],
+    "total_all": 462
+  },
+  "funnel": {
+    "added_routes_in_100": 1,
+    "clean_fulltext_total_built": 186,
+    "clipped_or_dropped_after_ok": 0,
+    "cutoff_id": "W4384405860",
+    "cutoff_shuffle_rank_0based": 1217,
+    "eligible_sample": 100,
+    "frame_meta": {
+      "accessed_date": "2026-12-21",
+      "by_era": {
+        "2019-2023": 548,
+        "2024-2026": 1893,
+        "other": 0
+      },
+      "filter": "title_and_abstract.search:(\"machine learning\" OR \"deep learning\" OR \"active learning\" OR \"neural network\" OR \"Bayesian optimization\") AND (discovery OR screening) AND (synthesized OR \"experimental validation\" OR experimentally),publication_year:2019-2026,type:article|preprint,open_access.is_oa:true,primary_topic.field.id:25|16",
+      "frame_ids_sha256": "134752da7003ced7597a0a9bacdbe54ce09b7c3f4623d729322261550eb9b0e9",
+      "raw_rows": 2441,
+      "shuffle_seed": 20261114,
+      "table9_first10_overlap": "9/10",
+      "unique_works": 2441
+    },
+    "frame_total": 2441,
+    "fulltext_read_through_cutoff": 152,
+    "ineligible_after_fulltext": 52,
+    "manifest_ok_orig3_through_cutoff": 151,
+    "manifest_ok_routes_through_cutoff": {
+      "arxiv_pdf": 47,
+      "epmc_xml": 71,
+      "openalex_pdf": 33,
+      "unpaywall_pdf": 1
+    },
+    "manifest_status_through_cutoff": {
+      "missing": 201,
+      "ok": 152
+    },
+    "orig3_in_100": 99,
+    "records_examined_through_cutoff": 1218,
+    "routes_in_100": {
+      "arxiv_pdf": 25,
+      "epmc_xml": 57,
+      "openalex_pdf": 17,
+      "unpaywall_pdf": 1
+    },
+    "screened_0_1499_total": 428,
+    "screened_in_through_cutoff": 353,
+    "screened_out_through_cutoff": 865,
+    "shuffle_seed": 20261114,
+    "unclipped_fulltext_through_cutoff": 152,
+    "unclipped_orig3_through_cutoff": 151,
+    "years_in_100": {
+      "2019": 4,
+      "2021": 4,
+      "2022": 4,
+      "2023": 10,
+      "2024": 11,
+      "2025": 20,
+      "2026": 47
+    }
+  },
+  "gpaw_mp_validation_c3": {
+    "element_formation_sign_match": "14/14",
+    "formation_energy_mae_eV_per_atom": 0.02844,
+    "formation_energy_max_abs_err_eV_per_atom": 0.06096,
+    "n_compounds_resolved": 14,
+    "n_compounds_total": 14,
+    "n_elements": 13,
+    "n_total": 27,
+    "polymorph_above_ground_match": "6/6",
+    "settings": {
+      "convergence": {
+        "density": 0.001,
+        "eigenstates": 1e-06
+      },
+      "ecut": 400,
+      "fmax_relax": 0.05,
+      "kdens": 2.0,
+      "niggli_reduce": true,
+      "relax_steps": 0,
+      "symmetry": "auto (blowup<=1.5 -> {}, else {\"point_group\": False})"
+    }
+  },
+  "gpaw_mp_validation_c4": {
+    "c3_n_total": 27,
+    "c4_extra_compounds_resolved": 15,
+    "c4_extra_compounds_total": 15,
+    "c4_extra_mae_eV_per_atom": 0.03681,
+    "c4_extra_max_abs_err_eV_per_atom": 0.08665,
+    "c4_extra_missing_c3_refs": [],
+    "c4_extra_n_total": 25,
+    "c4_extra_polymorph_above_ground": "4/6",
+    "c4_extra_sign_match": "14/15",
+    "combined_compounds_resolved": 29,
+    "combined_mae_eV_per_atom": 0.03277,
+    "combined_max_abs_err_eV_per_atom": 0.08665,
+    "combined_n_total": 52,
+    "combined_sign_match": "28/29",
+    "settings": {
+      "convergence": {
+        "density": 0.001,
+        "eigenstates": 1e-06
+      },
+      "ecut": 400,
+      "fmax_relax": 0.05,
+      "kdens": 2.0,
+      "niggli_reduce": true,
+      "relax_steps": 0,
+      "symmetry": "auto (blowup<=1.5 -> {}, else {\"point_group\": False})"
+    }
+  },
+  "p1_ci95_100": [
+    0.0,
+    0.03621669264517641
+  ],
+  "p1_ci95_40": [
+    0.0,
+    0.08809730287880241
+  ],
+  "phase1_mp_and_enum": {
+    "c3": {
+      "eligible_chem_systems": 197,
+      "eligible_formulas": 396,
+      "generated_formulas": 3666,
+      "novel_formulas": 1687,
+      "prototypes": 356,
+      "sample_eligible": [
+        "AlSiSe2",
+        "Ba(CaSn)2",
+        "Ba(InSn)2",
+        "Ba(SrSn)2",
+        "Ba2BeIn",
+        "Ba2BeSn2",
+        "Ba2CaSn2",
+        "Ba2InSn",
+        "Ba2SrSn2",
+        "Ba4BeSn3"
+      ]
+    },
+    "c4": {
+      "eligible_chem_systems": 448,
+      "eligible_formulas": 978,
+      "generated_formulas": 5921,
+      "novel_formulas": 3325,
+      "prototypes": 852,
+      "sample_eligible": [
+        "Ag2PbSe3",
+        "Ag6AsPb",
+        "Ag6BiPb",
+        "Ag6GeBi",
+        "Ag6GeSb",
+        "Ag6SbPb",
+        "Ag6SnAs",
+        "Ag6SnBi",
+        "AgAsPb",
+        "AgBiPb"
+      ]
+    },
+    "hull_check": {
+      "checked": 2000,
+      "match_pct": 96.35,
+      "matched_1meV": 1927,
+      "max_err_eV": 0.13474286421052373,
+      "median_err_eV": 1.7000002100475697e-09
+    },
+    "mp_rows": 142666,
+    "wbm_rows": 256963
+  },
+  "prose_cis": {
+    "P0": {
+      "ci95": [
+        0.6107340410925521,
+        0.7964258107492679
+      ],
+      "k": 71,
+      "n": 100
+    },
+    "P1": {
+      "ci95": [
+        0.0,
+        0.03621669264517641
+      ],
+      "k": 0,
+      "n": 100
+    },
+    "P3": {
+      "ci95": [
+        0.0002531460329774261,
+        0.05445938539208045
+      ],
+      "k": 1,
+      "n": 100
+    },
+    "P4": {
+      "ci95": [
+        0.631983727091026,
+        0.8139335777092587
+      ],
+      "k": 73,
+      "n": 100
+    },
+    "R": {
+      "ci95": [
+        0.0,
+        0.03621669264517641
+      ],
+      "k": 0,
+      "n": 100
+    },
+    "T1": {
+      "ci95": [
+        0.03517156251816295,
+        0.1515576358644209
+      ],
+      "k": 8,
+      "n": 100
+    }
+  },
+  "selection_raw": {
+    "A": {
+      "committed": 3,
+      "non_ranking": 60,
+      "not_described": 6,
+      "uncommitted_ranking": 31
+    },
+    "B": {
+      "committed": 1,
+      "non_ranking": 62,
+      "not_described": 8,
+      "uncommitted_ranking": 29
+    },
+    "ranking_vs_other_agreement": 90
+  },
+  "table10_spotcheck": {
+    "drawn_ids": [
+      "W7167468437",
+      "W4412631569",
+      "W4414997758",
+      "W4414512361",
+      "W4415967446",
+      "W7167371170",
+      "W4417081400",
+      "W4415936044",
+      "W4409760620",
+      "W7160144676",
+      "W4417302532",
+      "W4384405860",
+      "W4405562692",
+      "W7204775304",
+      "W3197435957",
+      "W7128423963",
+      "W4379768025",
+      "W7127395830",
+      "W4412442194",
+      "W7225747851"
+    ],
+    "error_rate": 0.005555555555555556,
+    "error_rate_ci95_clopper_pearson": [
+      0.0001406445974227719,
+      0.030563341008136236
+    ],
+    "findings": [
+      {
+        "element": "P0",
+        "final_mark": "not_met",
+        "id": "W7167468437",
+        "pre_mark": "met",
+        "reason": "No enumerated candidate-space size stated in full text (only 'top 10-20 recipes' shortlisted); both raw quotes pointed to Data Availability Statement.",
+        "status": "error, corrected"
+      },
+      {
+        "element": "T1",
+        "final_mark": "partly_met",
+        "id": "W4415967446",
+        "pre_mark": "partly_met",
+        "reason": "Screening targets specify Tg > 400 K, Eg > 4 eV, epsilon > 3 before synthesis and measured Tg = 472 K is reported, though dielectric constant is unmeasured.",
+        "status": "debatable"
+      },
+      {
+        "element": "T1",
+        "final_mark": "partly_met",
+        "id": "W4414997758",
+        "pre_mark": "partly_met",
+        "reason": "Abstract and Table 1 highlight 'zT > 2' and report AL56=2.1, AL71=2.3, ALV=2.1; borderline between prior target and post-hoc benchmark summary.",
+        "status": "debatable"
+      },
+      {
+        "element": "P4",
+        "final_mark": "met",
+        "id": "W4409760620",
+        "pre_mark": "met",
+        "reason": "Table 2 explicitly covers synthesized molecules (Candidate-1, 325 nm); Candidates 2-3 appear as '–' in the Exp. column without stating whether synthesis was attempted.",
+        "status": "debatable"
+      },
+      {
+        "element": "T1",
+        "final_mark": "met",
+        "id": "W7127395830",
+        "pre_mark": "met",
+        "reason": "Background + 3 SD is an explicit pre-stated operational positivity rule applied to all 5 tested compounds, though it is an analytical LOD rather than a performance goal.",
+        "status": "debatable"
+      },
+      {
+        "element": "P0",
+        "final_mark": "met",
+        "id": "W7225747851",
+        "pre_mark": "met",
+        "reason": "States 'a library of FM candidates (17 monomers)', which enumerates the functional-monomer library but not the combinatorial polymer formulation space.",
+        "status": "debatable"
+      },
+      {
+        "element": "P4",
+        "final_mark": "partly_met",
+        "id": "W4384405860",
+        "pre_mark": "partly_met",
+        "reason": "All 3 ML-selected polymers reported collectively (with individual values for CTX-A/BAPP and Fig. S7 referenced for the other two); borderline between met and partly_met.",
+        "status": "debatable"
+      },
+      {
+        "element": "P0",
+        "final_mark": "not_met",
+        "id": "W4412631569",
+        "pre_mark": "not_met",
+        "reason": "Reports '100 predictions' from the GA-SVR-A model; debatable whether 100 is the scored candidate count or a test batch inside an unenumerated compositional space.",
+        "status": "debatable"
+      }
+    ],
+    "n_confirmed": 172,
+    "n_debatable": 7,
+    "n_errors_corrected": 1,
+    "n_grades": 180,
+    "n_papers": 20,
+    "note": "CI treats grades as independent (ignores within-paper clustering), matching the paper's Table 10 convention.",
+    "seed": 20261115
+  },
+  "table11_rank_test": {
+    "n_dual_extracted_candidates": 84,
+    "n_sample": 100,
+    "n_triaged_out_no_cue": 16,
+    "primary_papers": [
+      {
+        "adjudication_note": "Unanimous A==B exact digits (15 AL Table 2 + 4 BO Table 3). All 4 BO rows tie at predicted 26.9 MPa; measured max 35.8 MPa is BO rank 4 -> 0.25 tie-split hit (0 if printed rank 1 only).",
+        "best_meas_ties": 1,
+        "chance_b_over_k": 0.05263157894736842,
+        "higher_is_better": true,
+        "id": "W2977362469",
+        "k": 19,
+        "p_perm": 0.2616147677046459,
+        "perm_method": "mc_50000",
+        "quantity": "adhesive joint strength",
+        "spearman_rho": 0.15507860096819132,
+        "status": "included",
+        "top1_hit_first_printed": 0.0,
+        "top1_hit_tie_split": 0.25,
+        "top_pred_ties": 4,
+        "unit": "MPa"
+      },
+      {
+        "adjudication_note": "Unanimous A==B exact digits.",
+        "best_meas_ties": 1,
+        "chance_b_over_k": 0.06666666666666667,
+        "higher_is_better": true,
+        "id": "W4412631569",
+        "k": 15,
+        "p_perm": 0.24527509449811002,
+        "perm_method": "mc_50000",
+        "quantity": "Vickers hardness",
+        "spearman_rho": 0.193029567695211,
+        "status": "included",
+        "top1_hit_first_printed": 0.0,
+        "top1_hit_tie_split": 0.0,
+        "top_pred_ties": 1,
+        "unit": "HV"
+      },
+      {
+        "adjudication_note": "Unanimous A==B exact digits.",
+        "best_meas_ties": 1,
+        "chance_b_over_k": 0.125,
+        "higher_is_better": true,
+        "id": "W4414342114",
+        "k": 8,
+        "p_perm": 0.3095486111111111,
+        "perm_method": "exact",
+        "quantity": "Dq/B",
+        "spearman_rho": 0.21428571428571427,
+        "status": "included",
+        "top1_hit_first_printed": 0.0,
+        "top1_hit_tie_split": 0.0,
+        "top_pred_ties": 1,
+        "unit": "dimensionless"
+      },
+      {
+        "adjudication_note": "Unanimous A==B exact digits.",
+        "best_meas_ties": 1,
+        "chance_b_over_k": 0.125,
+        "higher_is_better": true,
+        "id": "W7127918083",
+        "k": 8,
+        "p_perm": 0.0001984126984126984,
+        "perm_method": "exact",
+        "quantity": "yield strength (σY)",
+        "spearman_rho": 0.9761904761904762,
+        "status": "included",
+        "top1_hit_first_printed": 1.0,
+        "top1_hit_tie_split": 1.0,
+        "top_pred_ties": 1,
+        "unit": "MPa"
+      },
+      {
+        "adjudication_note": "Unanimous A==B exact digits.",
+        "best_meas_ties": 1,
+        "chance_b_over_k": 0.3333333333333333,
+        "higher_is_better": true,
+        "id": "W7140303491",
+        "k": 3,
+        "p_perm": 0.16666666666666666,
+        "perm_method": "exact",
+        "quantity": "tensile strength",
+        "spearman_rho": 1.0,
+        "status": "included",
+        "top1_hit_first_printed": 1.0,
+        "top1_hit_tie_split": 1.0,
+        "top_pred_ties": 1,
+        "unit": "MPa"
+      },
+      {
+        "adjudication_note": "Unanimous A==B exact digits.",
+        "best_meas_ties": 1,
+        "chance_b_over_k": 0.2,
+        "higher_is_better": true,
+        "id": "W7160956818",
+        "k": 5,
+        "p_perm": 0.008333333333333333,
+        "perm_method": "exact",
+        "quantity": "Vickers hardness (0.5 N design load)",
+        "spearman_rho": 1.0,
+        "status": "included",
+        "top1_hit_first_printed": 1.0,
+        "top1_hit_tie_split": 1.0,
+        "top_pred_ties": 1,
+        "unit": "HV"
+      },
+      {
+        "adjudication_note": "Unanimous A==B exact digits.",
+        "best_meas_ties": 1,
+        "chance_b_over_k": 0.2,
+        "higher_is_better": true,
+        "id": "W7167275192",
+        "k": 5,
+        "p_perm": 0.008333333333333333,
+        "perm_method": "exact",
+        "quantity": "Compressive strength",
+        "spearman_rho": 1.0,
+        "status": "included",
+        "top1_hit_first_printed": 1.0,
+        "top1_hit_tie_split": 1.0,
+        "top_pred_ties": 1,
+        "unit": "MPa"
+      },
+      {
+        "adjudication_note": "Both A and B mark testable=true. Unanimous intersection is Stage I pure PI inverse-design Table 1 (a-d, n=4). Stage II composite Table 2 (e, g) is a separate formulation/model and recorded under sensitivity.",
+        "best_meas_ties": 1,
+        "chance_b_over_k": 0.25,
+        "higher_is_better": true,
+        "id": "W7204775304",
+        "k": 4,
+        "p_perm": 0.16666666666666666,
+        "perm_method": "exact",
+        "quantity": "tensile strength (pure PI film, Stage I)",
+        "spearman_rho": 0.8,
+        "status": "included",
+        "top1_hit_first_printed": 0.0,
+        "top1_hit_tie_split": 0.0,
+        "top_pred_ties": 1,
+        "unit": "MPa"
+      },
+      {
+        "adjudication_note": "Unanimous A==B exact digits.",
+        "best_meas_ties": 1,
+        "chance_b_over_k": 0.3333333333333333,
+        "higher_is_better": true,
+        "id": "W7212693866",
+        "k": 3,
+        "p_perm": 0.16666666666666666,
+        "perm_method": "exact",
+        "quantity": "compressive yield strength",
+        "spearman_rho": 1.0,
+        "status": "included",
+        "top1_hit_first_printed": 1.0,
+        "top1_hit_tie_split": 1.0,
+        "top_pred_ties": 1,
+        "unit": "MPa"
+      },
+      {
+        "adjudication_note": "Unanimous A==B exact digits.",
+        "best_meas_ties": 1,
+        "chance_b_over_k": 0.2,
+        "higher_is_better": true,
+        "id": "W7223296422",
+        "k": 5,
+        "p_perm": 0.475,
+        "perm_method": "exact",
+        "quantity": "center-to-center distance (CCD)",
+        "spearman_rho": 0.1,
+        "status": "included",
+        "top1_hit_first_printed": 1.0,
+        "top1_hit_tie_split": 1.0,
+        "top_pred_ties": 1,
+        "unit": "nm"
+      }
+    ],
+    "primary_summary": {
+      "expected_chance_sum": 1.8859649122807018,
+      "median_rho": 0.888095238095238,
+      "n_positive": 10,
+      "n_testable": 10,
+      "sign_test_p_one_sided": 0.0009765625,
+      "top1_hits_first_printed": 6.0,
+      "top1_hits_tie_split": 6.25
+    },
+    "sensitivity_summaries": {
+      "plus_both_w4281_and_w4367": {
+        "expected_chance_sum": 2.719298245614035,
+        "median_rho": 0.8661732373984521,
+        "n_positive": 12,
+        "n_testable": 12,
+        "sign_test_p_one_sided": 0.00024414062500000016,
+        "top1_hits_first_printed": 8.0,
+        "top1_hits_tie_split": 8.25
+      },
+      "plus_w4281_gapfill": {
+        "expected_chance_sum": 2.219298245614035,
+        "median_rho": 0.8,
+        "n_positive": 11,
+        "n_testable": 11,
+        "sign_test_p_one_sided": 0.00048828124999999995,
+        "top1_hits_first_printed": 7.0,
+        "top1_hits_tie_split": 7.25
+      },
+      "plus_w4367_knn_prob_binary": {
+        "expected_chance_sum": 2.3859649122807016,
+        "median_rho": 0.932346474796904,
+        "n_positive": 11,
+        "n_testable": 11,
+        "sign_test_p_one_sided": 0.00048828124999999995,
+        "top1_hits_first_printed": 7.0,
+        "top1_hits_tie_split": 7.25
+      },
+      "w7204_stage_i_and_ii_n6": {
+        "expected_chance_sum": 1.8026315789473684,
+        "median_rho": 0.9595238095238094,
+        "n_positive": 10,
+        "n_testable": 10,
+        "sign_test_p_one_sided": 0.0009765625,
+        "top1_hits_first_printed": 6.0,
+        "top1_hits_tie_split": 6.25
+      }
+    }
+  },
+  "table2": {
+    "P0": {
+      "final_100": {
+        "met": 71,
+        "not_applicable": 0,
+        "not_met": 29,
+        "open": 0,
+        "partly_met": 0
+      },
+      "first_40": {
+        "met": 31,
+        "not_applicable": 0,
+        "not_met": 9,
+        "open": 0,
+        "partly_met": 0
+      },
+      "raw_agreement": {
+        "ac1": 0.8994638069705093,
+        "kappa": 0.851190476190476,
+        "n": 100,
+        "raw": 0.94,
+        "raw_count": 94
+      }
+    },
+    "P1": {
+      "final_100": {
+        "met": 0,
+        "not_applicable": 0,
+        "not_met": 100,
+        "open": 0,
+        "partly_met": 0
+      },
+      "first_40": {
+        "met": 0,
+        "not_applicable": 0,
+        "not_met": 40,
+        "open": 0,
+        "partly_met": 0
+      },
+      "raw_agreement": {
+        "ac1": 0.9791840133222315,
+        "kappa": 0.4923857868020313,
+        "n": 100,
+        "raw": 0.98,
+        "raw_count": 98
+      }
+    },
+    "P3": {
+      "final_100": {
+        "met": 1,
+        "not_applicable": 0,
+        "not_met": 99,
+        "open": 0,
+        "partly_met": 0
+      },
+      "first_40": {
+        "met": 0,
+        "not_applicable": 0,
+        "not_met": 40,
+        "open": 0,
+        "partly_met": 0
+      },
+      "raw_agreement": {
+        "ac1": 1.0,
+        "kappa": 1.0,
+        "n": 100,
+        "raw": 1.0,
+        "raw_count": 100
+      }
+    },
+    "P4": {
+      "final_100": {
+        "met": 73,
+        "not_applicable": 0,
+        "not_met": 15,
+        "open": 0,
+        "partly_met": 12
+      },
+      "first_40": {
+        "met": 26,
+        "not_applicable": 0,
+        "not_met": 8,
+        "open": 0,
+        "partly_met": 6
+      },
+      "raw_agreement": {
+        "ac1": 0.8020496113161638,
+        "kappa": 0.7234226447709593,
+        "n": 100,
+        "raw": 0.84,
+        "raw_count": 84
+      }
+    },
+    "R": {
+      "final_100": {
+        "met": 0,
+        "not_applicable": 0,
+        "not_met": 100,
+        "open": 0,
+        "partly_met": 0
+      },
+      "first_40": {
+        "met": 0,
+        "not_applicable": 0,
+        "not_met": 40,
+        "open": 0,
+        "partly_met": 0
+      },
+      "raw_agreement": {
+        "ac1": 1.0,
+        "kappa": null,
+        "n": 100,
+        "raw": 1.0,
+        "raw_count": 100
+      }
+    },
+    "T1": {
+      "final_100": {
+        "met": 8,
+        "not_applicable": 0,
+        "not_met": 0,
+        "open": 0,
+        "partly_met": 92
+      },
+      "first_40": {
+        "met": 2,
+        "not_applicable": 0,
+        "not_met": 0,
+        "open": 0,
+        "partly_met": 38
+      },
+      "raw_agreement": {
+        "ac1": 0.9570019617854935,
+        "kappa": 0.7144896502498216,
+        "n": 100,
+        "raw": 0.96,
+        "raw_count": 96
+      }
+    },
+    "T2": {
+      "final_100": {
+        "met": 0,
+        "not_applicable": 83,
+        "not_met": 5,
+        "open": 0,
+        "partly_met": 12
+      },
+      "first_40": {
+        "met": 0,
+        "not_applicable": 28,
+        "not_met": 3,
+        "open": 0,
+        "partly_met": 9
+      },
+      "raw_agreement": {
+        "ac1": 0.8334671543700003,
+        "kappa": 0.5612660607959886,
+        "n": 100,
+        "raw": 0.86,
+        "raw_count": 86
+      }
+    },
+    "T3": {
+      "final_100": {
+        "met": 0,
+        "not_applicable": 28,
+        "not_met": 40,
+        "open": 0,
+        "partly_met": 32
+      },
+      "first_40": {
+        "met": 0,
+        "not_applicable": 1,
+        "not_met": 29,
+        "open": 0,
+        "partly_met": 10
+      },
+      "raw_agreement": {
+        "ac1": 0.8219782665133701,
+        "kappa": 0.8160919540229885,
+        "n": 100,
+        "raw": 0.88,
+        "raw_count": 88
+      }
+    },
+    "T4": {
+      "final_100": {
+        "met": 0,
+        "not_applicable": 4,
+        "not_met": 12,
+        "open": 0,
+        "partly_met": 84
+      },
+      "first_40": {
+        "met": 0,
+        "not_applicable": 0,
+        "not_met": 8,
+        "open": 0,
+        "partly_met": 32
+      },
+      "raw_agreement": {
+        "ac1": 0.725823956131833,
+        "kappa": 0.36440677966101687,
+        "n": 100,
+        "raw": 0.76,
+        "raw_count": 76
+      }
+    }
+  },
+  "table3": {
+    "P1": {
+      "2019_2023": {
+        "ci95": [
+          0.0,
+          0.15437251281557457
+        ],
+        "k": 0,
+        "n": 22
+      },
+      "2024_2026": {
+        "ci95": [
+          0.0,
+          0.04619242032804877
+        ],
+        "k": 0,
+        "n": 78
+      }
+    },
+    "P3": {
+      "2019_2023": {
+        "ci95": [
+          0.0011501475265735801,
+          0.2284443976676333
+        ],
+        "k": 1,
+        "n": 22
+      },
+      "2024_2026": {
+        "ci95": [
+          0.0,
+          0.04619242032804877
+        ],
+        "k": 0,
+        "n": 78
+      }
+    },
+    "P4": {
+      "2019_2023": {
+        "ci95": [
+          0.4512755724262296,
+          0.861353478446202
+        ],
+        "k": 15,
+        "n": 22
+      },
+      "2024_2026": {
+        "ci95": [
+          0.6321417565393062,
+          0.8358102803859826
+        ],
+        "k": 58,
+        "n": 78
+      }
+    },
+    "R": {
+      "2019_2023": {
+        "ci95": [
+          0.0,
+          0.15437251281557457
+        ],
+        "k": 0,
+        "n": 22
+      },
+      "2024_2026": {
+        "ci95": [
+          0.0,
+          0.04619242032804877
+        ],
+        "k": 0,
+        "n": 78
+      }
+    },
+    "T1": {
+      "2019_2023": {
+        "ci95": [
+          0.0011501475265735801,
+          0.2284443976676333
+        ],
+        "k": 1,
+        "n": 22
+      },
+      "2024_2026": {
+        "ci95": [
+          0.036846896274588245,
+          0.1762034721668732
+        ],
+        "k": 7,
+        "n": 78
+      }
+    }
+  },
+  "table4_cycles": {
+    "cycle1": {
+      "commitment": {
+        "committed_utc": "2026-12-21T22:49:17.234291+00:00",
+        "files": {
+          "DESIGN.md": {
+            "actual": "655655d726d2934d2a8b4a6332ed6db16747cf1167fd0e1bc9f250b3951ccd45",
+            "expected": "655655d726d2934d2a8b4a6332ed6db16747cf1167fd0e1bc9f250b3951ccd45",
+            "ok": true
+          },
+          "ranked_list.json": {
+            "actual": "25554ed6156b332c51ef692def8a413199ea15d6dc665ee98a3dc3d3c7df7dc1",
+            "expected": "25554ed6156b332c51ef692def8a413199ea15d6dc665ee98a3dc3d3c7df7dc1",
+            "ok": true
+          },
+          "run_wbm_cycle.py": {
+            "actual": "5cbdc81bac02a121745a38fa2c8fa1b3e963ddb37a2384797abf4ba846068463",
+            "expected": "5cbdc81bac02a121745a38fa2c8fa1b3e963ddb37a2384797abf4ba846068463",
+            "ok": true
+          }
+        },
+        "present": true,
+        "receipt_all_ok": true,
+        "recomputed_all_ok": true
+      },
+      "cycle": 1,
+      "exploratory_unsealed_120": {
+        "ef_pred_vs_true_mae_all": 3625.0395731729745,
+        "ef_pred_vs_true_mae_converged": 0.06085645603163764,
+        "ef_pred_vs_true_rho_all": 0.9529342315438573,
+        "ef_pred_vs_true_rho_converged": 0.993782936903575,
+        "ef_true_vs_ehull_rho_all": 0.42698798527675536,
+        "ef_true_vs_ehull_rho_converged": 0.4160162370032759,
+        "n_all": 120,
+        "n_converged": 119,
+        "non_converged_unsealed": [
+          {
+            "arm": "bottom",
+            "e_above_hull_wbm": 0.340206,
+            "e_form_pred": -434997.1666894892,
+            "e_form_wbm": 0.340173,
+            "formula": "Pu2CrFe2",
+            "id": "wbm-5-5146",
+            "rank": 1000
+          }
+        ]
+      },
+      "present": true,
+      "summary": {
+        "F1": {
+          "fired": true,
+          "p_one_sided": 0.5900018015878511
+        },
+        "F2": {
+          "fired": true,
+          "spearman_rho_top50": 0.18338535414165666
+        },
+        "F3": {
+          "bottom_frac": 0.0,
+          "fired": false,
+          "random_frac": 0.26
+        },
+        "T1": {
+          "pass": false,
+          "threshold": 0.4,
+          "value": 0.26
+        },
+        "T2": {
+          "pass": true,
+          "threshold": 0.1,
+          "value": 0.04537956129633864
+        },
+        "bottom20": {
+          "frac": 0.0,
+          "n": 20,
+          "stable": 0
+        },
+        "cycle": 1,
+        "exploratory_120": {
+          "ef_pred_vs_true_mae_120": 3625.0395731729745,
+          "ef_pred_vs_true_rho_120": 0.9529342315438573,
+          "ef_true_vs_ehull_rho_120": 0.42698798527675536
+        },
+        "n_converged_of_1000": 999,
+        "n_errors": 0,
+        "random50": {
+          "frac": 0.26,
+          "n": 50,
+          "stable": 13
+        },
+        "top50": {
+          "frac": 0.26,
+          "n": 50,
+          "stable": 13
+        }
+      }
+    },
+    "cycle2": {
+      "commitment": {
+        "committed_utc": "2026-12-21T23:46:47.212417+00:00",
+        "files": {
+          "DESIGN.md": {
+            "actual": "3529f3a5ea702377c0d3d622a461c4917cfe6a9905d82f0827a750f3a00b4285",
+            "expected": "3529f3a5ea702377c0d3d622a461c4917cfe6a9905d82f0827a750f3a00b4285",
+            "ok": true
+          },
+          "ranked_list.json": {
+            "actual": "0171530b21c12c4fed82f62183c1e849311acc8fbfdb5821eb9caabc786344c0",
+            "expected": "0171530b21c12c4fed82f62183c1e849311acc8fbfdb5821eb9caabc786344c0",
+            "ok": true
+          },
+          "run_wbm_cycle.py": {
+            "actual": "5cbdc81bac02a121745a38fa2c8fa1b3e963ddb37a2384797abf4ba846068463",
+            "expected": "5cbdc81bac02a121745a38fa2c8fa1b3e963ddb37a2384797abf4ba846068463",
+            "ok": true
+          }
+        },
+        "present": true,
+        "receipt_all_ok": true,
+        "recomputed_all_ok": true
+      },
+      "cycle": 2,
+      "present": true,
+      "summary": {
+        "F1": {
+          "fired": false,
+          "p_one_sided": 4.891780377603637e-14
+        },
+        "F2": {
+          "fired": false,
+          "spearman_rho_top50": 0.29411764705882354
+        },
+        "F3": {
+          "bottom_frac": 0.0,
+          "fired": false,
+          "random_frac": 0.08
+        },
+        "T1": {
+          "pass": true,
+          "threshold": 0.4,
+          "value": 0.8
+        },
+        "T2": {
+          "pass": false,
+          "threshold": 0.1,
+          "value": 0.10125978159542463
+        },
+        "bottom20": {
+          "frac": 0.0,
+          "n": 20,
+          "stable": 0
+        },
+        "cycle": 2,
+        "exploratory_120": {
+          "ef_pred_vs_true_mae_120": 0.09070468463089995,
+          "ef_pred_vs_true_rho_120": 0.9742829363150218,
+          "ef_true_vs_ehull_rho_120": 0.4294812139731926
+        },
+        "n_converged_of_1000": 999,
+        "n_errors": 0,
+        "random50": {
+          "frac": 0.08,
+          "n": 50,
+          "stable": 4
+        },
+        "top50": {
+          "frac": 0.8,
+          "n": 50,
+          "stable": 40
+        }
+      }
+    },
+    "cycle3": {
+      "commitment": {
+        "committed_utc": "2026-12-22T00:26:16.979427+00:00",
+        "files": {
+          "DESIGN.md": {
+            "actual": "88ee26f74c13826ad65b183ed7cc871179054c2ed4699e88d47ad20b7a5f41af",
+            "expected": "88ee26f74c13826ad65b183ed7cc871179054c2ed4699e88d47ad20b7a5f41af",
+            "ok": true
+          },
+          "ranked_list.json": {
+            "actual": "f522947f84ef7bd61139cd18efa8bb5ce9b8b230ab9f4ba75ef5ca25b688e197",
+            "expected": "f522947f84ef7bd61139cd18efa8bb5ce9b8b230ab9f4ba75ef5ca25b688e197",
+            "ok": true
+          },
+          "run_ternary_cycle.py": {
+            "actual": "8d9f353796dd3353806e8effda51927e02b9687ccc41307c42456c5f54a6982a",
+            "expected": "8d9f353796dd3353806e8effda51927e02b9687ccc41307c42456c5f54a6982a",
+            "ok": true
+          }
+        },
+        "present": true,
+        "receipt_all_ok": true,
+        "recomputed_all_ok": true
+      },
+      "cycle": 3,
+      "present": true,
+      "summary": {
+        "F1": {
+          "p_max": 0.002789545959935446,
+          "p_min": 0.002789545959935446,
+          "p_resolved_only": 0.002789545959935446,
+          "verdict": "not_fired"
+        },
+        "F2": {
+          "fired": false,
+          "n_resolved_all": 70,
+          "n_resolved_top": 30,
+          "spearman_rho_all": 0.8836147318694777,
+          "spearman_rho_top_exploratory": 0.053615127919911014,
+          "threshold": 0.3
+        },
+        "F3": {
+          "bottom_max_frac": 0.0,
+          "bottom_min_frac": 0.0,
+          "random_max_frac": 0.03333333333333333,
+          "random_min_frac": 0.03333333333333333,
+          "rule": "bottom_stable_frac >= random_stable_frac",
+          "verdict": "not_fired"
+        },
+        "T1": {
+          "resolved_frac": 0.3333333333333333,
+          "threshold": 0.3,
+          "verdict": "pass"
+        },
+        "T2": {
+          "mae_eV": 0.045090349430755274,
+          "n_resolved": 30,
+          "pass": true,
+          "threshold": 0.1
+        },
+        "bottom": {
+          "n": 10,
+          "stable_max": 0,
+          "stable_min": 0,
+          "stable_resolved": 0,
+          "unresolved": 0
+        },
+        "cycle": 3,
+        "random": {
+          "n": 30,
+          "stable_max": 1,
+          "stable_min": 1,
+          "stable_resolved": 1,
+          "unresolved": 0
+        },
+        "top": {
+          "n": 30,
+          "stable_max": 10,
+          "stable_min": 10,
+          "stable_resolved": 10,
+          "unresolved": 0
+        },
+        "within_0p05_eV": {
+          "bottom": "0/10",
+          "random": "2/30",
+          "top": "25/30"
+        }
+      }
+    },
+    "cycle4": {
+      "commitment": {
+        "committed_utc": "2026-12-22T02:39:19.182346+00:00",
+        "files": {
+          "DESIGN.md": {
+            "actual": "4337391b80c0671032601165958fffbc10dc2d5aaea3e85472641033aa95c890",
+            "expected": "4337391b80c0671032601165958fffbc10dc2d5aaea3e85472641033aa95c890",
+            "ok": true
+          },
+          "ranked_list.json": {
+            "actual": "2cbc7ef77fd971c22ed1d82fedf36bd9fcd95d79e26a996de2a5989ce223f751",
+            "expected": "2cbc7ef77fd971c22ed1d82fedf36bd9fcd95d79e26a996de2a5989ce223f751",
+            "ok": true
+          },
+          "run_ternary_cycle.py": {
+            "actual": "8d9f353796dd3353806e8effda51927e02b9687ccc41307c42456c5f54a6982a",
+            "expected": "8d9f353796dd3353806e8effda51927e02b9687ccc41307c42456c5f54a6982a",
+            "ok": true
+          }
+        },
+        "present": true,
+        "receipt_all_ok": true,
+        "recomputed_all_ok": true
+      },
+      "cycle": 4,
+      "present": true,
+      "summary": {
+        "F1": {
+          "p_max": 4.304984823630828e-08,
+          "p_min": 1.7102469582823141e-10,
+          "p_resolved_only": 2.7589640858600524e-09,
+          "verdict": "not_fired"
+        },
+        "F2": {
+          "fired": false,
+          "n_resolved_all": 185,
+          "n_resolved_top": 76,
+          "spearman_rho_all": 0.8882320609529586,
+          "spearman_rho_top_exploratory": 0.05167464114832536,
+          "threshold": 0.3
+        },
+        "F3": {
+          "p_best": 2.6645352591003757e-15,
+          "p_resolved": 2.886579864025407e-15,
+          "p_worst": 1.2656542480726785e-14,
+          "rule": "mann_whitney_u_bottom_gt_random",
+          "u_stat": 2336.0,
+          "verdict": "not_fired"
+        },
+        "T1": {
+          "resolved_frac": 0.375,
+          "threshold": 0.3,
+          "verdict": "pass"
+        },
+        "T2": {
+          "mae_eV": 0.05273219632587141,
+          "n_resolved": 76,
+          "pass": true,
+          "threshold": 0.1
+        },
+        "bottom": {
+          "n": 30,
+          "stable_max": 0,
+          "stable_min": 0,
+          "stable_resolved": 0,
+          "unresolved": 0
+        },
+        "cycle": 4,
+        "random": {
+          "n": 80,
+          "stable_max": 3,
+          "stable_min": 2,
+          "stable_resolved": 2,
+          "unresolved": 1
+        },
+        "top": {
+          "n": 80,
+          "stable_max": 34,
+          "stable_min": 30,
+          "stable_resolved": 30,
+          "unresolved": 4
+        },
+        "within_0p05_eV": {
+          "bottom": "0/30",
+          "random": "7/79",
+          "top": "55/76"
+        }
+      }
+    }
+  },
+  "table5_and_6": {
+    "mancilla_placement_test": {
+      "bottom_half_successes": 1,
+      "concordance": 0.5641025641025641,
+      "m": 3,
+      "n": 16,
+      "obs_concordant_pairs": 22,
+      "obs_rank_sum": 23,
+      "p_exact": 0.4,
+      "placements_le_obs": 224,
+      "success_ranks": [
+        1,
+        7,
+        15
+      ],
+      "top_half_successes": 2,
+      "total_pairs": 39,
+      "total_placements": 560
+    },
+    "table5": {
+      "Bai et al. (2019)": {
+        "main": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "partly_met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "not_applicable",
+          "T3": "partly_met",
+          "T4": "partly_met"
+        },
+        "strict": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "partly_met",
+          "R": null,
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "partly_met",
+          "T4": "partly_met"
+        }
+      },
+      "Li et al. (2026)": {
+        "main": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "not_met",
+          "T4": "partly_met"
+        },
+        "strict": {
+          "P0": "met",
+          "P1": "open",
+          "P3": "not_met",
+          "P4": "met",
+          "R": null,
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "not_met",
+          "T4": "not_met"
+        }
+      },
+      "Mancilla et al. (2026)": {
+        "main": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "not_met",
+          "T4": "not_met"
+        },
+        "strict": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "met",
+          "R": null,
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "not_met",
+          "T4": "not_met"
+        }
+      },
+      "Vepa (2026)": {
+        "main": {
+          "P0": "not_applicable",
+          "P1": "not_applicable",
+          "P3": "met",
+          "P4": "met",
+          "R": "partly_met",
+          "T1": "met",
+          "T2": "not_applicable",
+          "T3": "not_applicable",
+          "T4": "met"
+        },
+        "strict": {
+          "P0": "not_applicable",
+          "P1": "not_applicable",
+          "P3": "met",
+          "P4": "partly_met",
+          "R": null,
+          "T1": "met",
+          "T2": "not_applicable",
+          "T3": "not_applicable",
+          "T4": "met"
+        }
+      },
+      "Yuan et al. (2024)": {
+        "main": {
+          "P0": "met",
+          "P1": "open",
+          "P3": "open",
+          "P4": "open",
+          "R": "open",
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "partly_met",
+          "T4": "partly_met"
+        },
+        "strict": {
+          "P0": "met",
+          "P1": "open",
+          "P3": "open",
+          "P4": "open",
+          "R": null,
+          "T1": "partly_met",
+          "T2": "open",
+          "T3": "open",
+          "T4": "open"
+        }
+      }
+    },
+    "table6_diffs": [
+      {
+        "element": "P4",
+        "main": "met",
+        "record": "Vepa (2026)",
+        "variant": "partly_met"
+      },
+      {
+        "element": "T2",
+        "main": "partly_met",
+        "record": "Yuan et al. (2024)",
+        "variant": "open"
+      },
+      {
+        "element": "T3",
+        "main": "partly_met",
+        "record": "Yuan et al. (2024)",
+        "variant": "open"
+      },
+      {
+        "element": "T4",
+        "main": "partly_met",
+        "record": "Yuan et al. (2024)",
+        "variant": "open"
+      },
+      {
+        "element": "T2",
+        "main": "not_applicable",
+        "record": "Bai et al. (2019)",
+        "variant": "partly_met"
+      },
+      {
+        "element": "P1",
+        "main": "not_met",
+        "record": "Li et al. (2026)",
+        "variant": "open"
+      },
+      {
+        "element": "T4",
+        "main": "partly_met",
+        "record": "Li et al. (2026)",
+        "variant": "not_met"
+      }
+    ]
+  },
+  "table7": {
+    "a_eq_author_total": 40,
+    "a_eq_b_total": 45,
+    "b_eq_author_total": 40,
+    "records": [
+      {
+        "a_eq_author": 9,
+        "a_eq_b": 9,
+        "author": {
+          "P0": "not_applicable",
+          "P1": "not_applicable",
+          "P3": "met",
+          "P4": "met",
+          "R": "partly_met",
+          "T1": "met",
+          "T2": "not_applicable",
+          "T3": "not_applicable",
+          "T4": "met"
+        },
+        "b_eq_author": 9,
+        "extractor_a": {
+          "P0": "not_applicable",
+          "P1": "not_applicable",
+          "P3": "met",
+          "P4": "met",
+          "R": "partly_met",
+          "T1": "met",
+          "T2": "not_applicable",
+          "T3": "not_applicable",
+          "T4": "met"
+        },
+        "extractor_b": {
+          "P0": "not_applicable",
+          "P1": "not_applicable",
+          "P3": "met",
+          "P4": "met",
+          "R": "partly_met",
+          "T1": "met",
+          "T2": "not_applicable",
+          "T3": "not_applicable",
+          "T4": "met"
+        },
+        "id": "vepa2026",
+        "name": "Vepa (2026)"
+      },
+      {
+        "a_eq_author": 6,
+        "a_eq_b": 9,
+        "author": {
+          "P0": "met",
+          "P1": "open",
+          "P3": "open",
+          "P4": "open",
+          "R": "open",
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "partly_met",
+          "T4": "partly_met"
+        },
+        "b_eq_author": 6,
+        "extractor_a": {
+          "P0": "met",
+          "P1": "open",
+          "P3": "open",
+          "P4": "open",
+          "R": "open",
+          "T1": "partly_met",
+          "T2": "open",
+          "T3": "open",
+          "T4": "open"
+        },
+        "extractor_b": {
+          "P0": "met",
+          "P1": "open",
+          "P3": "open",
+          "P4": "open",
+          "R": "open",
+          "T1": "partly_met",
+          "T2": "open",
+          "T3": "open",
+          "T4": "open"
+        },
+        "id": "yuan2024",
+        "name": "Yuan et al. (2024)"
+      },
+      {
+        "a_eq_author": 9,
+        "a_eq_b": 9,
+        "author": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "partly_met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "not_applicable",
+          "T3": "partly_met",
+          "T4": "partly_met"
+        },
+        "b_eq_author": 9,
+        "extractor_a": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "partly_met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "not_applicable",
+          "T3": "partly_met",
+          "T4": "partly_met"
+        },
+        "extractor_b": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "partly_met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "not_applicable",
+          "T3": "partly_met",
+          "T4": "partly_met"
+        },
+        "id": "bai2019",
+        "name": "Bai et al. (2019)"
+      },
+      {
+        "a_eq_author": 8,
+        "a_eq_b": 9,
+        "author": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "not_met",
+          "T4": "partly_met"
+        },
+        "b_eq_author": 8,
+        "extractor_a": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "not_met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "not_met",
+          "T4": "partly_met"
+        },
+        "extractor_b": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "not_met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "not_met",
+          "T4": "partly_met"
+        },
+        "id": "li2026",
+        "name": "Li et al. (2026)"
+      },
+      {
+        "a_eq_author": 8,
+        "a_eq_b": 9,
+        "author": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "not_met",
+          "T4": "not_met"
+        },
+        "b_eq_author": 8,
+        "extractor_a": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "not_met",
+          "T4": "partly_met"
+        },
+        "extractor_b": {
+          "P0": "met",
+          "P1": "not_met",
+          "P3": "not_met",
+          "P4": "met",
+          "R": "not_met",
+          "T1": "partly_met",
+          "T2": "partly_met",
+          "T3": "not_met",
+          "T4": "partly_met"
+        },
+        "id": "mancilla2026",
+        "name": "Mancilla et al. (2026)"
+      }
+    ],
+    "total_marks": 45
+  },
+  "table8": {
+    "by_element": {
+      "P0": {
+        "main_all_routes": {
+          "met": 71,
+          "not_applicable": 0,
+          "not_met": 29,
+          "open": 0,
+          "partly_met": 0
+        },
+        "orig3_only": {
+          "met": 71,
+          "not_applicable": 0,
+          "not_met": 29,
+          "open": 0,
+          "partly_met": 0
+        }
+      },
+      "P1": {
+        "main_all_routes": {
+          "met": 0,
+          "not_applicable": 0,
+          "not_met": 100,
+          "open": 0,
+          "partly_met": 0
+        },
+        "orig3_only": {
+          "met": 0,
+          "not_applicable": 0,
+          "not_met": 100,
+          "open": 0,
+          "partly_met": 0
+        }
+      },
+      "P3": {
+        "main_all_routes": {
+          "met": 1,
+          "not_applicable": 0,
+          "not_met": 99,
+          "open": 0,
+          "partly_met": 0
+        },
+        "orig3_only": {
+          "met": 1,
+          "not_applicable": 0,
+          "not_met": 99,
+          "open": 0,
+          "partly_met": 0
+        }
+      },
+      "P4": {
+        "main_all_routes": {
+          "met": 73,
+          "not_applicable": 0,
+          "not_met": 15,
+          "open": 0,
+          "partly_met": 12
+        },
+        "orig3_only": {
+          "met": 73,
+          "not_applicable": 0,
+          "not_met": 15,
+          "open": 0,
+          "partly_met": 12
+        }
+      },
+      "R": {
+        "main_all_routes": {
+          "met": 0,
+          "not_applicable": 0,
+          "not_met": 100,
+          "open": 0,
+          "partly_met": 0
+        },
+        "orig3_only": {
+          "met": 0,
+          "not_applicable": 0,
+          "not_met": 100,
+          "open": 0,
+          "partly_met": 0
+        }
+      },
+      "T1": {
+        "main_all_routes": {
+          "met": 8,
+          "not_applicable": 0,
+          "not_met": 0,
+          "open": 0,
+          "partly_met": 92
+        },
+        "orig3_only": {
+          "met": 8,
+          "not_applicable": 0,
+          "not_met": 0,
+          "open": 0,
+          "partly_met": 92
+        }
+      },
+      "T2": {
+        "main_all_routes": {
+          "met": 0,
+          "not_applicable": 83,
+          "not_met": 5,
+          "open": 0,
+          "partly_met": 12
+        },
+        "orig3_only": {
+          "met": 0,
+          "not_applicable": 83,
+          "not_met": 5,
+          "open": 0,
+          "partly_met": 12
+        }
+      },
+      "T3": {
+        "main_all_routes": {
+          "met": 0,
+          "not_applicable": 28,
+          "not_met": 40,
+          "open": 0,
+          "partly_met": 32
+        },
+        "orig3_only": {
+          "met": 0,
+          "not_applicable": 28,
+          "not_met": 40,
+          "open": 0,
+          "partly_met": 32
+        }
+      },
+      "T4": {
+        "main_all_routes": {
+          "met": 0,
+          "not_applicable": 4,
+          "not_met": 12,
+          "open": 0,
+          "partly_met": 84
+        },
+        "orig3_only": {
+          "met": 0,
+          "not_applicable": 4,
+          "not_met": 12,
+          "open": 0,
+          "partly_met": 84
+        }
+      }
+    },
+    "n_added_route_in_main": 1,
+    "n_shared": 99,
+    "per_route_met": {
+      "arxiv_pdf": {
+        "met": {
+          "P0": 20,
+          "P1": 0,
+          "P3": 0,
+          "P4": 20,
+          "R": 0,
+          "T1": 1,
+          "T2": 0,
+          "T3": 0,
+          "T4": 0
+        },
+        "n": 25
+      },
+      "epmc_xml": {
+        "met": {
+          "P0": 39,
+          "P1": 0,
+          "P3": 1,
+          "P4": 43,
+          "R": 0,
+          "T1": 5,
+          "T2": 0,
+          "T3": 0,
+          "T4": 0
+        },
+        "n": 57
+      },
+      "openalex_pdf": {
+        "met": {
+          "P0": 11,
+          "P1": 0,
+          "P3": 0,
+          "P4": 10,
+          "R": 0,
+          "T1": 2,
+          "T2": 0,
+          "T3": 0,
+          "T4": 0
+        },
+        "n": 17
+      },
+      "unpaywall_pdf": {
+        "met": {
+          "P0": 1,
+          "P1": 0,
+          "P3": 0,
+          "P4": 0,
+          "R": 0,
+          "T1": 0,
+          "T2": 0,
+          "T3": 0,
+          "T4": 0
+        },
+        "n": 1
+      }
+    },
+    "replaced_id": "W4387025417",
+    "replacement_id": "W4407258550",
+    "route_counts_main": {
+      "arxiv_pdf": 25,
+      "epmc_xml": 57,
+      "openalex_pdf": 17,
+      "unpaywall_pdf": 1
+    }
+  },
+  "table9": [
+    {
+      "domain": "Pb-free hybrid perovskite bandgap design",
+      "id": "W4281631239",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 1,
+      "shuffle_rank": 0,
+      "year": 2022
+    },
+    {
+      "domain": "HEA binders for WC-based cemented carbides",
+      "id": "W4411072244",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 2,
+      "shuffle_rank": 5,
+      "year": 2025
+    },
+    {
+      "domain": "Zr-based bulk metallic glass alloy design",
+      "id": "W7127918083",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 3,
+      "shuffle_rank": 33,
+      "year": 2026
+    },
+    {
+      "domain": "multi-metal nitride hard coatings",
+      "id": "W4412631569",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 4,
+      "shuffle_rank": 36,
+      "year": 2025
+    },
+    {
+      "domain": "eutectic high entropy alloy design",
+      "id": "W4403135447",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 5,
+      "shuffle_rank": 41,
+      "year": 2024
+    },
+    {
+      "domain": "analytical chemistry membrane permeability QSPR",
+      "id": "W7127395830",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "met",
+        "T2": "not_met",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 6,
+      "shuffle_rank": 48,
+      "year": 2026
+    },
+    {
+      "domain": "MOF negative thermal expansion design",
+      "id": "W7170075196",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 7,
+      "shuffle_rank": 78,
+      "year": 2026
+    },
+    {
+      "domain": "organic energy transfer photocatalysts",
+      "id": "W7128095061",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_met",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 8,
+      "shuffle_rank": 82,
+      "year": 2026
+    },
+    {
+      "domain": "compositionally complex refractory alloys",
+      "id": "W4396913352",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 9,
+      "shuffle_rank": 89,
+      "year": 2024
+    },
+    {
+      "domain": "AIEgen luminogens for biomedical fluorescence imaging",
+      "id": "W4360941985",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 10,
+      "shuffle_rank": 106,
+      "year": 2023
+    },
+    {
+      "domain": "high-entropy relaxor energy-storage ceramics",
+      "id": "W4407064821",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 11,
+      "shuffle_rank": 137,
+      "year": 2025
+    },
+    {
+      "domain": "multifunctional polymer nanocomposites",
+      "id": "W4415445396",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 12,
+      "shuffle_rank": 138,
+      "year": 2025
+    },
+    {
+      "domain": "photodegradable hydrogels",
+      "id": "W4379768025",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 13,
+      "shuffle_rank": 147,
+      "year": 2023
+    },
+    {
+      "domain": "Polymer-based nanocomposite dielectric breakdown strength",
+      "id": "W2941054058",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 14,
+      "shuffle_rank": 152,
+      "year": 2019
+    },
+    {
+      "domain": "Ternary aluminum alloy quasicrystals",
+      "id": "W4387025417",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": false,
+      "route": "unpaywall_pdf",
+      "sample_index": 15,
+      "shuffle_rank": 157,
+      "year": 2023
+    },
+    {
+      "domain": "3D printing photopolymers",
+      "id": "W7167230300",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 16,
+      "shuffle_rank": 163,
+      "year": 2026
+    },
+    {
+      "domain": "Rb3BiI6 perovskite-inspired thin-film synthesis",
+      "id": "W7203691679",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 17,
+      "shuffle_rank": 173,
+      "year": 2026
+    },
+    {
+      "domain": "plant protein surfactants for O/W emulsions",
+      "id": "W7130518154",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 18,
+      "shuffle_rank": 187,
+      "year": 2026
+    },
+    {
+      "domain": "heterogeneous catalysis direct N2O decomposition",
+      "id": "W4413874996",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 19,
+      "shuffle_rank": 217,
+      "year": 2026
+    },
+    {
+      "domain": "ionic thermoelectric materials",
+      "id": "W4404659609",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 20,
+      "shuffle_rank": 232,
+      "year": 2024
+    },
+    {
+      "domain": "organoborazine organic light emitters",
+      "id": "W4409760620",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 21,
+      "shuffle_rank": 241,
+      "year": 2025
+    },
+    {
+      "domain": "PET-replacement copolymer design",
+      "id": "W7140139543",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 22,
+      "shuffle_rank": 243,
+      "year": 2026
+    },
+    {
+      "domain": "solvent screening for nylon 6 recycling",
+      "id": "W4417302532",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 23,
+      "shuffle_rank": 244,
+      "year": 2025
+    },
+    {
+      "domain": "asymmetric secondary amine organocatalysis",
+      "id": "W4412943124",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 24,
+      "shuffle_rank": 250,
+      "year": 2026
+    },
+    {
+      "domain": "narrow bandgap oxide photocatalysts for water splitting",
+      "id": "W3197435957",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 25,
+      "shuffle_rank": 268,
+      "year": 2021
+    },
+    {
+      "domain": "infrared functional selenoborate halide crystals",
+      "id": "W4409832131",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 26,
+      "shuffle_rank": 308,
+      "year": 2025
+    },
+    {
+      "domain": "perovskite solid solutions automated synthesis",
+      "id": "W4401245451",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 27,
+      "shuffle_rank": 332,
+      "year": 2024
+    },
+    {
+      "domain": "laser-cladded FeCo-based EMI shielding alloys",
+      "id": "W7211986618",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 28,
+      "shuffle_rank": 334,
+      "year": 2026
+    },
+    {
+      "domain": "Dielectric materials (band gap and permittivity)",
+      "id": "W4403245491",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 29,
+      "shuffle_rank": 347,
+      "year": 2024
+    },
+    {
+      "domain": "polyimide polymers for flexible displays",
+      "id": "W4415699849",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 30,
+      "shuffle_rank": 362,
+      "year": 2025
+    },
+    {
+      "domain": "FCC high entropy alloys",
+      "id": "W4412442194",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 31,
+      "shuffle_rank": 382,
+      "year": 2025
+    },
+    {
+      "domain": "Polyurethane foams for EV battery protection",
+      "id": "W4413087717",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 32,
+      "shuffle_rank": 385,
+      "year": 2025
+    },
+    {
+      "domain": "stochastic spinodal mechanical metamaterials",
+      "id": "W4409649139",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 33,
+      "shuffle_rank": 399,
+      "year": 2025
+    },
+    {
+      "domain": "mycelium-graphene multifunctional polymer nanocomposites",
+      "id": "W7140303491",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 34,
+      "shuffle_rank": 405,
+      "year": 2026
+    },
+    {
+      "domain": "biobased polymer discovery (PET analogues)",
+      "id": "W4387771514",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 35,
+      "shuffle_rank": 423,
+      "year": 2023
+    },
+    {
+      "domain": "ionic liquids for CO2 capture",
+      "id": "W7168166430",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 36,
+      "shuffle_rank": 473,
+      "year": 2026
+    },
+    {
+      "domain": "solid-state lithium-ion electrolyte discovery",
+      "id": "W3200430486",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 37,
+      "shuffle_rank": 480,
+      "year": 2021
+    },
+    {
+      "domain": "extreme ultraviolet detector materials",
+      "id": "W4412073179",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_met",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 38,
+      "shuffle_rank": 491,
+      "year": 2025
+    },
+    {
+      "domain": "multicomponent AIGS quantum dot synthesis",
+      "id": "W7167468437",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 39,
+      "shuffle_rank": 529,
+      "year": 2026
+    },
+    {
+      "domain": "Energetic and organic cocrystal materials",
+      "id": "W3205964505",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 40,
+      "shuffle_rank": 553,
+      "year": 2021
+    },
+    {
+      "domain": "Materials discovery (HEA, medium-Mn steel, TPMS)",
+      "id": "W7168026068",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 41,
+      "shuffle_rank": 562,
+      "year": 2026
+    },
+    {
+      "domain": "electrochemical C-H oxidation reaction optimization",
+      "id": "W4404959167",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 42,
+      "shuffle_rank": 578,
+      "year": 2024
+    },
+    {
+      "domain": "solid-state synthesis of inorganic materials",
+      "id": "W4389132715",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_met",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 43,
+      "shuffle_rank": 581,
+      "year": 2023
+    },
+    {
+      "domain": "Thermoset acrylate photopolymers for additive manufacturing",
+      "id": "W7221132440",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 44,
+      "shuffle_rank": 586,
+      "year": 2026
+    },
+    {
+      "domain": "supramolecular polymer blends",
+      "id": "W4416347440",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 45,
+      "shuffle_rank": 598,
+      "year": 2026
+    },
+    {
+      "domain": "Halide double perovskite nanoplatelet synthesis",
+      "id": "W7160144676",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 46,
+      "shuffle_rank": 601,
+      "year": 2026
+    },
+    {
+      "domain": "multilayer epsilon-near-zero broadband optical absorbers",
+      "id": "W7214542267",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 47,
+      "shuffle_rank": 605,
+      "year": 2026
+    },
+    {
+      "domain": "high-entropy alloy mechanical-property screening",
+      "id": "W7212693866",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 48,
+      "shuffle_rank": 614,
+      "year": 2026
+    },
+    {
+      "domain": "Cr3+-substituted near-infrared inorganic phosphors",
+      "id": "W4414342114",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 49,
+      "shuffle_rank": 616,
+      "year": 2025
+    },
+    {
+      "domain": "ternary La-Co-Pb compounds",
+      "id": "W4312203472",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 50,
+      "shuffle_rank": 617,
+      "year": 2022
+    },
+    {
+      "domain": "3D-printable calcium sulphoaluminate cement composites",
+      "id": "W7167275192",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "not_applicable"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 51,
+      "shuffle_rank": 644,
+      "year": 2026
+    },
+    {
+      "domain": "colloidal nanocrystal inverse synthesis design",
+      "id": "W7163912297",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 52,
+      "shuffle_rank": 661,
+      "year": 2026
+    },
+    {
+      "domain": "zwitterionic fused-ring energetic materials",
+      "id": "W7164843593",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 53,
+      "shuffle_rank": 681,
+      "year": 2026
+    },
+    {
+      "domain": "ternary inorganic compound discovery",
+      "id": "W4407856963",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 54,
+      "shuffle_rank": 683,
+      "year": 2025
+    },
+    {
+      "domain": "BaTiO3-based dielectric ceramics for energy storage",
+      "id": "W2971440179",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 55,
+      "shuffle_rank": 690,
+      "year": 2019
+    },
+    {
+      "domain": "Y-type hexaferrite magnetoelectric multiferroics",
+      "id": "W4400519175",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 56,
+      "shuffle_rank": 699,
+      "year": 2024
+    },
+    {
+      "domain": "Cr-Fe-Mn-Ni multi-principal element alloys",
+      "id": "W4389101205",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 57,
+      "shuffle_rank": 701,
+      "year": 2023
+    },
+    {
+      "domain": "superconducting sigma-phase ternary alloys",
+      "id": "W4405562692",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 58,
+      "shuffle_rank": 708,
+      "year": 2024
+    },
+    {
+      "domain": "acrylate photopolymers for additive manufacturing",
+      "id": "W4393223371",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "not_applicable"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 59,
+      "shuffle_rank": 711,
+      "year": 2024
+    },
+    {
+      "domain": "high-temperature BSPT-based piezoelectric ceramics",
+      "id": "W7132823509",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 60,
+      "shuffle_rank": 721,
+      "year": 2026
+    },
+    {
+      "domain": "High-entropy chalcogenide thermoelectrics",
+      "id": "W4414997758",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 61,
+      "shuffle_rank": 742,
+      "year": 2025
+    },
+    {
+      "domain": "block copolymer directed self-assembly lithography",
+      "id": "W7223296422",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 62,
+      "shuffle_rank": 757,
+      "year": 2026
+    },
+    {
+      "domain": "flat-band bipolar anomalous Nernst thermoelectric materials",
+      "id": "W7235696608",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 63,
+      "shuffle_rank": 765,
+      "year": 2026
+    },
+    {
+      "domain": "high-strength high-conductivity copper alloys",
+      "id": "W7166091879",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 64,
+      "shuffle_rank": 770,
+      "year": 2026
+    },
+    {
+      "domain": "white circularly polarized luminescence polymer films",
+      "id": "W7213744749",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 65,
+      "shuffle_rank": 771,
+      "year": 2026
+    },
+    {
+      "domain": "high-entropy rare earth aluminate TBC ceramics",
+      "id": "W7171396611",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 66,
+      "shuffle_rank": 773,
+      "year": 2026
+    },
+    {
+      "domain": "Molecularly imprinted polymer nanoparticles for diagnostics",
+      "id": "W7225747851",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 67,
+      "shuffle_rank": 783,
+      "year": 2026
+    },
+    {
+      "domain": "CCTO core-shell dielectric ceramics",
+      "id": "W7240047635",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 68,
+      "shuffle_rank": 785,
+      "year": 2026
+    },
+    {
+      "domain": "organic synthesis amidation process optimization",
+      "id": "W7203687622",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "not_applicable"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 69,
+      "shuffle_rank": 786,
+      "year": 2026
+    },
+    {
+      "domain": "Ga2O3-Cu2O heterojunction ultrasonic spray pyrolysis",
+      "id": "W4408772149",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 70,
+      "shuffle_rank": 794,
+      "year": 2025
+    },
+    {
+      "domain": "hard bulk multicomponent metallic glasses",
+      "id": "W7160956818",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 71,
+      "shuffle_rank": 801,
+      "year": 2026
+    },
+    {
+      "domain": "antimicrobial ZnO nanoparticle synthesis",
+      "id": "W3184630870",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 72,
+      "shuffle_rank": 811,
+      "year": 2021
+    },
+    {
+      "domain": "Solid-state battery electrolytes",
+      "id": "W4400451665",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 73,
+      "shuffle_rank": 829,
+      "year": 2024
+    },
+    {
+      "domain": "ionic liquids for CO2 absorption",
+      "id": "W4321765359",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 74,
+      "shuffle_rank": 857,
+      "year": 2023
+    },
+    {
+      "domain": "bimetallic nanoclusters and 2D materials",
+      "id": "W4414153552",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 75,
+      "shuffle_rank": 862,
+      "year": 2025
+    },
+    {
+      "domain": "high-entropy metal diboride ceramics",
+      "id": "W4367550728",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 76,
+      "shuffle_rank": 879,
+      "year": 2023
+    },
+    {
+      "domain": "deep eutectic solvents for lignocellulose fractionation",
+      "id": "W7225308560",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 77,
+      "shuffle_rank": 883,
+      "year": 2026
+    },
+    {
+      "domain": "perovskite solar cell molecular modulators",
+      "id": "W4415936044",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 78,
+      "shuffle_rank": 892,
+      "year": 2025
+    },
+    {
+      "domain": "3D shell mechanical metamaterials",
+      "id": "W4417438247",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 79,
+      "shuffle_rank": 899,
+      "year": 2026
+    },
+    {
+      "domain": "chemically recyclable food packaging polymers",
+      "id": "W7137995981",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "not_applicable"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 80,
+      "shuffle_rank": 909,
+      "year": 2026
+    },
+    {
+      "domain": "carbon-filled polyimide composites",
+      "id": "W7204775304",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 81,
+      "shuffle_rank": 980,
+      "year": 2026
+    },
+    {
+      "domain": "ML-guided Ag3Pz3 co-crystal discovery for SCXRD",
+      "id": "W7160068437",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 82,
+      "shuffle_rank": 991,
+      "year": 2026
+    },
+    {
+      "domain": "spinel oxide Li-S polysulfide conversion catalysts",
+      "id": "W7236164813",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 83,
+      "shuffle_rank": 1010,
+      "year": 2026
+    },
+    {
+      "domain": "epoxy adhesive formulation",
+      "id": "W2977362469",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 84,
+      "shuffle_rank": 1012,
+      "year": 2019
+    },
+    {
+      "domain": "high-entropy alloy catalysts for alkaline HER",
+      "id": "W4417081400",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 85,
+      "shuffle_rank": 1022,
+      "year": 2025
+    },
+    {
+      "domain": "Perovskite solar cell process optimization",
+      "id": "W3203436218",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 86,
+      "shuffle_rank": 1029,
+      "year": 2022
+    },
+    {
+      "domain": "BaTiO3-based electrocaloric ferroelectric ceramics",
+      "id": "W7208782443",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "not_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 87,
+      "shuffle_rank": 1040,
+      "year": 2026
+    },
+    {
+      "domain": "High-entropy alloy hydrides for hydrogen storage",
+      "id": "W4399436227",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 88,
+      "shuffle_rank": 1042,
+      "year": 2024
+    },
+    {
+      "domain": "printable mesoscopic perovskite solar cells",
+      "id": "W7165538165",
+      "marks": {
+        "P0": "not_met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 89,
+      "shuffle_rank": 1045,
+      "year": 2026
+    },
+    {
+      "domain": "anode-free lithium metal battery electrolyte solvents",
+      "id": "W4414512361",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 90,
+      "shuffle_rank": 1067,
+      "year": 2025
+    },
+    {
+      "domain": "19F SABRE hyperpolarization fluoropyridine substrates",
+      "id": "W7204448289",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 91,
+      "shuffle_rank": 1070,
+      "year": 2026
+    },
+    {
+      "domain": "octahedral optoelectronic semiconductors",
+      "id": "W7167371170",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 92,
+      "shuffle_rank": 1091,
+      "year": 2026
+    },
+    {
+      "domain": "lithium metal battery electrolytes",
+      "id": "W7141098054",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 93,
+      "shuffle_rank": 1109,
+      "year": 2026
+    },
+    {
+      "domain": "multi-functional polyimides thermomechanical properties",
+      "id": "W4365452029",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "openalex_pdf",
+      "sample_index": 94,
+      "shuffle_rank": 1111,
+      "year": 2023
+    },
+    {
+      "domain": "ESIPT chromophores and fluorescent emitters",
+      "id": "W7128423963",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 95,
+      "shuffle_rank": 1117,
+      "year": 2026
+    },
+    {
+      "domain": "dual-atom catalysts on nitrogen-doped graphene",
+      "id": "W4416054406",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_met",
+        "T3": "not_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 96,
+      "shuffle_rank": 1134,
+      "year": 2026
+    },
+    {
+      "domain": "organic photovoltaic donor materials",
+      "id": "W2988203096",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "met",
+        "T2": "not_applicable",
+        "T3": "not_met",
+        "T4": "not_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 97,
+      "shuffle_rank": 1178,
+      "year": 2019
+    },
+    {
+      "domain": "electrochemical organic reaction discovery",
+      "id": "W4310602585",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 98,
+      "shuffle_rank": 1191,
+      "year": 2022
+    },
+    {
+      "domain": "dielectric polymer design",
+      "id": "W4415967446",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "arxiv_pdf",
+      "sample_index": 99,
+      "shuffle_rank": 1212,
+      "year": 2026
+    },
+    {
+      "domain": "amorphous fluorinated polymer electrets",
+      "id": "W4384405860",
+      "marks": {
+        "P0": "met",
+        "P1": "not_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met"
+      },
+      "orig3": true,
+      "route": "epmc_xml",
+      "sample_index": 100,
+      "shuffle_rank": 1217,
+      "year": 2023
+    }
+  ],
+  "year_bins": {
+    "2019_2023": 22,
+    "2024_2026": 78,
+    "by_year": {
+      "2019": 4,
+      "2021": 4,
+      "2022": 4,
+      "2023": 10,
+      "2024": 11,
+      "2025": 20,
+      "2026": 47
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "mancilla_placement_test": {
+    "n": 16,
+    "m": 3,
+    "success_ranks": [
+      1,
+      7,
+      15
+    ],
+    "obs_rank_sum": 23,
+    "concordance": 0.5641025641025641,
+    "obs_concordant_pairs": 22,
+    "total_pairs": 39,
+    "top_half_successes": 2,
+    "bottom_half_successes": 1,
+    "total_placements": 560,
+    "placements_le_obs": 224,
+    "p_exact": 0.4
+  },
+  "table5": {
+    "Vepa (2026)": {
+      "main": {
+        "P0": "not_applicable",
+        "P1": "not_applicable",
+        "T1": "met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "met",
+        "P3": "met",
+        "P4": "met",
+        "R": "partly_met"
+      },
+      "strict": {
+        "P0": "not_applicable",
+        "P1": "not_applicable",
+        "T1": "met",
+        "T2": "not_applicable",
+        "T3": "not_applicable",
+        "T4": "met",
+        "P3": "met",
+        "P4": "partly_met",
+        "R": null
+      }
+    },
+    "Yuan et al. (2024)": {
+      "main": {
+        "P0": "met",
+        "P1": "open",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "partly_met",
+        "T4": "partly_met",
+        "P3": "open",
+        "P4": "open",
+        "R": "open"
+      },
+      "strict": {
+        "P0": "met",
+        "P1": "open",
+        "T1": "partly_met",
+        "T2": "open",
+        "T3": "open",
+        "T4": "open",
+        "P3": "open",
+        "P4": "open",
+        "R": null
+      }
+    },
+    "Bai et al. (2019)": {
+      "main": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "not_applicable",
+        "T3": "partly_met",
+        "T4": "partly_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": "not_met"
+      },
+      "strict": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "partly_met",
+        "T4": "partly_met",
+        "P3": "not_met",
+        "P4": "partly_met",
+        "R": null
+      }
+    },
+    "Li et al. (2026)": {
+      "main": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "partly_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met"
+      },
+      "strict": {
+        "P0": "met",
+        "P1": "open",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": null
+      }
+    },
+    "Mancilla et al. (2026)": {
+      "main": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": "not_met"
+      },
+      "strict": {
+        "P0": "met",
+        "P1": "not_met",
+        "T1": "partly_met",
+        "T2": "partly_met",
+        "T3": "not_met",
+        "T4": "not_met",
+        "P3": "not_met",
+        "P4": "met",
+        "R": null
+      }
+    }
+  },
+  "table6_diffs": [
+    {
+      "record": "Vepa (2026)",
+      "element": "P4",
+      "main": "met",
+      "variant": "partly_met"
+    },
+    {
+      "record": "Yuan et al. (2024)",
+      "element": "T2",
+      "main": "partly_met",
+      "variant": "open"
+    },
+    {
+      "record": "Yuan et al. (2024)",
+      "element": "T3",
+      "main": "partly_met",
+      "variant": "open"
+    },
+    {
+      "record": "Yuan et al. (2024)",
+      "element": "T4",
+      "main": "partly_met",
+      "variant": "open"
+    },
+    {
+      "record": "Bai et al. (2019)",
+      "element": "T2",
+      "main": "not_applicable",
+      "variant": "partly_met"
+    },
+    {
+      "record": "Li et al. (2026)",
+      "element": "P1",
+      "main": "not_met",
+      "variant": "open"
+    },
+    {
+      "record": "Li et al. (2026)",
+      "element": "T4",
+      "main": "partly_met",
+      "variant": "not_met"
+    }
+  ]
+}

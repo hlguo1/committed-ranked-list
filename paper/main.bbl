@@ -1,0 +1,268 @@
+\begin{thebibliography}{30}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Artrith et~al.(2021)Artrith, Butler, Coudert, Han, Isayev, Jain, and
+  Walsh]{artrith2021best}
+Nongnuch Artrith, Keith~T. Butler, Fran{\c{c}}ois-Xavier Coudert, Seungwu Han,
+  Olexandr Isayev, Anubhav Jain, and Aron Walsh.
+\newblock Best practices in machine learning for chemistry.
+\newblock \emph{Nature Chemistry}, 13:\penalty0 505--508, 2021.
+\newblock \doi{10.1038/s41557-021-00716-z}.
+
+\bibitem[Bai et~al.(2019)Bai, Wilbraham, Slater, Zwijnenburg, Sprick, and
+  Cooper]{bai2019accelerated}
+Yang Bai, Liam Wilbraham, Benjamin~J. Slater, Martijn~A. Zwijnenburg,
+  Reiner~Sebastian Sprick, and Andrew~I. Cooper.
+\newblock Accelerated discovery of organic polymer photocatalysts for hydrogen
+  evolution from water through the integration of experiment and theory.
+\newblock \emph{Journal of the American Chemical Society}, 141\penalty0
+  (22):\penalty0 9063--9071, 2019.
+\newblock \doi{10.1021/jacs.9b03591}.
+
+\bibitem[Batatia et~al.(2025)Batatia, Benner, Chiang, Elena, Kov{\'a}cs,
+  et~al.]{batatia2025foundation}
+Ilyes Batatia, Philipp Benner, Yuan Chiang, Alin~M. Elena, D{\'a}vid~P.
+  Kov{\'a}cs, et~al.
+\newblock A foundation model for atomistic materials chemistry.
+\newblock \emph{The Journal of Chemical Physics}, 163\penalty0 (18):\penalty0
+  184110, 2025.
+\newblock \doi{10.1063/5.0297006}.
+\newblock arXiv:2401.00096.
+
+\bibitem[Chambers \& Tzavella(2022)Chambers and Tzavella]{chambers2022past}
+Christopher~D. Chambers and Loukia Tzavella.
+\newblock The past, present and future of {Registered Reports}.
+\newblock \emph{Nature Human Behaviour}, 6\penalty0 (1):\penalty0 29--42, 2022.
+\newblock \doi{10.1038/s41562-021-01193-7}.
+
+\bibitem[Cheetham \& Seshadri(2024)Cheetham and
+  Seshadri]{cheetham2024artificial}
+Anthony~K. Cheetham and Ram Seshadri.
+\newblock Artificial intelligence driving materials discovery? {Perspective} on
+  the article: Scaling deep learning for materials discovery.
+\newblock \emph{Chemistry of Materials}, 36\penalty0 (8):\penalty0 3490--3495,
+  2024.
+\newblock \doi{10.1021/acs.chemmater.4c00643}.
+
+\bibitem[Clopper \& Pearson(1934)Clopper and Pearson]{clopper1934use}
+C.~J. Clopper and E.~S. Pearson.
+\newblock The use of confidence or fiducial limits illustrated in the case of
+  the binomial.
+\newblock \emph{Biometrika}, 26\penalty0 (4):\penalty0 404--413, 1934.
+\newblock \doi{10.1093/biomet/26.4.404}.
+
+\bibitem[Cohen(1960)]{cohen1960coefficient}
+Jacob Cohen.
+\newblock A coefficient of agreement for nominal scales.
+\newblock \emph{Educational and Psychological Measurement}, 20\penalty0
+  (1):\penalty0 37--46, 1960.
+\newblock \doi{10.1177/001316446002000104}.
+
+\bibitem[Gwet(2008)]{gwet2008computing}
+Kilem~Li Gwet.
+\newblock Computing inter-rater reliability and its variance in the presence of
+  high agreement.
+\newblock \emph{British Journal of Mathematical and Statistical Psychology},
+  61\penalty0 (1):\penalty0 29--48, 2008.
+\newblock \doi{10.1348/000711006X126600}.
+
+\bibitem[Hofman et~al.(2023)Hofman, Chatzimparmpas, Sharma, Watts, and
+  Hullman]{hofman2023preregistration}
+Jake~M. Hofman, Angelos Chatzimparmpas, Amit Sharma, Duncan~J. Watts, and
+  Jessica Hullman.
+\newblock Pre-registration for predictive modeling.
+\newblock \emph{arXiv:2311.18807}, 2023.
+
+\bibitem[Kapoor \& Narayanan(2023)Kapoor and Narayanan]{kapoor2023leakage}
+Sayash Kapoor and Arvind Narayanan.
+\newblock Leakage and the reproducibility crisis in machine-learning-based
+  science.
+\newblock \emph{Patterns}, 4\penalty0 (9):\penalty0 100804, 2023.
+\newblock \doi{10.1016/j.patter.2023.100804}.
+
+\bibitem[Larsen et~al.(2017)Larsen, Mortensen, Blomqvist, Castelli,
+  Christensen, et~al.]{larsen2017atomic}
+Ask~Hjorth Larsen, Jens~J{\o}rgen Mortensen, Jakob Blomqvist, Ivano~E.
+  Castelli, Rune Christensen, et~al.
+\newblock The atomic simulation environment---a {Python} library for working
+  with atoms.
+\newblock \emph{Journal of Physics: Condensed Matter}, 29\penalty0
+  (27):\penalty0 273002, 2017.
+\newblock \doi{10.1088/1361-648X/aa680e}.
+
+\bibitem[Leeman et~al.(2024)Leeman, Liu, Stiles, Lee, Bhatt, Schoop, and
+  Palgrave]{leeman2024challenges}
+Josh Leeman, Yuhan Liu, Joseph Stiles, Scott~B. Lee, Prajna Bhatt, Leslie~M.
+  Schoop, and Robert~G. Palgrave.
+\newblock Challenges in high-throughput inorganic materials prediction and
+  autonomous synthesis.
+\newblock \emph{PRX Energy}, 3\penalty0 (1):\penalty0 011002, 2024.
+\newblock \doi{10.1103/PRXEnergy.3.011002}.
+
+\bibitem[Li et~al.(2026)Li, Cai, Lei, Chen, Chen, et~al.]{li2026adaptive}
+Wentao Li, Qilong Cai, Qi~Lei, Jinxing Chen, Ruixuan Chen, et~al.
+\newblock Adaptive catalyst discovery emerges from composable scientific
+  intelligence.
+\newblock \emph{arXiv:2611.13536}, 2026.
+\newblock An earlier version appeared on Research Square in May 2026,
+  doi:10.21203/rs.3.rs-9556645/v1.
+
+\bibitem[Mancilla et~al.(2026)Mancilla, Dicks, Aamlid, Gonz{\'a}lez-Rivas,
+  Tsang, Song, Rottler, and Hallas]{mancilla2026machine}
+Abraham~A. Mancilla, Oliver~A. Dicks, Solveig~S. Aamlid, Mario~Ulises
+  Gonz{\'a}lez-Rivas, Karl Tsang, Dongjoon Song, J{\"o}rg Rottler, and
+  Alannah~M. Hallas.
+\newblock Machine learning guided discovery of corundum high entropy oxides.
+\newblock \emph{arXiv:2608.20596}, 2026.
+
+\bibitem[Merchant et~al.(2023)Merchant, Batzner, Schoenholz, Aykol, Cheon, and
+  Cubuk]{merchant2023scaling}
+Amil Merchant, Simon Batzner, Samuel~S. Schoenholz, Muratahan Aykol, Gowoon
+  Cheon, and Ekin~Dogus Cubuk.
+\newblock Scaling deep learning for materials discovery.
+\newblock \emph{Nature}, 624:\penalty0 80--85, 2023.
+\newblock \doi{10.1038/s41586-023-06735-9}.
+
+\bibitem[Mortensen et~al.(2024)Mortensen, Larsen, Kuisma, Ivanov, Taghizadeh,
+  et~al.]{mortensen2024gpaw}
+Jens~J{\o}rgen Mortensen, Ask~Hjorth Larsen, Mikael Kuisma, Aleksei~V. Ivanov,
+  Alireza Taghizadeh, et~al.
+\newblock {GPAW}: An open {Python} package for electronic structure
+  calculations.
+\newblock \emph{The Journal of Chemical Physics}, 160\penalty0 (9):\penalty0
+  092503, 2024.
+\newblock \doi{10.1063/5.0182685}.
+
+\bibitem[Moult et~al.(1995)Moult, Pedersen, Judson, and
+  Fidelis]{moult1995large}
+John Moult, Jan~T. Pedersen, Richard Judson, and Krzysztof Fidelis.
+\newblock A large-scale experiment to assess protein structure prediction
+  methods.
+\newblock \emph{Proteins: Structure, Function, and Genetics}, 23\penalty0
+  (3):\penalty0 ii--v, 1995.
+\newblock \doi{10.1002/prot.340230303}.
+
+\bibitem[Nosek et~al.(2018)Nosek, Ebersole, DeHaven, and
+  Mellor]{nosek2018preregistration}
+Brian~A. Nosek, Charles~R. Ebersole, Alexander~C. DeHaven, and David~T. Mellor.
+\newblock The preregistration revolution.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 115\penalty0
+  (11):\penalty0 2600--2606, 2018.
+\newblock \doi{10.1073/pnas.1708274114}.
+
+\bibitem[Ong et~al.(2013)Ong, Richards, Jain, Hautier, Kocher, Cholia, Gunter,
+  Chevrier, Persson, and Ceder]{ong2013python}
+Shyue~Ping Ong, William~Davidson Richards, Anubhav Jain, Geoffroy Hautier,
+  Michael Kocher, Shreyas Cholia, Dan Gunter, Vincent~L. Chevrier, Kristin~A.
+  Persson, and Gerbrand Ceder.
+\newblock Python materials genomics (pymatgen): A robust, open-source python
+  library for materials analysis.
+\newblock \emph{Computational Materials Science}, 68:\penalty0 314--319, 2013.
+\newblock \doi{10.1016/j.commatsci.2012.10.028}.
+
+\bibitem[Reilly et~al.(2016)Reilly, Cooper, Adjiman, Bhattacharya, Boese,
+  et~al.]{reilly2016report}
+Anthony~M. Reilly, Richard~I. Cooper, Claire~S. Adjiman, Saswata Bhattacharya,
+  A.~Daniel Boese, et~al.
+\newblock Report on the sixth blind test of organic crystal structure
+  prediction methods.
+\newblock \emph{Acta Crystallographica Section B}, 72:\penalty0 439--459, 2016.
+\newblock \doi{10.1107/S2052520616007447}.
+
+\bibitem[Riebesell et~al.(2025)Riebesell, Goodall, Benner, Chiang, Deng, Ceder,
+  Asta, Lee, Jain, and Persson]{riebesell2025framework}
+Janosh Riebesell, Rhys~E.~A. Goodall, Philipp Benner, Yuan Chiang, Bowen Deng,
+  Gerbrand Ceder, Mark Asta, Alpha~A. Lee, Anubhav Jain, and Kristin~A.
+  Persson.
+\newblock A framework to evaluate machine learning crystal stability
+  predictions.
+\newblock \emph{Nature Machine Intelligence}, 7\penalty0 (6):\penalty0 836--847,
+  2025.
+\newblock \doi{10.1038/s42256-025-01055-1}.
+
+\bibitem[Shannon(1976)]{shannon1976revised}
+R.~D. Shannon.
+\newblock Revised effective ionic radii and systematic studies of interatomic
+  distances in halides and chalcogenides.
+\newblock \emph{Acta Crystallographica Section A}, 32\penalty0 (5):\penalty0
+  751--767, 1976.
+\newblock \doi{10.1107/S0567739476001551}.
+
+\bibitem[Szymanski et~al.(2023)Szymanski, Rendy, Fei, Kumar, He, Milsted,
+  McDermott, Gallant, Cubuk, Merchant, Kim, Jain, Bartel, Persson, Zeng, and
+  Ceder]{szymanski2023autonomous}
+Nathan~J. Szymanski, Bernardus Rendy, Yuxing Fei, Rishi~E. Kumar, Tanjin He,
+  David Milsted, Matthew~J. McDermott, Max Gallant, Ekin~Dogus Cubuk, Amil
+  Merchant, Haegyeom Kim, Anubhav Jain, Christopher~J. Bartel, Kristin Persson,
+  Yan Zeng, and Gerbrand Ceder.
+\newblock An autonomous laboratory for the accelerated synthesis of inorganic
+  materials.
+\newblock \emph{Nature}, 624:\penalty0 86--91, 2023.
+\newblock \doi{10.1038/s41586-023-06734-w}.
+
+\bibitem[Tom et~al.(2024)Tom, Schmid, Baird, Cao, Darvish, Hao, Lo,
+  Pablo-Garc{\'i}a, Rajaonson, Skreta, Yoshikawa, Corapi, Akkoc,
+  Strieth-Kalthoff, Seifrid, and Aspuru-Guzik]{tom2024self}
+Gary Tom, Stefan~P. Schmid, Sterling~G. Baird, Yang Cao, Kourosh Darvish, Han
+  Hao, Stanley Lo, Sergio Pablo-Garc{\'i}a, Ella~M. Rajaonson, Marta Skreta,
+  Naruki Yoshikawa, Samantha Corapi, Gun~Deniz Akkoc, Felix Strieth-Kalthoff,
+  Martin Seifrid, and Al{\'a}n Aspuru-Guzik.
+\newblock Self-driving laboratories for chemistry and materials science.
+\newblock \emph{Chemical Reviews}, 124\penalty0 (16):\penalty0 9633--9732,
+  2024.
+\newblock \doi{10.1021/acs.chemrev.4c00055}.
+
+\bibitem[Vepa(2026)]{vepa2026computational}
+Krishna~Teja Vepa.
+\newblock Computational references are not experiments: pre-registered
+  validation of machine-learned sodium-cathode voltages.
+\newblock \emph{arXiv:2606.23725}, 2026.
+
+\bibitem[Volk \& Abolhasani(2024)Volk and Abolhasani]{volk2024performance}
+Amanda~A. Volk and Milad Abolhasani.
+\newblock Performance metrics to unleash the power of self-driving labs in
+  chemistry and materials science.
+\newblock \emph{Nature Communications}, 15:\penalty0 1378, 2024.
+\newblock \doi{10.1038/s41467-024-45569-5}.
+
+\bibitem[Wang et~al.(2021{\natexlab{a}})Wang, Kingsbury, McDermott, Horton,
+  Jain, Ong, Dwaraknath, and Persson]{wang2021framework}
+Amanda Wang, Ryan Kingsbury, Matthew McDermott, Matthew Horton, Anubhav Jain,
+  Shyue~Ping Ong, Shyam Dwaraknath, and Kristin~A. Persson.
+\newblock A framework for quantifying uncertainty in {DFT} energy corrections.
+\newblock \emph{Scientific Reports}, 11:\penalty0 15496, 2021{\natexlab{a}}.
+\newblock \doi{10.1038/s41598-021-94550-5}.
+
+\bibitem[Wang et~al.(2020)Wang, Murdock, Kauwe, Oliynyk, Gurlo, Brgoch,
+  Persson, and Sparks]{wang2020machine}
+Anthony Yu-Tung Wang, Ryan~J. Murdock, Steven~K. Kauwe, Anton~O. Oliynyk,
+  Aleksander Gurlo, Jakoah Brgoch, Kristin~A. Persson, and Taylor~D. Sparks.
+\newblock Machine learning for materials scientists: An introductory guide
+  toward best practices.
+\newblock \emph{Chemistry of Materials}, 32\penalty0 (12):\penalty0 4954--4965,
+  2020.
+\newblock \doi{10.1021/acs.chemmater.0c01907}.
+
+\bibitem[Wang et~al.(2021{\natexlab{b}})Wang, Botti, and
+  Marques]{wang2021predicting}
+Hai-Chen Wang, Silvana Botti, and Miguel A.~L. Marques.
+\newblock Predicting stable crystalline compounds using chemical similarity.
+\newblock \emph{npj Computational Materials}, 7:\penalty0 12,
+  2021{\natexlab{b}}.
+\newblock \doi{10.1038/s41524-020-00481-6}.
+
+\bibitem[Yuan et~al.(2024)Yuan, Guo, Li, Zhang, Xu, Zhang, Zhang, Hua, Lv, and
+  Pan]{yuan2024machine}
+Ling Yuan, Haolin Guo, Qinyang Li, Han Zhang, Mujian Xu, Weiming Zhang, Yanyang
+  Zhang, Ming Hua, Lu~Lv, and Bingcai Pan.
+\newblock Machine-learning-assisted material discovery of pyridine-based
+  polymers for efficient removal of {ReO}$_4^-$.
+\newblock \emph{Environmental Science \& Technology}, 58\penalty0
+  (34):\penalty0 15298--15310, 2024.
+\newblock \doi{10.1021/acs.est.4c03686}.
+
+\end{thebibliography}

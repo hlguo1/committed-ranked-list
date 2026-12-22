@@ -1,0 +1,59 @@
+{
+  "frame_meta": {
+    "filter": "title_and_abstract.search:(\"machine learning\" OR \"deep learning\" OR \"active learning\" OR \"neural network\" OR \"Bayesian optimization\") AND (discovery OR screening) AND (synthesized OR \"experimental validation\" OR experimentally),publication_year:2019-2026,type:article|preprint,open_access.is_oa:true,primary_topic.field.id:25|16",
+    "accessed_date": "2026-12-21",
+    "raw_rows": 2441,
+    "unique_works": 2441,
+    "frame_ids_sha256": "134752da7003ced7597a0a9bacdbe54ce09b7c3f4623d729322261550eb9b0e9",
+    "shuffle_seed": 20261114,
+    "by_era": {
+      "2019-2023": 548,
+      "2024-2026": 1893,
+      "other": 0
+    },
+    "table9_first10_overlap": "9/10"
+  },
+  "frame_total": 2441,
+  "shuffle_seed": 20261114,
+  "cutoff_shuffle_rank_0based": 1217,
+  "cutoff_id": "W4384405860",
+  "records_examined_through_cutoff": 1218,
+  "screened_in_through_cutoff": 353,
+  "screened_out_through_cutoff": 865,
+  "manifest_status_through_cutoff": {
+    "ok": 152,
+    "missing": 201
+  },
+  "manifest_ok_routes_through_cutoff": {
+    "epmc_xml": 71,
+    "openalex_pdf": 33,
+    "arxiv_pdf": 47,
+    "unpaywall_pdf": 1
+  },
+  "manifest_ok_orig3_through_cutoff": 151,
+  "unclipped_fulltext_through_cutoff": 152,
+  "unclipped_orig3_through_cutoff": 151,
+  "clipped_or_dropped_after_ok": 0,
+  "fulltext_read_through_cutoff": 152,
+  "ineligible_after_fulltext": 52,
+  "eligible_sample": 100,
+  "routes_in_100": {
+    "epmc_xml": 57,
+    "openalex_pdf": 17,
+    "arxiv_pdf": 25,
+    "unpaywall_pdf": 1
+  },
+  "orig3_in_100": 99,
+  "added_routes_in_100": 1,
+  "years_in_100": {
+    "2019": 4,
+    "2021": 4,
+    "2022": 4,
+    "2023": 10,
+    "2024": 11,
+    "2025": 20,
+    "2026": 47
+  },
+  "screened_0_1499_total": 428,
+  "clean_fulltext_total_built": 186
+}
